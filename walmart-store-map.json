@@ -1,6 +1,6 @@
 {
   "schema": "walmart-store-map/1",
-  "generatedAt": "2026-11-28T22:09:21Z",
+  "generatedAt": "2026-11-28T23:13:37Z",
   "regions": {
     "region-1349": {
       "reference": "1349",
@@ -274,8 +274,8 @@
     },
     "153": {
       "walmart": "8861",
-      "miles": 3.0,
-      "position": "approximate",
+      "miles": 3.3,
+      "position": "page",
       "region": null
     },
     "157": {
@@ -3177,9 +3177,9 @@
       "region": null
     },
     "1258": {
-      "walmart": "8861",
-      "miles": 3.1,
-      "position": "approximate",
+      "walmart": "5872",
+      "miles": 4.5,
+      "position": "page",
       "region": null
     },
     "1259": {
@@ -3544,8 +3544,8 @@
     },
     "1351": {
       "walmart": "8861",
-      "miles": 9.8,
-      "position": "approximate",
+      "miles": 10.3,
+      "position": "page",
       "region": null
     },
     "1352": {
@@ -4791,9 +4791,9 @@
       "region": "region-1349"
     },
     "1760": {
-      "walmart": "3119",
-      "miles": 9.3,
-      "position": "approximate",
+      "walmart": "8861",
+      "miles": 4.4,
+      "position": "page",
       "region": null
     },
     "1762": {
@@ -5737,7 +5737,7 @@
     "8861": {
       "publixStores": 3,
       "nearestMember": "4444",
-      "milesToMember": 275.6
+      "milesToMember": 269.8
     },
     "174": {
       "publixStores": 2,
@@ -5874,11 +5874,6 @@
       "nearestMember": "1960",
       "milesToMember": 45.1
     },
-    "3119": {
-      "publixStores": 2,
-      "nearestMember": "1960",
-      "milesToMember": 257.7
-    },
     "3349": {
       "publixStores": 2,
       "nearestMember": "1960",
@@ -5963,6 +5958,11 @@
       "publixStores": 2,
       "nearestMember": "1349",
       "milesToMember": 31.9
+    },
+    "5872": {
+      "publixStores": 2,
+      "nearestMember": "4444",
+      "milesToMember": 282.7
     },
     "5876": {
       "publixStores": 2,
@@ -6059,6 +6059,11 @@
       "nearestMember": "1349",
       "milesToMember": 9.4
     },
+    "3119": {
+      "publixStores": 1,
+      "nearestMember": "1960",
+      "milesToMember": 257.7
+    },
     "3183": {
       "publixStores": 1,
       "nearestMember": "2151",
@@ -6123,11 +6128,6 @@
       "publixStores": 1,
       "nearestMember": "4444",
       "milesToMember": 292.8
-    },
-    "5872": {
-      "publixStores": 1,
-      "nearestMember": "4444",
-      "milesToMember": 282.7
     },
     "7299": {
       "publixStores": 1,
