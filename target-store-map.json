@@ -1,0 +1,6300 @@
+{
+  "schema": "target-store-map/1",
+  "retailer": "target",
+  "generatedAt": "2026-11-25T01:51:24Z",
+  "publix": {
+    "4": {
+      "targetStore": "2058",
+      "targetName": "Lady Lake",
+      "miles": 5.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "6": {
+      "targetStore": "1382",
+      "targetName": "New Tampa",
+      "miles": 0.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "10": {
+      "targetStore": "2848",
+      "targetName": "Miami Flagler",
+      "miles": 1.7,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "12": {
+      "targetStore": "2022",
+      "targetName": "Davie",
+      "miles": 2.4,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "15": {
+      "targetStore": "1519",
+      "targetName": "Clermont",
+      "miles": 2.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "19": {
+      "targetStore": "2155",
+      "targetName": "Yulee",
+      "miles": 10.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "21": {
+      "targetStore": "815",
+      "targetName": "Sawgrass",
+      "miles": 6.4,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "22": {
+      "targetStore": "665",
+      "targetName": "Sarasota Tamiami Trail",
+      "miles": 3.0,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "23": {
+      "targetStore": "1110",
+      "targetName": "Greenacres",
+      "miles": 2.2,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "24": {
+      "targetStore": "746",
+      "targetName": "Kendall",
+      "miles": 1.0,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "27": {
+      "targetStore": "1519",
+      "targetName": "Clermont",
+      "miles": 1.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "28": {
+      "targetStore": "1131",
+      "targetName": "St Petersburg Gateway",
+      "miles": 5.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "31": {
+      "targetStore": "2848",
+      "targetName": "Miami Flagler",
+      "miles": 2.9,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "32": {
+      "targetStore": "899",
+      "targetName": "Naples",
+      "miles": 7.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "44": {
+      "targetStore": "968",
+      "targetName": "Bird Road",
+      "miles": 0.1,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "51": {
+      "targetStore": "3350",
+      "targetName": "Coral Gables",
+      "miles": 0.3,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "53": {
+      "targetStore": "877",
+      "targetName": "Hollywood",
+      "miles": 2.1,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "54": {
+      "targetStore": "3383",
+      "targetName": "Miami Downtown",
+      "miles": 0.9,
+      "timeZone": null,
+      "region": null
+    },
+    "55": {
+      "targetStore": "1110",
+      "targetName": "Greenacres",
+      "miles": 3.4,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "56": {
+      "targetStore": "1337",
+      "targetName": "Deerfield Beach",
+      "miles": 1.8,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "61": {
+      "targetStore": "873",
+      "targetName": "Ocala",
+      "miles": 4.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "62": {
+      "targetStore": "897",
+      "targetName": "Oviedo",
+      "miles": 3.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "69": {
+      "targetStore": "746",
+      "targetName": "Kendall",
+      "miles": 1.2,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "70": {
+      "targetStore": "1163",
+      "targetName": "Ft Lauderdale",
+      "miles": 0.2,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "73": {
+      "targetStore": "1038",
+      "targetName": "North Miami",
+      "miles": 2.6,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "84": {
+      "targetStore": "3350",
+      "targetName": "Coral Gables",
+      "miles": 0.5,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "91": {
+      "targetStore": "3269",
+      "targetName": "South Beach",
+      "miles": 1.4,
+      "timeZone": null,
+      "region": null
+    },
+    "94": {
+      "targetStore": "1039",
+      "targetName": "Dadeland",
+      "miles": 1.8,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "95": {
+      "targetStore": "654",
+      "targetName": "Largo",
+      "miles": 2.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "97": {
+      "targetStore": "2967",
+      "targetName": "Winter Haven",
+      "miles": 7.5,
+      "timeZone": null,
+      "region": null
+    },
+    "99": {
+      "targetStore": "1294",
+      "targetName": "St Augustine",
+      "miles": 0.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "102": {
+      "targetStore": "1967",
+      "targetName": "Seven Springs",
+      "miles": 6.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "103": {
+      "targetStore": "812",
+      "targetName": "Brandon",
+      "miles": 3.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "111": {
+      "targetStore": "1023",
+      "targetName": "Park \\u0026 Tyrone",
+      "miles": 2.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "114": {
+      "targetStore": "1163",
+      "targetName": "Ft Lauderdale",
+      "miles": 2.0,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "118": {
+      "targetStore": "2248",
+      "targetName": "Port St Lucie",
+      "miles": 25.2,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "126": {
+      "targetStore": "638",
+      "targetName": "West Boca Raton",
+      "miles": 3.7,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "127": {
+      "targetStore": "3322",
+      "targetName": "Miami Grove Central",
+      "miles": 0.6,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "128": {
+      "targetStore": "2233",
+      "targetName": "Jacksonville West",
+      "miles": 0.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "129": {
+      "targetStore": "812",
+      "targetName": "Brandon",
+      "miles": 3.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "133": {
+      "targetStore": "1518",
+      "targetName": "Orlando Millenia",
+      "miles": 4.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "140": {
+      "targetStore": "1131",
+      "targetName": "St Petersburg Gateway",
+      "miles": 3.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "144": {
+      "targetStore": "652",
+      "targetName": "Boot Ranch",
+      "miles": 6.0,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "148": {
+      "targetStore": "799",
+      "targetName": "North Sarasota Fruitville Rd",
+      "miles": 0.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "153": {
+      "targetStore": "2208",
+      "targetName": "Pier Park",
+      "miles": 17.1,
+      "timeZone": "America/Chicago",
+      "region": "target-west-panhandle"
+    },
+    "157": {
+      "targetStore": "2059",
+      "targetName": "Lee County",
+      "miles": 3.2,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "162": {
+      "targetStore": "2369",
+      "targetName": "Fort Myers North",
+      "miles": 2.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "167": {
+      "targetStore": "877",
+      "targetName": "Hollywood",
+      "miles": 3.8,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "179": {
+      "targetStore": "1941",
+      "targetName": "Lake Park/Palm Beach Gardens",
+      "miles": 3.1,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "180": {
+      "targetStore": "1110",
+      "targetName": "Greenacres",
+      "miles": 2.0,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "181": {
+      "targetStore": "642",
+      "targetName": "Delray Beach",
+      "miles": 1.0,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "184": {
+      "targetStore": "2065",
+      "targetName": "Wellington South",
+      "miles": 1.9,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "188": {
+      "targetStore": "2196",
+      "targetName": "Miami Lakes",
+      "miles": 3.1,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "212": {
+      "targetStore": "1941",
+      "targetName": "Lake Park/Palm Beach Gardens",
+      "miles": 2.7,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "223": {
+      "targetStore": "2843",
+      "targetName": "Miami SW 104th Street",
+      "miles": 2.8,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "227": {
+      "targetStore": "647",
+      "targetName": "Altamonte Springs",
+      "miles": 2.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "228": {
+      "targetStore": "1941",
+      "targetName": "Lake Park/Palm Beach Gardens",
+      "miles": 9.2,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "229": {
+      "targetStore": "1795",
+      "targetName": "Port Orange",
+      "miles": 9.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "235": {
+      "targetStore": "2947",
+      "targetName": "Lake Nona",
+      "miles": 8.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "238": {
+      "targetStore": "746",
+      "targetName": "Kendall",
+      "miles": 3.9,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "239": {
+      "targetStore": "815",
+      "targetName": "Sawgrass",
+      "miles": 2.3,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "240": {
+      "targetStore": "1050",
+      "targetName": "Vero Beach",
+      "miles": 3.7,
+      "timeZone": null,
+      "region": null
+    },
+    "242": {
+      "targetStore": "2265",
+      "targetName": "Coral Springs NW",
+      "miles": 5.0,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "246": {
+      "targetStore": "2092",
+      "targetName": "Deerfield Beach Hillsboro Blvd",
+      "miles": 1.6,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "252": {
+      "targetStore": "1480",
+      "targetName": "Plantation",
+      "miles": 1.3,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "263": {
+      "targetStore": "2233",
+      "targetName": "Jacksonville West",
+      "miles": 4.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "266": {
+      "targetStore": "690",
+      "targetName": "Port Charlotte",
+      "miles": 8.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "279": {
+      "targetStore": "2067",
+      "targetName": "Boynton Beach West",
+      "miles": 4.0,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "284": {
+      "targetStore": "1050",
+      "targetName": "Vero Beach",
+      "miles": 0.2,
+      "timeZone": null,
+      "region": null
+    },
+    "287": {
+      "targetStore": "1050",
+      "targetName": "Vero Beach",
+      "miles": 13.9,
+      "timeZone": null,
+      "region": null
+    },
+    "293": {
+      "targetStore": "746",
+      "targetName": "Kendall",
+      "miles": 4.2,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "294": {
+      "targetStore": "2146",
+      "targetName": "Coral Springs",
+      "miles": 5.0,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "302": {
+      "targetStore": "815",
+      "targetName": "Sawgrass",
+      "miles": 4.9,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "303": {
+      "targetStore": "920",
+      "targetName": "Pembroke Pines",
+      "miles": 0.9,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "306": {
+      "targetStore": "687",
+      "targetName": "Gainesville",
+      "miles": 3.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "313": {
+      "targetStore": "1941",
+      "targetName": "Lake Park/Palm Beach Gardens",
+      "miles": 6.3,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "324": {
+      "targetStore": "638",
+      "targetName": "West Boca Raton",
+      "miles": 1.4,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "327": {
+      "targetStore": "2848",
+      "targetName": "Miami Flagler",
+      "miles": 3.8,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "328": {
+      "targetStore": "1075",
+      "targetName": "Cutler Ridge",
+      "miles": 2.4,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "331": {
+      "targetStore": "1518",
+      "targetName": "Orlando Millenia",
+      "miles": 1.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "340": {
+      "targetStore": "816",
+      "targetName": "Stuart",
+      "miles": 4.8,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "343": {
+      "targetStore": "2109",
+      "targetName": "Hialeah",
+      "miles": 1.8,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "348": {
+      "targetStore": "2092",
+      "targetName": "Deerfield Beach Hillsboro Blvd",
+      "miles": 0.3,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "353": {
+      "targetStore": "652",
+      "targetName": "Boot Ranch",
+      "miles": 4.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "361": {
+      "targetStore": "799",
+      "targetName": "North Sarasota Fruitville Rd",
+      "miles": 2.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "368": {
+      "targetStore": "920",
+      "targetName": "Pembroke Pines",
+      "miles": 2.3,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "369": {
+      "targetStore": "642",
+      "targetName": "Delray Beach",
+      "miles": 1.6,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "371": {
+      "targetStore": "2427",
+      "targetName": "West Palm Beach",
+      "miles": 1.7,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "372": {
+      "targetStore": "815",
+      "targetName": "Sawgrass",
+      "miles": 2.7,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "374": {
+      "targetStore": "1820",
+      "targetName": "Clearwater",
+      "miles": 2.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "375": {
+      "targetStore": "2848",
+      "targetName": "Miami Flagler",
+      "miles": 1.2,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "379": {
+      "targetStore": "898",
+      "targetName": "Casselberry",
+      "miles": 0.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "383": {
+      "targetStore": "740",
+      "targetName": "Mary Esther",
+      "miles": 1.4,
+      "timeZone": "America/Chicago",
+      "region": "target-west-panhandle"
+    },
+    "385": {
+      "targetStore": "1050",
+      "targetName": "Vero Beach",
+      "miles": 5.7,
+      "timeZone": null,
+      "region": null
+    },
+    "386": {
+      "targetStore": "1820",
+      "targetName": "Clearwater",
+      "miles": 1.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "388": {
+      "targetStore": "2067",
+      "targetName": "Boynton Beach West",
+      "miles": 4.9,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "393": {
+      "targetStore": "1300",
+      "targetName": "Jacksonville Mandarin",
+      "miles": 1.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "395": {
+      "targetStore": "1131",
+      "targetName": "St Petersburg Gateway",
+      "miles": 1.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "396": {
+      "targetStore": "920",
+      "targetName": "Pembroke Pines",
+      "miles": 4.6,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "398": {
+      "targetStore": "655",
+      "targetName": "North Dale Mabry",
+      "miles": 0.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "399": {
+      "targetStore": "798",
+      "targetName": "Town \\u0026 Country",
+      "miles": 0.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "401": {
+      "targetStore": "1941",
+      "targetName": "Lake Park/Palm Beach Gardens",
+      "miles": 8.8,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "402": {
+      "targetStore": "1074",
+      "targetName": "Aventura",
+      "miles": 1.0,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "405": {
+      "targetStore": "2264",
+      "targetName": "Winter Garden",
+      "miles": 5.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "406": {
+      "targetStore": "2146",
+      "targetName": "Coral Springs",
+      "miles": 1.8,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "409": {
+      "targetStore": "665",
+      "targetName": "Sarasota Tamiami Trail",
+      "miles": 0.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "410": {
+      "targetStore": "899",
+      "targetName": "Naples",
+      "miles": 4.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "413": {
+      "targetStore": "2065",
+      "targetName": "Wellington South",
+      "miles": 1.8,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "414": {
+      "targetStore": "2063",
+      "targetName": "Naples North",
+      "miles": 3.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "415": {
+      "targetStore": "652",
+      "targetName": "Boot Ranch",
+      "miles": 2.0,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "418": {
+      "targetStore": "1454",
+      "targetName": "Cape Coral",
+      "miles": 3.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "420": {
+      "targetStore": "1967",
+      "targetName": "Seven Springs",
+      "miles": 2.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "421": {
+      "targetStore": "638",
+      "targetName": "West Boca Raton",
+      "miles": 0.7,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "422": {
+      "targetStore": "874",
+      "targetName": "Orange City",
+      "miles": 0.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "424": {
+      "targetStore": "2547",
+      "targetName": "Palm Bay",
+      "miles": 3.2,
+      "timeZone": null,
+      "region": null
+    },
+    "425": {
+      "targetStore": "2967",
+      "targetName": "Winter Haven",
+      "miles": 2.7,
+      "timeZone": null,
+      "region": null
+    },
+    "426": {
+      "targetStore": "818",
+      "targetName": "Ft Myers",
+      "miles": 3.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "427": {
+      "targetStore": "1790",
+      "targetName": "Hunters Creek",
+      "miles": 1.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "428": {
+      "targetStore": "638",
+      "targetName": "West Boca Raton",
+      "miles": 4.5,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "429": {
+      "targetStore": "1795",
+      "targetName": "Port Orange",
+      "miles": 14.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "432": {
+      "targetStore": "877",
+      "targetName": "Hollywood",
+      "miles": 0.1,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "433": {
+      "targetStore": "1921",
+      "targetName": "Jacksonville East",
+      "miles": 1.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "434": {
+      "targetStore": "1941",
+      "targetName": "Lake Park/Palm Beach Gardens",
+      "miles": 1.1,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "435": {
+      "targetStore": "687",
+      "targetName": "Gainesville",
+      "miles": 5.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "436": {
+      "targetStore": "2376",
+      "targetName": "Orlando - Sodo",
+      "miles": 0.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "442": {
+      "targetStore": "647",
+      "targetName": "Altamonte Springs",
+      "miles": 1.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "446": {
+      "targetStore": "688",
+      "targetName": "Daytona Beach",
+      "miles": 5.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "447": {
+      "targetStore": "2058",
+      "targetName": "Lady Lake",
+      "miles": 0.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "448": {
+      "targetStore": "2967",
+      "targetName": "Winter Haven",
+      "miles": 3.1,
+      "timeZone": null,
+      "region": null
+    },
+    "452": {
+      "targetStore": "1454",
+      "targetName": "Cape Coral",
+      "miles": 2.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "453": {
+      "targetStore": "899",
+      "targetName": "Naples",
+      "miles": 2.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "454": {
+      "targetStore": "1074",
+      "targetName": "Aventura",
+      "miles": 1.5,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "457": {
+      "targetStore": "919",
+      "targetName": "Spring Hill",
+      "miles": 0.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "458": {
+      "targetStore": "897",
+      "targetName": "Oviedo",
+      "miles": 3.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "467": {
+      "targetStore": "1934",
+      "targetName": "Viera",
+      "miles": 1.4,
+      "timeZone": null,
+      "region": null
+    },
+    "475": {
+      "targetStore": "2900",
+      "targetName": "Lecanto",
+      "miles": 2.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "478": {
+      "targetStore": "1075",
+      "targetName": "Cutler Ridge",
+      "miles": 0.2,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "481": {
+      "targetStore": "811",
+      "targetName": "Panama City",
+      "miles": 1.2,
+      "timeZone": "America/Chicago",
+      "region": "target-west-panhandle"
+    },
+    "484": {
+      "targetStore": "2067",
+      "targetName": "Boynton Beach West",
+      "miles": 1.0,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "487": {
+      "targetStore": "919",
+      "targetName": "Spring Hill",
+      "miles": 10.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "488": {
+      "targetStore": "899",
+      "targetName": "Naples",
+      "miles": 0.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "491": {
+      "targetStore": "2034",
+      "targetName": "University Parkway",
+      "miles": 3.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "493": {
+      "targetStore": "897",
+      "targetName": "Oviedo",
+      "miles": 1.0,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "497": {
+      "targetStore": "652",
+      "targetName": "Boot Ranch",
+      "miles": 2.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "499": {
+      "targetStore": "2547",
+      "targetName": "Palm Bay",
+      "miles": 7.9,
+      "timeZone": null,
+      "region": null
+    },
+    "500": {
+      "targetStore": "3424",
+      "targetName": "Homestead",
+      "miles": 104.2,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "501": {
+      "targetStore": "647",
+      "targetName": "Altamonte Springs",
+      "miles": 6.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "502": {
+      "targetStore": "1497",
+      "targetName": "Fleming Island",
+      "miles": 0.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "504": {
+      "targetStore": "1967",
+      "targetName": "Seven Springs",
+      "miles": 4.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "507": {
+      "targetStore": "2062",
+      "targetName": "Mt Dora",
+      "miles": 4.0,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "509": {
+      "targetStore": "815",
+      "targetName": "Sawgrass",
+      "miles": 0.7,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "510": {
+      "targetStore": "3424",
+      "targetName": "Homestead",
+      "miles": 1.5,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "511": {
+      "targetStore": "2040",
+      "targetName": "Tampa Central Walter's Crossing",
+      "miles": 4.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "516": {
+      "targetStore": "899",
+      "targetName": "Naples",
+      "miles": 10.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "518": {
+      "targetStore": "2900",
+      "targetName": "Lecanto",
+      "miles": 8.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "523": {
+      "targetStore": "2269",
+      "targetName": "Titusville",
+      "miles": 6.1,
+      "timeZone": null,
+      "region": null
+    },
+    "524": {
+      "targetStore": "655",
+      "targetName": "North Dale Mabry",
+      "miles": 2.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "527": {
+      "targetStore": "687",
+      "targetName": "Gainesville",
+      "miles": 2.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "528": {
+      "targetStore": "1512",
+      "targetName": "Miramar",
+      "miles": 2.4,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "529": {
+      "targetStore": "746",
+      "targetName": "Kendall",
+      "miles": 1.1,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "532": {
+      "targetStore": "812",
+      "targetName": "Brandon",
+      "miles": 1.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "533": {
+      "targetStore": "1973",
+      "targetName": "Tallahassee North",
+      "miles": 0.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "537": {
+      "targetStore": "687",
+      "targetName": "Gainesville",
+      "miles": 5.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "549": {
+      "targetStore": "2265",
+      "targetName": "Coral Springs NW",
+      "miles": 3.8,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "550": {
+      "targetStore": "2843",
+      "targetName": "Miami SW 104th Street",
+      "miles": 2.8,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "551": {
+      "targetStore": "2370",
+      "targetName": "Orlando SW",
+      "miles": 0.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "552": {
+      "targetStore": "967",
+      "targetName": "Jacksonville Beach",
+      "miles": 0.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "553": {
+      "targetStore": "2092",
+      "targetName": "Deerfield Beach Hillsboro Blvd",
+      "miles": 3.4,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "555": {
+      "targetStore": "799",
+      "targetName": "North Sarasota Fruitville Rd",
+      "miles": 5.0,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "557": {
+      "targetStore": "2967",
+      "targetName": "Winter Haven",
+      "miles": 11.6,
+      "timeZone": null,
+      "region": null
+    },
+    "567": {
+      "targetStore": "2248",
+      "targetName": "Port St Lucie",
+      "miles": 12.2,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "568": {
+      "targetStore": "2265",
+      "targetName": "Coral Springs NW",
+      "miles": 1.3,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "571": {
+      "targetStore": "816",
+      "targetName": "Stuart",
+      "miles": 14.6,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "575": {
+      "targetStore": "3424",
+      "targetName": "Homestead",
+      "miles": 66.3,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "577": {
+      "targetStore": "816",
+      "targetName": "Stuart",
+      "miles": 4.7,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "578": {
+      "targetStore": "2363",
+      "targetName": "Fort Myers SW",
+      "miles": 0.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "581": {
+      "targetStore": "3383",
+      "targetName": "Miami Downtown",
+      "miles": 1.3,
+      "timeZone": null,
+      "region": null
+    },
+    "582": {
+      "targetStore": "2040",
+      "targetName": "Tampa Central Walter's Crossing",
+      "miles": 2.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "583": {
+      "targetStore": "815",
+      "targetName": "Sawgrass",
+      "miles": 5.2,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "584": {
+      "targetStore": "1382",
+      "targetName": "New Tampa",
+      "miles": 1.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "586": {
+      "targetStore": "2109",
+      "targetName": "Hialeah",
+      "miles": 3.6,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "588": {
+      "targetStore": "746",
+      "targetName": "Kendall",
+      "miles": 2.9,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "589": {
+      "targetStore": "645",
+      "targetName": "Regency",
+      "miles": 1.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "590": {
+      "targetStore": "1075",
+      "targetName": "Cutler Ridge",
+      "miles": 3.4,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "591": {
+      "targetStore": "1163",
+      "targetName": "Ft Lauderdale",
+      "miles": 2.3,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "600": {
+      "targetStore": "1337",
+      "targetName": "Deerfield Beach",
+      "miles": 2.7,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "604": {
+      "targetStore": "2317",
+      "targetName": "Coconut Point",
+      "miles": 1.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "605": {
+      "targetStore": "1518",
+      "targetName": "Orlando Millenia",
+      "miles": 1.0,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "606": {
+      "targetStore": "638",
+      "targetName": "West Boca Raton",
+      "miles": 1.8,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "607": {
+      "targetStore": "1760",
+      "targetName": "Waterford Lakes",
+      "miles": 1.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "610": {
+      "targetStore": "844",
+      "targetName": "Tallahassee",
+      "miles": 5.0,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "611": {
+      "targetStore": "2040",
+      "targetName": "Tampa Central Walter's Crossing",
+      "miles": 1.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "614": {
+      "targetStore": "2317",
+      "targetName": "Coconut Point",
+      "miles": 1.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "618": {
+      "targetStore": "2919",
+      "targetName": "Wesley Chapel Grove",
+      "miles": 0.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "619": {
+      "targetStore": "1512",
+      "targetName": "Miramar",
+      "miles": 3.6,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "620": {
+      "targetStore": "1935",
+      "targetName": "Royal Palm Beach",
+      "miles": 3.2,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "621": {
+      "targetStore": "3269",
+      "targetName": "South Beach",
+      "miles": 1.4,
+      "timeZone": null,
+      "region": null
+    },
+    "622": {
+      "targetStore": "899",
+      "targetName": "Naples",
+      "miles": 17.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "627": {
+      "targetStore": "2289",
+      "targetName": "Tampa West",
+      "miles": 2.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "628": {
+      "targetStore": "2040",
+      "targetName": "Tampa Central Walter's Crossing",
+      "miles": 3.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "629": {
+      "targetStore": "1074",
+      "targetName": "Aventura",
+      "miles": 4.0,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "630": {
+      "targetStore": "2489",
+      "targetName": "Brooksville",
+      "miles": 0.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "631": {
+      "targetStore": "1853",
+      "targetName": "Ortega",
+      "miles": 3.4,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "635": {
+      "targetStore": "2063",
+      "targetName": "Naples North",
+      "miles": 0.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "637": {
+      "targetStore": "2146",
+      "targetName": "Coral Springs",
+      "miles": 1.3,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "638": {
+      "targetStore": "1941",
+      "targetName": "Lake Park/Palm Beach Gardens",
+      "miles": 11.4,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "639": {
+      "targetStore": "816",
+      "targetName": "Stuart",
+      "miles": 5.9,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "640": {
+      "targetStore": "1131",
+      "targetName": "St Petersburg Gateway",
+      "miles": 2.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "641": {
+      "targetStore": "1966",
+      "targetName": "Sanford",
+      "miles": 1.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "643": {
+      "targetStore": "1967",
+      "targetName": "Seven Springs",
+      "miles": 2.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "644": {
+      "targetStore": "1921",
+      "targetName": "Jacksonville East",
+      "miles": 1.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "645": {
+      "targetStore": "1480",
+      "targetName": "Plantation",
+      "miles": 2.1,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "648": {
+      "targetStore": "2363",
+      "targetName": "Fort Myers SW",
+      "miles": 2.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "649": {
+      "targetStore": "1853",
+      "targetName": "Ortega",
+      "miles": 4.0,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "651": {
+      "targetStore": "1935",
+      "targetName": "Royal Palm Beach",
+      "miles": 6.9,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "652": {
+      "targetStore": "920",
+      "targetName": "Pembroke Pines",
+      "miles": 1.3,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "653": {
+      "targetStore": "1935",
+      "targetName": "Royal Palm Beach",
+      "miles": 1.1,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "654": {
+      "targetStore": "1790",
+      "targetName": "Hunters Creek",
+      "miles": 1.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "655": {
+      "targetStore": "2109",
+      "targetName": "Hialeah",
+      "miles": 3.8,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "657": {
+      "targetStore": "746",
+      "targetName": "Kendall",
+      "miles": 1.7,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "658": {
+      "targetStore": "1039",
+      "targetName": "Dadeland",
+      "miles": 0.8,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "659": {
+      "targetStore": "649",
+      "targetName": "East Colonial",
+      "miles": 2.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "660": {
+      "targetStore": "2364",
+      "targetName": "Palm Coast",
+      "miles": 6.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "662": {
+      "targetStore": "649",
+      "targetName": "East Colonial",
+      "miles": 1.0,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "663": {
+      "targetStore": "812",
+      "targetName": "Brandon",
+      "miles": 1.0,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "667": {
+      "targetStore": "874",
+      "targetName": "Orange City",
+      "miles": 4.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "668": {
+      "targetStore": "1497",
+      "targetName": "Fleming Island",
+      "miles": 4.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "669": {
+      "targetStore": "1074",
+      "targetName": "Aventura",
+      "miles": 2.4,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "671": {
+      "targetStore": "1299",
+      "targetName": "Lakeland South",
+      "miles": 4.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "673": {
+      "targetStore": "1512",
+      "targetName": "Miramar",
+      "miles": 2.1,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "674": {
+      "targetStore": "1512",
+      "targetName": "Miramar",
+      "miles": 1.3,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "675": {
+      "targetStore": "897",
+      "targetName": "Oviedo",
+      "miles": 3.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "676": {
+      "targetStore": "899",
+      "targetName": "Naples",
+      "miles": 2.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "677": {
+      "targetStore": "2085",
+      "targetName": "Destin",
+      "miles": 3.0,
+      "timeZone": "America/Chicago",
+      "region": "target-west-panhandle"
+    },
+    "678": {
+      "targetStore": "2265",
+      "targetName": "Coral Springs NW",
+      "miles": 1.9,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "679": {
+      "targetStore": "2022",
+      "targetName": "Davie",
+      "miles": 2.1,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "680": {
+      "targetStore": "687",
+      "targetName": "Gainesville",
+      "miles": 0.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "681": {
+      "targetStore": "3396",
+      "targetName": "Bradenton Beach",
+      "miles": 4.5,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "682": {
+      "targetStore": "816",
+      "targetName": "Stuart",
+      "miles": 1.5,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "683": {
+      "targetStore": "818",
+      "targetName": "Ft Myers",
+      "miles": 2.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "684": {
+      "targetStore": "2370",
+      "targetName": "Orlando SW",
+      "miles": 3.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "685": {
+      "targetStore": "656",
+      "targetName": "University Plaza",
+      "miles": 3.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "686": {
+      "targetStore": "645",
+      "targetName": "Regency",
+      "miles": 9.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "688": {
+      "targetStore": "1131",
+      "targetName": "St Petersburg Gateway",
+      "miles": 0.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "690": {
+      "targetStore": "687",
+      "targetName": "Gainesville",
+      "miles": 7.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "692": {
+      "targetStore": "649",
+      "targetName": "East Colonial",
+      "miles": 2.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "693": {
+      "targetStore": "1163",
+      "targetName": "Ft Lauderdale",
+      "miles": 4.0,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "695": {
+      "targetStore": "2547",
+      "targetName": "Palm Bay",
+      "miles": 0.5,
+      "timeZone": null,
+      "region": null
+    },
+    "696": {
+      "targetStore": "665",
+      "targetName": "Sarasota Tamiami Trail",
+      "miles": 2.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "697": {
+      "targetStore": "690",
+      "targetName": "Port Charlotte",
+      "miles": 14.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "698": {
+      "targetStore": "845",
+      "targetName": "Lake Mary",
+      "miles": 2.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "699": {
+      "targetStore": "1941",
+      "targetName": "Lake Park/Palm Beach Gardens",
+      "miles": 1.5,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "701": {
+      "targetStore": "2316",
+      "targetName": "Cape Coral North",
+      "miles": 1.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "702": {
+      "targetStore": "1859",
+      "targetName": "Lakeland North",
+      "miles": 1.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "703": {
+      "targetStore": "1480",
+      "targetName": "Plantation",
+      "miles": 1.2,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "704": {
+      "targetStore": "689",
+      "targetName": "Melbourne",
+      "miles": 2.8,
+      "timeZone": null,
+      "region": null
+    },
+    "705": {
+      "targetStore": "654",
+      "targetName": "Largo",
+      "miles": 1.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "707": {
+      "targetStore": "1918",
+      "targetName": "Kissimmee West",
+      "miles": 3.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "708": {
+      "targetStore": "669",
+      "targetName": "Southside",
+      "miles": 2.3,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "709": {
+      "targetStore": "2034",
+      "targetName": "University Parkway",
+      "miles": 0.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "710": {
+      "targetStore": "2906",
+      "targetName": "Wildwood",
+      "miles": 11.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "712": {
+      "targetStore": "2235",
+      "targetName": "Riverview",
+      "miles": 3.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "713": {
+      "targetStore": "1921",
+      "targetName": "Jacksonville East",
+      "miles": 2.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "714": {
+      "targetStore": "2188",
+      "targetName": "Miami Central",
+      "miles": 0.8,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "715": {
+      "targetStore": "877",
+      "targetName": "Hollywood",
+      "miles": 3.4,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "716": {
+      "targetStore": "1300",
+      "targetName": "Jacksonville Mandarin",
+      "miles": 4.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "727": {
+      "targetStore": "1294",
+      "targetName": "St Augustine",
+      "miles": 26.3,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "728": {
+      "targetStore": "1337",
+      "targetName": "Deerfield Beach",
+      "miles": 2.8,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "732": {
+      "targetStore": "2235",
+      "targetName": "Riverview",
+      "miles": 12.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "733": {
+      "targetStore": "873",
+      "targetName": "Ocala",
+      "miles": 8.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "734": {
+      "targetStore": "813",
+      "targetName": "Venice",
+      "miles": 3.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "735": {
+      "targetStore": "687",
+      "targetName": "Gainesville",
+      "miles": 5.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "736": {
+      "targetStore": "2233",
+      "targetName": "Jacksonville West",
+      "miles": 9.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "737": {
+      "targetStore": "813",
+      "targetName": "Venice",
+      "miles": 6.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "738": {
+      "targetStore": "1934",
+      "targetName": "Viera",
+      "miles": 4.7,
+      "timeZone": null,
+      "region": null
+    },
+    "739": {
+      "targetStore": "642",
+      "targetName": "Delray Beach",
+      "miles": 2.5,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "740": {
+      "targetStore": "2363",
+      "targetName": "Fort Myers SW",
+      "miles": 5.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "741": {
+      "targetStore": "3354",
+      "targetName": "Orlando Vineland",
+      "miles": 3.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "742": {
+      "targetStore": "898",
+      "targetName": "Casselberry",
+      "miles": 2.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "743": {
+      "targetStore": "1512",
+      "targetName": "Miramar",
+      "miles": 4.2,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "746": {
+      "targetStore": "2927",
+      "targetName": "Bradenton Heritage Harbor",
+      "miles": 1.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "747": {
+      "targetStore": "815",
+      "targetName": "Sawgrass",
+      "miles": 2.6,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "748": {
+      "targetStore": "1163",
+      "targetName": "Ft Lauderdale",
+      "miles": 4.7,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "749": {
+      "targetStore": "816",
+      "targetName": "Stuart",
+      "miles": 3.3,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "750": {
+      "targetStore": "1163",
+      "targetName": "Ft Lauderdale",
+      "miles": 1.9,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "751": {
+      "targetStore": "654",
+      "targetName": "Largo",
+      "miles": 3.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "754": {
+      "targetStore": "798",
+      "targetName": "Town \\u0026 Country",
+      "miles": 4.0,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "755": {
+      "targetStore": "690",
+      "targetName": "Port Charlotte",
+      "miles": 5.0,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "756": {
+      "targetStore": "1941",
+      "targetName": "Lake Park/Palm Beach Gardens",
+      "miles": 5.6,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "757": {
+      "targetStore": "1053",
+      "targetName": "Merritt Island",
+      "miles": 2.2,
+      "timeZone": null,
+      "region": null
+    },
+    "758": {
+      "targetStore": "1918",
+      "targetName": "Kissimmee West",
+      "miles": 12.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "759": {
+      "targetStore": "815",
+      "targetName": "Sawgrass",
+      "miles": 5.5,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "760": {
+      "targetStore": "1053",
+      "targetName": "Merritt Island",
+      "miles": 3.7,
+      "timeZone": null,
+      "region": null
+    },
+    "761": {
+      "targetStore": "2264",
+      "targetName": "Winter Garden",
+      "miles": 5.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "763": {
+      "targetStore": "1519",
+      "targetName": "Clermont",
+      "miles": 3.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "766": {
+      "targetStore": "740",
+      "targetName": "Mary Esther",
+      "miles": 3.3,
+      "timeZone": "America/Chicago",
+      "region": "target-west-panhandle"
+    },
+    "767": {
+      "targetStore": "1967",
+      "targetName": "Seven Springs",
+      "miles": 6.0,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "768": {
+      "targetStore": "1795",
+      "targetName": "Port Orange",
+      "miles": 4.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "770": {
+      "targetStore": "2366",
+      "targetName": "NE Polk County",
+      "miles": 2.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "772": {
+      "targetStore": "1050",
+      "targetName": "Vero Beach",
+      "miles": 8.9,
+      "timeZone": null,
+      "region": null
+    },
+    "774": {
+      "targetStore": "1163",
+      "targetName": "Ft Lauderdale",
+      "miles": 1.2,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "775": {
+      "targetStore": "818",
+      "targetName": "Ft Myers",
+      "miles": 2.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "777": {
+      "targetStore": "815",
+      "targetName": "Sawgrass",
+      "miles": 3.8,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "778": {
+      "targetStore": "690",
+      "targetName": "Port Charlotte",
+      "miles": 7.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "779": {
+      "targetStore": "2547",
+      "targetName": "Palm Bay",
+      "miles": 6.0,
+      "timeZone": null,
+      "region": null
+    },
+    "780": {
+      "targetStore": "3396",
+      "targetName": "Bradenton Beach",
+      "miles": 2.1,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "781": {
+      "targetStore": "2063",
+      "targetName": "Naples North",
+      "miles": 3.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "782": {
+      "targetStore": "3273",
+      "targetName": "Tallahassee FL State U",
+      "miles": 0.4,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "784": {
+      "targetStore": "1934",
+      "targetName": "Viera",
+      "miles": 4.5,
+      "timeZone": null,
+      "region": null
+    },
+    "785": {
+      "targetStore": "642",
+      "targetName": "Delray Beach",
+      "miles": 3.5,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "787": {
+      "targetStore": "1163",
+      "targetName": "Ft Lauderdale",
+      "miles": 5.7,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "788": {
+      "targetStore": "877",
+      "targetName": "Hollywood",
+      "miles": 3.6,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "791": {
+      "targetStore": "1299",
+      "targetName": "Lakeland South",
+      "miles": 4.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "792": {
+      "targetStore": "690",
+      "targetName": "Port Charlotte",
+      "miles": 5.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "793": {
+      "targetStore": "1299",
+      "targetName": "Lakeland South",
+      "miles": 11.0,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "794": {
+      "targetStore": "2188",
+      "targetName": "Miami Central",
+      "miles": 3.4,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "795": {
+      "targetStore": "687",
+      "targetName": "Gainesville",
+      "miles": 4.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "796": {
+      "targetStore": "897",
+      "targetName": "Oviedo",
+      "miles": 2.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "797": {
+      "targetStore": "2900",
+      "targetName": "Lecanto",
+      "miles": 3.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "798": {
+      "targetStore": "2927",
+      "targetName": "Bradenton Heritage Harbor",
+      "miles": 2.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "801": {
+      "targetStore": "740",
+      "targetName": "Mary Esther",
+      "miles": 23.3,
+      "timeZone": "America/Chicago",
+      "region": null
+    },
+    "802": {
+      "targetStore": "813",
+      "targetName": "Venice",
+      "miles": 4.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "805": {
+      "targetStore": "2146",
+      "targetName": "Coral Springs",
+      "miles": 2.8,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "810": {
+      "targetStore": "1967",
+      "targetName": "Seven Springs",
+      "miles": 5.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "811": {
+      "targetStore": "899",
+      "targetName": "Naples",
+      "miles": 8.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "812": {
+      "targetStore": "3354",
+      "targetName": "Orlando Vineland",
+      "miles": 0.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "813": {
+      "targetStore": "919",
+      "targetName": "Spring Hill",
+      "miles": 3.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "814": {
+      "targetStore": "688",
+      "targetName": "Daytona Beach",
+      "miles": 6.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "815": {
+      "targetStore": "2906",
+      "targetName": "Wildwood",
+      "miles": 8.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "817": {
+      "targetStore": "2210",
+      "targetName": "Boynton Beach SE",
+      "miles": 4.0,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "818": {
+      "targetStore": "2067",
+      "targetName": "Boynton Beach West",
+      "miles": 2.0,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "819": {
+      "targetStore": "2248",
+      "targetName": "Port St Lucie",
+      "miles": 7.2,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "820": {
+      "targetStore": "2022",
+      "targetName": "Davie",
+      "miles": 1.5,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "821": {
+      "targetStore": "2427",
+      "targetName": "West Palm Beach",
+      "miles": 2.4,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "822": {
+      "targetStore": "2146",
+      "targetName": "Coral Springs",
+      "miles": 5.8,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "823": {
+      "targetStore": "811",
+      "targetName": "Panama City",
+      "miles": 2.2,
+      "timeZone": "America/Chicago",
+      "region": "target-west-panhandle"
+    },
+    "826": {
+      "targetStore": "1454",
+      "targetName": "Cape Coral",
+      "miles": 2.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "827": {
+      "targetStore": "688",
+      "targetName": "Daytona Beach",
+      "miles": 5.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "828": {
+      "targetStore": "2034",
+      "targetName": "University Parkway",
+      "miles": 3.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "830": {
+      "targetStore": "2376",
+      "targetName": "Orlando - Sodo",
+      "miles": 3.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "831": {
+      "targetStore": "2118",
+      "targetName": "Lutz Dale Mabry Highway",
+      "miles": 1.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "832": {
+      "targetStore": "2109",
+      "targetName": "Hialeah",
+      "miles": 1.1,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "833": {
+      "targetStore": "1966",
+      "targetName": "Sanford",
+      "miles": 1.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "834": {
+      "targetStore": "656",
+      "targetName": "University Plaza",
+      "miles": 3.0,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "835": {
+      "targetStore": "746",
+      "targetName": "Kendall",
+      "miles": 3.1,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "836": {
+      "targetStore": "2967",
+      "targetName": "Winter Haven",
+      "miles": 2.3,
+      "timeZone": null,
+      "region": null
+    },
+    "837": {
+      "targetStore": "1480",
+      "targetName": "Plantation",
+      "miles": 2.7,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "840": {
+      "targetStore": "798",
+      "targetName": "Town \\u0026 Country",
+      "miles": 2.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "843": {
+      "targetStore": "2063",
+      "targetName": "Naples North",
+      "miles": 4.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "847": {
+      "targetStore": "2317",
+      "targetName": "Coconut Point",
+      "miles": 3.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "848": {
+      "targetStore": "2427",
+      "targetName": "West Palm Beach",
+      "miles": 1.9,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "849": {
+      "targetStore": "1853",
+      "targetName": "Ortega",
+      "miles": 5.3,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "850": {
+      "targetStore": "1163",
+      "targetName": "Ft Lauderdale",
+      "miles": 4.1,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "851": {
+      "targetStore": "1935",
+      "targetName": "Royal Palm Beach",
+      "miles": 7.4,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "852": {
+      "targetStore": "3273",
+      "targetName": "Tallahassee FL State U",
+      "miles": 2.0,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "854": {
+      "targetStore": "1454",
+      "targetName": "Cape Coral",
+      "miles": 0.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "855": {
+      "targetStore": "816",
+      "targetName": "Stuart",
+      "miles": 7.0,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "856": {
+      "targetStore": "873",
+      "targetName": "Ocala",
+      "miles": 4.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "857": {
+      "targetStore": "844",
+      "targetName": "Tallahassee",
+      "miles": 5.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "861": {
+      "targetStore": "1337",
+      "targetName": "Deerfield Beach",
+      "miles": 0.9,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "862": {
+      "targetStore": "2062",
+      "targetName": "Mt Dora",
+      "miles": 2.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "864": {
+      "targetStore": "818",
+      "targetName": "Ft Myers",
+      "miles": 3.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "865": {
+      "targetStore": "647",
+      "targetName": "Altamonte Springs",
+      "miles": 3.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "866": {
+      "targetStore": "1820",
+      "targetName": "Clearwater",
+      "miles": 3.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "867": {
+      "targetStore": "1820",
+      "targetName": "Clearwater",
+      "miles": 4.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "871": {
+      "targetStore": "2022",
+      "targetName": "Davie",
+      "miles": 1.5,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "872": {
+      "targetStore": "2092",
+      "targetName": "Deerfield Beach Hillsboro Blvd",
+      "miles": 2.3,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "873": {
+      "targetStore": "1967",
+      "targetName": "Seven Springs",
+      "miles": 0.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "876": {
+      "targetStore": "1382",
+      "targetName": "New Tampa",
+      "miles": 4.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "877": {
+      "targetStore": "2118",
+      "targetName": "Lutz Dale Mabry Highway",
+      "miles": 2.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "878": {
+      "targetStore": "2235",
+      "targetName": "Riverview",
+      "miles": 5.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "879": {
+      "targetStore": "2370",
+      "targetName": "Orlando SW",
+      "miles": 4.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "881": {
+      "targetStore": "2264",
+      "targetName": "Winter Garden",
+      "miles": 1.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "884": {
+      "targetStore": "1974",
+      "targetName": "Jacksonville St Johns",
+      "miles": 2.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "885": {
+      "targetStore": "2085",
+      "targetName": "Destin",
+      "miles": 10.1,
+      "timeZone": "America/Chicago",
+      "region": "target-west-panhandle"
+    },
+    "886": {
+      "targetStore": "2947",
+      "targetName": "Lake Nona",
+      "miles": 4.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "887": {
+      "targetStore": "844",
+      "targetName": "Tallahassee",
+      "miles": 2.0,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "889": {
+      "targetStore": "746",
+      "targetName": "Kendall",
+      "miles": 2.1,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "890": {
+      "targetStore": "2235",
+      "targetName": "Riverview",
+      "miles": 1.0,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "891": {
+      "targetStore": "652",
+      "targetName": "Boot Ranch",
+      "miles": 1.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "893": {
+      "targetStore": "1053",
+      "targetName": "Merritt Island",
+      "miles": 0.3,
+      "timeZone": null,
+      "region": null
+    },
+    "894": {
+      "targetStore": "1935",
+      "targetName": "Royal Palm Beach",
+      "miles": 3.2,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "895": {
+      "targetStore": "1110",
+      "targetName": "Greenacres",
+      "miles": 1.6,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "896": {
+      "targetStore": "740",
+      "targetName": "Mary Esther",
+      "miles": 13.1,
+      "timeZone": "America/Chicago",
+      "region": "target-west-panhandle"
+    },
+    "897": {
+      "targetStore": "1760",
+      "targetName": "Waterford Lakes",
+      "miles": 4.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "898": {
+      "targetStore": "1050",
+      "targetName": "Vero Beach",
+      "miles": 3.9,
+      "timeZone": null,
+      "region": null
+    },
+    "1003": {
+      "targetStore": "1038",
+      "targetName": "North Miami",
+      "miles": 2.0,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1004": {
+      "targetStore": "3396",
+      "targetName": "Bradenton Beach",
+      "miles": 0.1,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1005": {
+      "targetStore": "2208",
+      "targetName": "Pier Park",
+      "miles": 7.0,
+      "timeZone": "America/Chicago",
+      "region": "target-west-panhandle"
+    },
+    "1006": {
+      "targetStore": "1941",
+      "targetName": "Lake Park/Palm Beach Gardens",
+      "miles": 4.0,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1007": {
+      "targetStore": "1454",
+      "targetName": "Cape Coral",
+      "miles": 4.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1009": {
+      "targetStore": "3383",
+      "targetName": "Miami Downtown",
+      "miles": 1.1,
+      "timeZone": null,
+      "region": null
+    },
+    "1011": {
+      "targetStore": "652",
+      "targetName": "Boot Ranch",
+      "miles": 4.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1013": {
+      "targetStore": "690",
+      "targetName": "Port Charlotte",
+      "miles": 0.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1014": {
+      "targetStore": "816",
+      "targetName": "Stuart",
+      "miles": 5.1,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1015": {
+      "targetStore": "1760",
+      "targetName": "Waterford Lakes",
+      "miles": 6.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1017": {
+      "targetStore": "1038",
+      "targetName": "North Miami",
+      "miles": 0.3,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1018": {
+      "targetStore": "642",
+      "targetName": "Delray Beach",
+      "miles": 3.7,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1020": {
+      "targetStore": "1967",
+      "targetName": "Seven Springs",
+      "miles": 4.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1022": {
+      "targetStore": "1300",
+      "targetName": "Jacksonville Mandarin",
+      "miles": 1.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1023": {
+      "targetStore": "799",
+      "targetName": "North Sarasota Fruitville Rd",
+      "miles": 5.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1028": {
+      "targetStore": "967",
+      "targetName": "Jacksonville Beach",
+      "miles": 7.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1029": {
+      "targetStore": "3424",
+      "targetName": "Homestead",
+      "miles": 1.9,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1030": {
+      "targetStore": "2248",
+      "targetName": "Port St Lucie",
+      "miles": 0.3,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1032": {
+      "targetStore": "2235",
+      "targetName": "Riverview",
+      "miles": 7.0,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1034": {
+      "targetStore": "654",
+      "targetName": "Largo",
+      "miles": 0.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1035": {
+      "targetStore": "1050",
+      "targetName": "Vero Beach",
+      "miles": 9.5,
+      "timeZone": null,
+      "region": null
+    },
+    "1036": {
+      "targetStore": "1163",
+      "targetName": "Ft Lauderdale",
+      "miles": 3.1,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1037": {
+      "targetStore": "1853",
+      "targetName": "Ortega",
+      "miles": 6.4,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1038": {
+      "targetStore": "687",
+      "targetName": "Gainesville",
+      "miles": 1.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1039": {
+      "targetStore": "2369",
+      "targetName": "Fort Myers North",
+      "miles": 6.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1040": {
+      "targetStore": "1480",
+      "targetName": "Plantation",
+      "miles": 0.7,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1041": {
+      "targetStore": "2210",
+      "targetName": "Boynton Beach SE",
+      "miles": 1.5,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1042": {
+      "targetStore": "2364",
+      "targetName": "Palm Coast",
+      "miles": 8.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1045": {
+      "targetStore": "2947",
+      "targetName": "Lake Nona",
+      "miles": 9.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1046": {
+      "targetStore": "1935",
+      "targetName": "Royal Palm Beach",
+      "miles": 2.5,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1048": {
+      "targetStore": "649",
+      "targetName": "East Colonial",
+      "miles": 1.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1049": {
+      "targetStore": "1941",
+      "targetName": "Lake Park/Palm Beach Gardens",
+      "miles": 11.2,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1050": {
+      "targetStore": "1941",
+      "targetName": "Lake Park/Palm Beach Gardens",
+      "miles": 7.4,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1051": {
+      "targetStore": "844",
+      "targetName": "Tallahassee",
+      "miles": 0.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1058": {
+      "targetStore": "689",
+      "targetName": "Melbourne",
+      "miles": 5.9,
+      "timeZone": null,
+      "region": null
+    },
+    "1062": {
+      "targetStore": "746",
+      "targetName": "Kendall",
+      "miles": 4.1,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1066": {
+      "targetStore": "1300",
+      "targetName": "Jacksonville Mandarin",
+      "miles": 0.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1067": {
+      "targetStore": "2067",
+      "targetName": "Boynton Beach West",
+      "miles": 2.4,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1068": {
+      "targetStore": "1512",
+      "targetName": "Miramar",
+      "miles": 2.3,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1070": {
+      "targetStore": "898",
+      "targetName": "Casselberry",
+      "miles": 3.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1072": {
+      "targetStore": "3420",
+      "targetName": "Miami NW 7th Street",
+      "miles": 3.2,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1076": {
+      "targetStore": "2366",
+      "targetName": "NE Polk County",
+      "miles": 8.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1079": {
+      "targetStore": "920",
+      "targetName": "Pembroke Pines",
+      "miles": 5.6,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1080": {
+      "targetStore": "2906",
+      "targetName": "Wildwood",
+      "miles": 4.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1084": {
+      "targetStore": "1300",
+      "targetName": "Jacksonville Mandarin",
+      "miles": 5.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1088": {
+      "targetStore": "2289",
+      "targetName": "Tampa West",
+      "miles": 2.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1090": {
+      "targetStore": "3420",
+      "targetName": "Miami NW 7th Street",
+      "miles": 1.9,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1092": {
+      "targetStore": "1760",
+      "targetName": "Waterford Lakes",
+      "miles": 3.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1093": {
+      "targetStore": "816",
+      "targetName": "Stuart",
+      "miles": 7.7,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1094": {
+      "targetStore": "1163",
+      "targetName": "Ft Lauderdale",
+      "miles": 2.2,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1097": {
+      "targetStore": "1163",
+      "targetName": "Ft Lauderdale",
+      "miles": 5.0,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1098": {
+      "targetStore": "1053",
+      "targetName": "Merritt Island",
+      "miles": 6.0,
+      "timeZone": null,
+      "region": null
+    },
+    "1099": {
+      "targetStore": "669",
+      "targetName": "Southside",
+      "miles": 9.5,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1101": {
+      "targetStore": "1790",
+      "targetName": "Hunters Creek",
+      "miles": 2.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1104": {
+      "targetStore": "1110",
+      "targetName": "Greenacres",
+      "miles": 3.6,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1105": {
+      "targetStore": "669",
+      "targetName": "Southside",
+      "miles": 3.7,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1106": {
+      "targetStore": "2264",
+      "targetName": "Winter Garden",
+      "miles": 3.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1107": {
+      "targetStore": "2065",
+      "targetName": "Wellington South",
+      "miles": 4.5,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1108": {
+      "targetStore": "1075",
+      "targetName": "Cutler Ridge",
+      "miles": 1.3,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1109": {
+      "targetStore": "1480",
+      "targetName": "Plantation",
+      "miles": 3.7,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1111": {
+      "targetStore": "687",
+      "targetName": "Gainesville",
+      "miles": 3.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1113": {
+      "targetStore": "2235",
+      "targetName": "Riverview",
+      "miles": 9.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1114": {
+      "targetStore": "2265",
+      "targetName": "Coral Springs NW",
+      "miles": 2.5,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1115": {
+      "targetStore": "1497",
+      "targetName": "Fleming Island",
+      "miles": 4.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1117": {
+      "targetStore": "652",
+      "targetName": "Boot Ranch",
+      "miles": 3.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1121": {
+      "targetStore": "2146",
+      "targetName": "Coral Springs",
+      "miles": 0.9,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1122": {
+      "targetStore": "2032",
+      "targetName": "Winter Park",
+      "miles": 4.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1123": {
+      "targetStore": "874",
+      "targetName": "Orange City",
+      "miles": 7.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1124": {
+      "targetStore": "1480",
+      "targetName": "Plantation",
+      "miles": 4.1,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1125": {
+      "targetStore": "1974",
+      "targetName": "Jacksonville St Johns",
+      "miles": 0.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1127": {
+      "targetStore": "845",
+      "targetName": "Lake Mary",
+      "miles": 0.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1128": {
+      "targetStore": "816",
+      "targetName": "Stuart",
+      "miles": 3.9,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1129": {
+      "targetStore": "2196",
+      "targetName": "Miami Lakes",
+      "miles": 2.3,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1131": {
+      "targetStore": "2376",
+      "targetName": "Orlando - Sodo",
+      "miles": 1.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1132": {
+      "targetStore": "2489",
+      "targetName": "Brooksville",
+      "miles": 6.0,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1135": {
+      "targetStore": "2235",
+      "targetName": "Riverview",
+      "miles": 8.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1136": {
+      "targetStore": "3424",
+      "targetName": "Homestead",
+      "miles": 0.4,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1137": {
+      "targetStore": "2265",
+      "targetName": "Coral Springs NW",
+      "miles": 2.3,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1138": {
+      "targetStore": "2364",
+      "targetName": "Palm Coast",
+      "miles": 0.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1140": {
+      "targetStore": "967",
+      "targetName": "Jacksonville Beach",
+      "miles": 2.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1142": {
+      "targetStore": "2118",
+      "targetName": "Lutz Dale Mabry Highway",
+      "miles": 6.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1144": {
+      "targetStore": "1110",
+      "targetName": "Greenacres",
+      "miles": 2.0,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1147": {
+      "targetStore": "2316",
+      "targetName": "Cape Coral North",
+      "miles": 2.0,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1149": {
+      "targetStore": "1023",
+      "targetName": "Park \\u0026 Tyrone",
+      "miles": 3.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1150": {
+      "targetStore": "1050",
+      "targetName": "Vero Beach",
+      "miles": 4.0,
+      "timeZone": null,
+      "region": null
+    },
+    "1151": {
+      "targetStore": "968",
+      "targetName": "Bird Road",
+      "miles": 1.1,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1152": {
+      "targetStore": "2927",
+      "targetName": "Bradenton Heritage Harbor",
+      "miles": 4.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1153": {
+      "targetStore": "2034",
+      "targetName": "University Parkway",
+      "miles": 3.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1155": {
+      "targetStore": "2906",
+      "targetName": "Wildwood",
+      "miles": 3.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1156": {
+      "targetStore": "2316",
+      "targetName": "Cape Coral North",
+      "miles": 4.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1158": {
+      "targetStore": "2264",
+      "targetName": "Winter Garden",
+      "miles": 2.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1159": {
+      "targetStore": "2092",
+      "targetName": "Deerfield Beach Hillsboro Blvd",
+      "miles": 3.1,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1160": {
+      "targetStore": "1820",
+      "targetName": "Clearwater",
+      "miles": 1.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1167": {
+      "targetStore": "2366",
+      "targetName": "NE Polk County",
+      "miles": 3.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1168": {
+      "targetStore": "1519",
+      "targetName": "Clermont",
+      "miles": 7.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1169": {
+      "targetStore": "2233",
+      "targetName": "Jacksonville West",
+      "miles": 2.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1170": {
+      "targetStore": "655",
+      "targetName": "North Dale Mabry",
+      "miles": 2.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1171": {
+      "targetStore": "1299",
+      "targetName": "Lakeland South",
+      "miles": 5.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1173": {
+      "targetStore": "811",
+      "targetName": "Panama City",
+      "miles": 6.5,
+      "timeZone": "America/Chicago",
+      "region": "target-west-panhandle"
+    },
+    "1174": {
+      "targetStore": "2264",
+      "targetName": "Winter Garden",
+      "miles": 6.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1176": {
+      "targetStore": "1853",
+      "targetName": "Ortega",
+      "miles": 4.4,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1177": {
+      "targetStore": "645",
+      "targetName": "Regency",
+      "miles": 2.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1179": {
+      "targetStore": "1918",
+      "targetName": "Kissimmee West",
+      "miles": 5.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1180": {
+      "targetStore": "690",
+      "targetName": "Port Charlotte",
+      "miles": 3.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1181": {
+      "targetStore": "1918",
+      "targetName": "Kissimmee West",
+      "miles": 10.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1182": {
+      "targetStore": "2040",
+      "targetName": "Tampa Central Walter's Crossing",
+      "miles": 1.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1187": {
+      "targetStore": "874",
+      "targetName": "Orange City",
+      "miles": 6.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1189": {
+      "targetStore": "686",
+      "targetName": "Pensacola",
+      "miles": 8.0,
+      "timeZone": "America/Chicago",
+      "region": "target-west-panhandle"
+    },
+    "1191": {
+      "targetStore": "3354",
+      "targetName": "Orlando Vineland",
+      "miles": 3.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1192": {
+      "targetStore": "687",
+      "targetName": "Gainesville",
+      "miles": 42.2,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1193": {
+      "targetStore": "2900",
+      "targetName": "Lecanto",
+      "miles": 12.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1194": {
+      "targetStore": "1918",
+      "targetName": "Kissimmee West",
+      "miles": 2.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1195": {
+      "targetStore": "2366",
+      "targetName": "NE Polk County",
+      "miles": 3.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1196": {
+      "targetStore": "2919",
+      "targetName": "Wesley Chapel Grove",
+      "miles": 6.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1198": {
+      "targetStore": "919",
+      "targetName": "Spring Hill",
+      "miles": 5.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1199": {
+      "targetStore": "1023",
+      "targetName": "Park \\u0026 Tyrone",
+      "miles": 2.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1201": {
+      "targetStore": "873",
+      "targetName": "Ocala",
+      "miles": 8.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1204": {
+      "targetStore": "2967",
+      "targetName": "Winter Haven",
+      "miles": 1.0,
+      "timeZone": null,
+      "region": null
+    },
+    "1208": {
+      "targetStore": "899",
+      "targetName": "Naples",
+      "miles": 5.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1209": {
+      "targetStore": "3269",
+      "targetName": "South Beach",
+      "miles": 0.1,
+      "timeZone": null,
+      "region": null
+    },
+    "1210": {
+      "targetStore": "1497",
+      "targetName": "Fleming Island",
+      "miles": 2.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1212": {
+      "targetStore": "1299",
+      "targetName": "Lakeland South",
+      "miles": 9.0,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1214": {
+      "targetStore": "1934",
+      "targetName": "Viera",
+      "miles": 8.2,
+      "timeZone": null,
+      "region": null
+    },
+    "1215": {
+      "targetStore": "813",
+      "targetName": "Venice",
+      "miles": 3.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1216": {
+      "targetStore": "2947",
+      "targetName": "Lake Nona",
+      "miles": 11.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1219": {
+      "targetStore": "2118",
+      "targetName": "Lutz Dale Mabry Highway",
+      "miles": 2.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1221": {
+      "targetStore": "2067",
+      "targetName": "Boynton Beach West",
+      "miles": 1.2,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1223": {
+      "targetStore": "1853",
+      "targetName": "Ortega",
+      "miles": 5.5,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1225": {
+      "targetStore": "2279",
+      "targetName": "Pace",
+      "miles": 0.1,
+      "timeZone": "America/Chicago",
+      "region": "target-west-panhandle"
+    },
+    "1229": {
+      "targetStore": "3424",
+      "targetName": "Homestead",
+      "miles": 2.7,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1230": {
+      "targetStore": "3420",
+      "targetName": "Miami NW 7th Street",
+      "miles": 1.9,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1231": {
+      "targetStore": "1294",
+      "targetName": "St Augustine",
+      "miles": 3.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1236": {
+      "targetStore": "1038",
+      "targetName": "North Miami",
+      "miles": 1.0,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1237": {
+      "targetStore": "816",
+      "targetName": "Stuart",
+      "miles": 1.1,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1239": {
+      "targetStore": "1294",
+      "targetName": "St Augustine",
+      "miles": 11.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1241": {
+      "targetStore": "2208",
+      "targetName": "Pier Park",
+      "miles": 3.8,
+      "timeZone": "America/Chicago",
+      "region": "target-west-panhandle"
+    },
+    "1243": {
+      "targetStore": "669",
+      "targetName": "Southside",
+      "miles": 9.6,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1245": {
+      "targetStore": "2919",
+      "targetName": "Wesley Chapel Grove",
+      "miles": 10.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1246": {
+      "targetStore": "2067",
+      "targetName": "Boynton Beach West",
+      "miles": 1.3,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1247": {
+      "targetStore": "1075",
+      "targetName": "Cutler Ridge",
+      "miles": 1.8,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1252": {
+      "targetStore": "2063",
+      "targetName": "Naples North",
+      "miles": 19.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1257": {
+      "targetStore": "2364",
+      "targetName": "Palm Coast",
+      "miles": 4.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1258": {
+      "targetStore": "2085",
+      "targetName": "Destin",
+      "miles": 16.0,
+      "timeZone": "America/Chicago",
+      "region": "target-west-panhandle"
+    },
+    "1259": {
+      "targetStore": "1795",
+      "targetName": "Port Orange",
+      "miles": 1.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1260": {
+      "targetStore": "1051",
+      "targetName": "Gandy",
+      "miles": 11.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1262": {
+      "targetStore": "818",
+      "targetName": "Ft Myers",
+      "miles": 3.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1264": {
+      "targetStore": "2109",
+      "targetName": "Hialeah",
+      "miles": 2.5,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1267": {
+      "targetStore": "799",
+      "targetName": "North Sarasota Fruitville Rd",
+      "miles": 4.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1269": {
+      "targetStore": "2062",
+      "targetName": "Mt Dora",
+      "miles": 1.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1270": {
+      "targetStore": "1299",
+      "targetName": "Lakeland South",
+      "miles": 1.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1271": {
+      "targetStore": "1967",
+      "targetName": "Seven Springs",
+      "miles": 10.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1273": {
+      "targetStore": "1075",
+      "targetName": "Cutler Ridge",
+      "miles": 3.8,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1274": {
+      "targetStore": "2067",
+      "targetName": "Boynton Beach West",
+      "miles": 5.1,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1275": {
+      "targetStore": "2062",
+      "targetName": "Mt Dora",
+      "miles": 3.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1277": {
+      "targetStore": "812",
+      "targetName": "Brandon",
+      "miles": 4.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1278": {
+      "targetStore": "1294",
+      "targetName": "St Augustine",
+      "miles": 3.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1280": {
+      "targetStore": "2369",
+      "targetName": "Fort Myers North",
+      "miles": 0.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1282": {
+      "targetStore": "2489",
+      "targetName": "Brooksville",
+      "miles": 3.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1283": {
+      "targetStore": "645",
+      "targetName": "Regency",
+      "miles": 3.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1284": {
+      "targetStore": "2248",
+      "targetName": "Port St Lucie",
+      "miles": 3.5,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1285": {
+      "targetStore": "2032",
+      "targetName": "Winter Park",
+      "miles": 2.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1287": {
+      "targetStore": "690",
+      "targetName": "Port Charlotte",
+      "miles": 4.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1288": {
+      "targetStore": "3420",
+      "targetName": "Miami NW 7th Street",
+      "miles": 0.7,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1289": {
+      "targetStore": "873",
+      "targetName": "Ocala",
+      "miles": 3.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1290": {
+      "targetStore": "688",
+      "targetName": "Daytona Beach",
+      "miles": 9.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1295": {
+      "targetStore": "2032",
+      "targetName": "Winter Park",
+      "miles": 2.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1296": {
+      "targetStore": "2445",
+      "targetName": "Pensacola West",
+      "miles": 5.1,
+      "timeZone": "America/Chicago",
+      "region": "target-west-panhandle"
+    },
+    "1297": {
+      "targetStore": "1163",
+      "targetName": "Ft Lauderdale",
+      "miles": 2.0,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1300": {
+      "targetStore": "1820",
+      "targetName": "Clearwater",
+      "miles": 2.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1301": {
+      "targetStore": "2022",
+      "targetName": "Davie",
+      "miles": 2.2,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1302": {
+      "targetStore": "818",
+      "targetName": "Ft Myers",
+      "miles": 1.0,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1303": {
+      "targetStore": "740",
+      "targetName": "Mary Esther",
+      "miles": 4.1,
+      "timeZone": "America/Chicago",
+      "region": "target-west-panhandle"
+    },
+    "1304": {
+      "targetStore": "1966",
+      "targetName": "Sanford",
+      "miles": 1.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1305": {
+      "targetStore": "2927",
+      "targetName": "Bradenton Heritage Harbor",
+      "miles": 3.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1306": {
+      "targetStore": "1973",
+      "targetName": "Tallahassee North",
+      "miles": 4.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1309": {
+      "targetStore": "654",
+      "targetName": "Largo",
+      "miles": 2.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1311": {
+      "targetStore": "2265",
+      "targetName": "Coral Springs NW",
+      "miles": 2.7,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1312": {
+      "targetStore": "687",
+      "targetName": "Gainesville",
+      "miles": 0.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1316": {
+      "targetStore": "686",
+      "targetName": "Pensacola",
+      "miles": 0.4,
+      "timeZone": "America/Chicago",
+      "region": "target-west-panhandle"
+    },
+    "1317": {
+      "targetStore": "1273",
+      "targetName": "Pensacola NE",
+      "miles": 0.1,
+      "timeZone": "America/Chicago",
+      "region": "target-west-panhandle"
+    },
+    "1318": {
+      "targetStore": "686",
+      "targetName": "Pensacola",
+      "miles": 5.4,
+      "timeZone": "America/Chicago",
+      "region": "target-west-panhandle"
+    },
+    "1320": {
+      "targetStore": "1023",
+      "targetName": "Park \\u0026 Tyrone",
+      "miles": 3.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1321": {
+      "targetStore": "2064",
+      "targetName": "Pinellas Park",
+      "miles": 8.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1324": {
+      "targetStore": "2289",
+      "targetName": "Tampa West",
+      "miles": 2.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1325": {
+      "targetStore": "2317",
+      "targetName": "Coconut Point",
+      "miles": 4.0,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1326": {
+      "targetStore": "817",
+      "targetName": "Bradenton",
+      "miles": 2.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1327": {
+      "targetStore": "1454",
+      "targetName": "Cape Coral",
+      "miles": 3.0,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1328": {
+      "targetStore": "2316",
+      "targetName": "Cape Coral North",
+      "miles": 0.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1330": {
+      "targetStore": "874",
+      "targetName": "Orange City",
+      "miles": 1.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1333": {
+      "targetStore": "1941",
+      "targetName": "Lake Park/Palm Beach Gardens",
+      "miles": 8.8,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1335": {
+      "targetStore": "654",
+      "targetName": "Largo",
+      "miles": 2.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1337": {
+      "targetStore": "899",
+      "targetName": "Naples",
+      "miles": 3.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1338": {
+      "targetStore": "1760",
+      "targetName": "Waterford Lakes",
+      "miles": 3.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1339": {
+      "targetStore": "2364",
+      "targetName": "Palm Coast",
+      "miles": 5.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1340": {
+      "targetStore": "652",
+      "targetName": "Boot Ranch",
+      "miles": 2.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1341": {
+      "targetStore": "652",
+      "targetName": "Boot Ranch",
+      "miles": 0.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1342": {
+      "targetStore": "3396",
+      "targetName": "Bradenton Beach",
+      "miles": 4.1,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1343": {
+      "targetStore": "1273",
+      "targetName": "Pensacola NE",
+      "miles": 5.3,
+      "timeZone": "America/Chicago",
+      "region": "target-west-panhandle"
+    },
+    "1344": {
+      "targetStore": "2064",
+      "targetName": "Pinellas Park",
+      "miles": 0.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1345": {
+      "targetStore": "1480",
+      "targetName": "Plantation",
+      "miles": 0.9,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1347": {
+      "targetStore": "2967",
+      "targetName": "Winter Haven",
+      "miles": 36.6,
+      "timeZone": null,
+      "region": null
+    },
+    "1348": {
+      "targetStore": "1023",
+      "targetName": "Park \\u0026 Tyrone",
+      "miles": 3.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1350": {
+      "targetStore": "816",
+      "targetName": "Stuart",
+      "miles": 2.7,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1351": {
+      "targetStore": "2085",
+      "targetName": "Destin",
+      "miles": 22.3,
+      "timeZone": "America/Chicago",
+      "region": null
+    },
+    "1352": {
+      "targetStore": "2316",
+      "targetName": "Cape Coral North",
+      "miles": 5.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1353": {
+      "targetStore": "689",
+      "targetName": "Melbourne",
+      "miles": 0.4,
+      "timeZone": null,
+      "region": null
+    },
+    "1357": {
+      "targetStore": "3378",
+      "targetName": "Orlando Flamingo Crossings",
+      "miles": 4.2,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1358": {
+      "targetStore": "2269",
+      "targetName": "Titusville",
+      "miles": 4.5,
+      "timeZone": null,
+      "region": null
+    },
+    "1359": {
+      "targetStore": "1941",
+      "targetName": "Lake Park/Palm Beach Gardens",
+      "miles": 2.5,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1361": {
+      "targetStore": "2092",
+      "targetName": "Deerfield Beach Hillsboro Blvd",
+      "miles": 2.0,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1365": {
+      "targetStore": "873",
+      "targetName": "Ocala",
+      "miles": 3.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1366": {
+      "targetStore": "1299",
+      "targetName": "Lakeland South",
+      "miles": 5.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1367": {
+      "targetStore": "1921",
+      "targetName": "Jacksonville East",
+      "miles": 4.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1368": {
+      "targetStore": "1941",
+      "targetName": "Lake Park/Palm Beach Gardens",
+      "miles": 4.2,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1371": {
+      "targetStore": "2235",
+      "targetName": "Riverview",
+      "miles": 1.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1372": {
+      "targetStore": "799",
+      "targetName": "North Sarasota Fruitville Rd",
+      "miles": 4.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1373": {
+      "targetStore": "656",
+      "targetName": "University Plaza",
+      "miles": 2.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1374": {
+      "targetStore": "1050",
+      "targetName": "Vero Beach",
+      "miles": 4.0,
+      "timeZone": null,
+      "region": null
+    },
+    "1376": {
+      "targetStore": "687",
+      "targetName": "Gainesville",
+      "miles": 3.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1378": {
+      "targetStore": "816",
+      "targetName": "Stuart",
+      "miles": 3.7,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1381": {
+      "targetStore": "2032",
+      "targetName": "Winter Park",
+      "miles": 2.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1382": {
+      "targetStore": "1038",
+      "targetName": "North Miami",
+      "miles": 4.3,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1384": {
+      "targetStore": "1110",
+      "targetName": "Greenacres",
+      "miles": 4.9,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1385": {
+      "targetStore": "799",
+      "targetName": "North Sarasota Fruitville Rd",
+      "miles": 3.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1386": {
+      "targetStore": "2109",
+      "targetName": "Hialeah",
+      "miles": 2.1,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1387": {
+      "targetStore": "2032",
+      "targetName": "Winter Park",
+      "miles": 0.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1388": {
+      "targetStore": "649",
+      "targetName": "East Colonial",
+      "miles": 2.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1389": {
+      "targetStore": "746",
+      "targetName": "Kendall",
+      "miles": 3.4,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1393": {
+      "targetStore": "1163",
+      "targetName": "Ft Lauderdale",
+      "miles": 4.6,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1394": {
+      "targetStore": "2064",
+      "targetName": "Pinellas Park",
+      "miles": 3.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1395": {
+      "targetStore": "2427",
+      "targetName": "West Palm Beach",
+      "miles": 2.8,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1396": {
+      "targetStore": "2264",
+      "targetName": "Winter Garden",
+      "miles": 5.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1397": {
+      "targetStore": "3383",
+      "targetName": "Miami Downtown",
+      "miles": 1.1,
+      "timeZone": null,
+      "region": null
+    },
+    "1398": {
+      "targetStore": "1934",
+      "targetName": "Viera",
+      "miles": 3.0,
+      "timeZone": null,
+      "region": null
+    },
+    "1399": {
+      "targetStore": "2967",
+      "targetName": "Winter Haven",
+      "miles": 9.6,
+      "timeZone": null,
+      "region": null
+    },
+    "1401": {
+      "targetStore": "844",
+      "targetName": "Tallahassee",
+      "miles": 2.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1405": {
+      "targetStore": "2210",
+      "targetName": "Boynton Beach SE",
+      "miles": 2.2,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1406": {
+      "targetStore": "2155",
+      "targetName": "Yulee",
+      "miles": 0.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1407": {
+      "targetStore": "2316",
+      "targetName": "Cape Coral North",
+      "miles": 4.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1408": {
+      "targetStore": "2947",
+      "targetName": "Lake Nona",
+      "miles": 6.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1410": {
+      "targetStore": "1859",
+      "targetName": "Lakeland North",
+      "miles": 2.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1413": {
+      "targetStore": "652",
+      "targetName": "Boot Ranch",
+      "miles": 4.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1414": {
+      "targetStore": "665",
+      "targetName": "Sarasota Tamiami Trail",
+      "miles": 6.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1421": {
+      "targetStore": "2269",
+      "targetName": "Titusville",
+      "miles": 1.0,
+      "timeZone": null,
+      "region": null
+    },
+    "1423": {
+      "targetStore": "2843",
+      "targetName": "Miami SW 104th Street",
+      "miles": 1.9,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1424": {
+      "targetStore": "2210",
+      "targetName": "Boynton Beach SE",
+      "miles": 2.6,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1427": {
+      "targetStore": "844",
+      "targetName": "Tallahassee",
+      "miles": 3.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1428": {
+      "targetStore": "647",
+      "targetName": "Altamonte Springs",
+      "miles": 1.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1429": {
+      "targetStore": "968",
+      "targetName": "Bird Road",
+      "miles": 2.1,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1430": {
+      "targetStore": "2947",
+      "targetName": "Lake Nona",
+      "miles": 3.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1431": {
+      "targetStore": "1918",
+      "targetName": "Kissimmee West",
+      "miles": 3.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1432": {
+      "targetStore": "817",
+      "targetName": "Bradenton",
+      "miles": 5.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1433": {
+      "targetStore": "813",
+      "targetName": "Venice",
+      "miles": 6.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1434": {
+      "targetStore": "899",
+      "targetName": "Naples",
+      "miles": 3.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1437": {
+      "targetStore": "967",
+      "targetName": "Jacksonville Beach",
+      "miles": 3.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1438": {
+      "targetStore": "690",
+      "targetName": "Port Charlotte",
+      "miles": 5.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1439": {
+      "targetStore": "3354",
+      "targetName": "Orlando Vineland",
+      "miles": 4.0,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1440": {
+      "targetStore": "1760",
+      "targetName": "Waterford Lakes",
+      "miles": 1.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1441": {
+      "targetStore": "655",
+      "targetName": "North Dale Mabry",
+      "miles": 1.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1443": {
+      "targetStore": "2369",
+      "targetName": "Fort Myers North",
+      "miles": 9.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1444": {
+      "targetStore": "874",
+      "targetName": "Orange City",
+      "miles": 9.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1445": {
+      "targetStore": "3424",
+      "targetName": "Homestead",
+      "miles": 104.6,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1447": {
+      "targetStore": "2927",
+      "targetName": "Bradenton Heritage Harbor",
+      "miles": 4.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1448": {
+      "targetStore": "2900",
+      "targetName": "Lecanto",
+      "miles": 9.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1449": {
+      "targetStore": "2317",
+      "targetName": "Coconut Point",
+      "miles": 5.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1450": {
+      "targetStore": "1795",
+      "targetName": "Port Orange",
+      "miles": 0.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1452": {
+      "targetStore": "2210",
+      "targetName": "Boynton Beach SE",
+      "miles": 0.5,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1454": {
+      "targetStore": "877",
+      "targetName": "Hollywood",
+      "miles": 2.5,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1455": {
+      "targetStore": "1795",
+      "targetName": "Port Orange",
+      "miles": 4.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1456": {
+      "targetStore": "1131",
+      "targetName": "St Petersburg Gateway",
+      "miles": 2.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1457": {
+      "targetStore": "1023",
+      "targetName": "Park \\u0026 Tyrone",
+      "miles": 2.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1458": {
+      "targetStore": "899",
+      "targetName": "Naples",
+      "miles": 5.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1459": {
+      "targetStore": "1337",
+      "targetName": "Deerfield Beach",
+      "miles": 4.7,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1461": {
+      "targetStore": "2085",
+      "targetName": "Destin",
+      "miles": 8.8,
+      "timeZone": "America/Chicago",
+      "region": "target-west-panhandle"
+    },
+    "1465": {
+      "targetStore": "1075",
+      "targetName": "Cutler Ridge",
+      "miles": 2.0,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1467": {
+      "targetStore": "2848",
+      "targetName": "Miami Flagler",
+      "miles": 0.2,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1468": {
+      "targetStore": "645",
+      "targetName": "Regency",
+      "miles": 3.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1469": {
+      "targetStore": "815",
+      "targetName": "Sawgrass",
+      "miles": 4.4,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1471": {
+      "targetStore": "654",
+      "targetName": "Largo",
+      "miles": 3.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1472": {
+      "targetStore": "2248",
+      "targetName": "Port St Lucie",
+      "miles": 1.8,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1477": {
+      "targetStore": "873",
+      "targetName": "Ocala",
+      "miles": 1.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1487": {
+      "targetStore": "2906",
+      "targetName": "Wildwood",
+      "miles": 1.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1488": {
+      "targetStore": "649",
+      "targetName": "East Colonial",
+      "miles": 3.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1491": {
+      "targetStore": "2427",
+      "targetName": "West Palm Beach",
+      "miles": 2.9,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1492": {
+      "targetStore": "2109",
+      "targetName": "Hialeah",
+      "miles": 3.3,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1493": {
+      "targetStore": "2364",
+      "targetName": "Palm Coast",
+      "miles": 5.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1494": {
+      "targetStore": "3350",
+      "targetName": "Coral Gables",
+      "miles": 1.8,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1495": {
+      "targetStore": "3424",
+      "targetName": "Homestead",
+      "miles": 39.4,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1496": {
+      "targetStore": "2919",
+      "targetName": "Wesley Chapel Grove",
+      "miles": 12.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1497": {
+      "targetStore": "2427",
+      "targetName": "West Palm Beach",
+      "miles": 1.2,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1499": {
+      "targetStore": "2062",
+      "targetName": "Mt Dora",
+      "miles": 7.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1500": {
+      "targetStore": "874",
+      "targetName": "Orange City",
+      "miles": 4.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1501": {
+      "targetStore": "649",
+      "targetName": "East Colonial",
+      "miles": 4.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1502": {
+      "targetStore": "2947",
+      "targetName": "Lake Nona",
+      "miles": 3.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1505": {
+      "targetStore": "687",
+      "targetName": "Gainesville",
+      "miles": 15.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1506": {
+      "targetStore": "1051",
+      "targetName": "Gandy",
+      "miles": 0.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1507": {
+      "targetStore": "2906",
+      "targetName": "Wildwood",
+      "miles": 4.0,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1513": {
+      "targetStore": "1967",
+      "targetName": "Seven Springs",
+      "miles": 3.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1517": {
+      "targetStore": "2967",
+      "targetName": "Winter Haven",
+      "miles": 40.6,
+      "timeZone": null,
+      "region": null
+    },
+    "1522": {
+      "targetStore": "686",
+      "targetName": "Pensacola",
+      "miles": 3.1,
+      "timeZone": "America/Chicago",
+      "region": "target-west-panhandle"
+    },
+    "1523": {
+      "targetStore": "2235",
+      "targetName": "Riverview",
+      "miles": 4.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1526": {
+      "targetStore": "920",
+      "targetName": "Pembroke Pines",
+      "miles": 2.7,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1527": {
+      "targetStore": "2063",
+      "targetName": "Naples North",
+      "miles": 8.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1528": {
+      "targetStore": "690",
+      "targetName": "Port Charlotte",
+      "miles": 23.2,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1530": {
+      "targetStore": "1294",
+      "targetName": "St Augustine",
+      "miles": 4.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1531": {
+      "targetStore": "2064",
+      "targetName": "Pinellas Park",
+      "miles": 5.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1534": {
+      "targetStore": "798",
+      "targetName": "Town \\u0026 Country",
+      "miles": 2.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1535": {
+      "targetStore": "2062",
+      "targetName": "Mt Dora",
+      "miles": 5.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1536": {
+      "targetStore": "1074",
+      "targetName": "Aventura",
+      "miles": 2.1,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1537": {
+      "targetStore": "686",
+      "targetName": "Pensacola",
+      "miles": 10.4,
+      "timeZone": "America/Chicago",
+      "region": "target-west-panhandle"
+    },
+    "1538": {
+      "targetStore": "1935",
+      "targetName": "Royal Palm Beach",
+      "miles": 5.8,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1541": {
+      "targetStore": "1023",
+      "targetName": "Park \\u0026 Tyrone",
+      "miles": 7.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1547": {
+      "targetStore": "690",
+      "targetName": "Port Charlotte",
+      "miles": 52.1,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1549": {
+      "targetStore": "2040",
+      "targetName": "Tampa Central Walter's Crossing",
+      "miles": 3.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1553": {
+      "targetStore": "2034",
+      "targetName": "University Parkway",
+      "miles": 5.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1554": {
+      "targetStore": "877",
+      "targetName": "Hollywood",
+      "miles": 2.0,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1557": {
+      "targetStore": "690",
+      "targetName": "Port Charlotte",
+      "miles": 11.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1558": {
+      "targetStore": "1074",
+      "targetName": "Aventura",
+      "miles": 0.8,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1559": {
+      "targetStore": "897",
+      "targetName": "Oviedo",
+      "miles": 5.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1560": {
+      "targetStore": "687",
+      "targetName": "Gainesville",
+      "miles": 3.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1561": {
+      "targetStore": "3383",
+      "targetName": "Miami Downtown",
+      "miles": 1.3,
+      "timeZone": null,
+      "region": null
+    },
+    "1562": {
+      "targetStore": "1820",
+      "targetName": "Clearwater",
+      "miles": 5.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1563": {
+      "targetStore": "1053",
+      "targetName": "Merritt Island",
+      "miles": 6.4,
+      "timeZone": null,
+      "region": null
+    },
+    "1564": {
+      "targetStore": "2369",
+      "targetName": "Fort Myers North",
+      "miles": 5.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1567": {
+      "targetStore": "2264",
+      "targetName": "Winter Garden",
+      "miles": 4.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1570": {
+      "targetStore": "920",
+      "targetName": "Pembroke Pines",
+      "miles": 0.9,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1571": {
+      "targetStore": "2109",
+      "targetName": "Hialeah",
+      "miles": 2.5,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1572": {
+      "targetStore": "2279",
+      "targetName": "Pace",
+      "miles": 4.2,
+      "timeZone": "America/Chicago",
+      "region": "target-west-panhandle"
+    },
+    "1573": {
+      "targetStore": "3273",
+      "targetName": "Tallahassee FL State U",
+      "miles": 1.6,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1576": {
+      "targetStore": "642",
+      "targetName": "Delray Beach",
+      "miles": 2.6,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1578": {
+      "targetStore": "656",
+      "targetName": "University Plaza",
+      "miles": 2.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1579": {
+      "targetStore": "654",
+      "targetName": "Largo",
+      "miles": 2.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1581": {
+      "targetStore": "2058",
+      "targetName": "Lady Lake",
+      "miles": 1.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1585": {
+      "targetStore": "816",
+      "targetName": "Stuart",
+      "miles": 11.6,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1597": {
+      "targetStore": "1967",
+      "targetName": "Seven Springs",
+      "miles": 9.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1598": {
+      "targetStore": "920",
+      "targetName": "Pembroke Pines",
+      "miles": 0.8,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1600": {
+      "targetStore": "2034",
+      "targetName": "University Parkway",
+      "miles": 3.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1601": {
+      "targetStore": "2210",
+      "targetName": "Boynton Beach SE",
+      "miles": 4.5,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1602": {
+      "targetStore": "740",
+      "targetName": "Mary Esther",
+      "miles": 27.2,
+      "timeZone": "America/Chicago",
+      "region": null
+    },
+    "1606": {
+      "targetStore": "2022",
+      "targetName": "Davie",
+      "miles": 1.0,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1607": {
+      "targetStore": "1918",
+      "targetName": "Kissimmee West",
+      "miles": 1.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1610": {
+      "targetStore": "3354",
+      "targetName": "Orlando Vineland",
+      "miles": 2.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1611": {
+      "targetStore": "1967",
+      "targetName": "Seven Springs",
+      "miles": 4.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1614": {
+      "targetStore": "3383",
+      "targetName": "Miami Downtown",
+      "miles": 0.1,
+      "timeZone": null,
+      "region": null
+    },
+    "1616": {
+      "targetStore": "2900",
+      "targetName": "Lecanto",
+      "miles": 11.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1617": {
+      "targetStore": "1294",
+      "targetName": "St Augustine",
+      "miles": 10.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1618": {
+      "targetStore": "1941",
+      "targetName": "Lake Park/Palm Beach Gardens",
+      "miles": 5.6,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1625": {
+      "targetStore": "2947",
+      "targetName": "Lake Nona",
+      "miles": 0.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1628": {
+      "targetStore": "2064",
+      "targetName": "Pinellas Park",
+      "miles": 2.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1630": {
+      "targetStore": "656",
+      "targetName": "University Plaza",
+      "miles": 1.0,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1639": {
+      "targetStore": "665",
+      "targetName": "Sarasota Tamiami Trail",
+      "miles": 3.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1644": {
+      "targetStore": "665",
+      "targetName": "Sarasota Tamiami Trail",
+      "miles": 2.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1649": {
+      "targetStore": "1795",
+      "targetName": "Port Orange",
+      "miles": 8.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1651": {
+      "targetStore": "1299",
+      "targetName": "Lakeland South",
+      "miles": 3.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1653": {
+      "targetStore": "2040",
+      "targetName": "Tampa Central Walter's Crossing",
+      "miles": 1.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1655": {
+      "targetStore": "899",
+      "targetName": "Naples",
+      "miles": 19.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1656": {
+      "targetStore": "3273",
+      "targetName": "Tallahassee FL State U",
+      "miles": 6.4,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1657": {
+      "targetStore": "2843",
+      "targetName": "Miami SW 104th Street",
+      "miles": 2.0,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1659": {
+      "targetStore": "1299",
+      "targetName": "Lakeland South",
+      "miles": 1.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1661": {
+      "targetStore": "898",
+      "targetName": "Casselberry",
+      "miles": 2.0,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1662": {
+      "targetStore": "1163",
+      "targetName": "Ft Lauderdale",
+      "miles": 1.8,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1664": {
+      "targetStore": "688",
+      "targetName": "Daytona Beach",
+      "miles": 3.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1666": {
+      "targetStore": "2927",
+      "targetName": "Bradenton Heritage Harbor",
+      "miles": 7.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1667": {
+      "targetStore": "1497",
+      "targetName": "Fleming Island",
+      "miles": 6.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1668": {
+      "targetStore": "845",
+      "targetName": "Lake Mary",
+      "miles": 2.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1669": {
+      "targetStore": "799",
+      "targetName": "North Sarasota Fruitville Rd",
+      "miles": 2.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1670": {
+      "targetStore": "2235",
+      "targetName": "Riverview",
+      "miles": 5.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1674": {
+      "targetStore": "638",
+      "targetName": "West Boca Raton",
+      "miles": 2.0,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1681": {
+      "targetStore": "2235",
+      "targetName": "Riverview",
+      "miles": 3.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1682": {
+      "targetStore": "1050",
+      "targetName": "Vero Beach",
+      "miles": 13.7,
+      "timeZone": null,
+      "region": null
+    },
+    "1683": {
+      "targetStore": "813",
+      "targetName": "Venice",
+      "miles": 4.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1684": {
+      "targetStore": "669",
+      "targetName": "Southside",
+      "miles": 6.6,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1686": {
+      "targetStore": "2366",
+      "targetName": "NE Polk County",
+      "miles": 5.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1688": {
+      "targetStore": "689",
+      "targetName": "Melbourne",
+      "miles": 6.0,
+      "timeZone": null,
+      "region": null
+    },
+    "1693": {
+      "targetStore": "1074",
+      "targetName": "Aventura",
+      "miles": 2.1,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1695": {
+      "targetStore": "1075",
+      "targetName": "Cutler Ridge",
+      "miles": 2.1,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1696": {
+      "targetStore": "1163",
+      "targetName": "Ft Lauderdale",
+      "miles": 3.7,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1698": {
+      "targetStore": "2062",
+      "targetName": "Mt Dora",
+      "miles": 7.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1699": {
+      "targetStore": "920",
+      "targetName": "Pembroke Pines",
+      "miles": 2.2,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1701": {
+      "targetStore": "669",
+      "targetName": "Southside",
+      "miles": 9.8,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1702": {
+      "targetStore": "2118",
+      "targetName": "Lutz Dale Mabry Highway",
+      "miles": 5.0,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1705": {
+      "targetStore": "2906",
+      "targetName": "Wildwood",
+      "miles": 0.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1707": {
+      "targetStore": "1859",
+      "targetName": "Lakeland North",
+      "miles": 2.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1708": {
+      "targetStore": "642",
+      "targetName": "Delray Beach",
+      "miles": 3.1,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1709": {
+      "targetStore": "687",
+      "targetName": "Gainesville",
+      "miles": 59.7,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1711": {
+      "targetStore": "2235",
+      "targetName": "Riverview",
+      "miles": 8.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1712": {
+      "targetStore": "688",
+      "targetName": "Daytona Beach",
+      "miles": 6.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1715": {
+      "targetStore": "1038",
+      "targetName": "North Miami",
+      "miles": 2.2,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1719": {
+      "targetStore": "2265",
+      "targetName": "Coral Springs NW",
+      "miles": 1.3,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1721": {
+      "targetStore": "2040",
+      "targetName": "Tampa Central Walter's Crossing",
+      "miles": 3.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1722": {
+      "targetStore": "1051",
+      "targetName": "Gandy",
+      "miles": 0.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1723": {
+      "targetStore": "2927",
+      "targetName": "Bradenton Heritage Harbor",
+      "miles": 3.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1729": {
+      "targetStore": "1294",
+      "targetName": "St Augustine",
+      "miles": 11.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1730": {
+      "targetStore": "899",
+      "targetName": "Naples",
+      "miles": 14.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1734": {
+      "targetStore": "1859",
+      "targetName": "Lakeland North",
+      "miles": 4.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1735": {
+      "targetStore": "2369",
+      "targetName": "Fort Myers North",
+      "miles": 8.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1737": {
+      "targetStore": "2248",
+      "targetName": "Port St Lucie",
+      "miles": 3.9,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1738": {
+      "targetStore": "2366",
+      "targetName": "NE Polk County",
+      "miles": 2.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1741": {
+      "targetStore": "2906",
+      "targetName": "Wildwood",
+      "miles": 4.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1742": {
+      "targetStore": "2919",
+      "targetName": "Wesley Chapel Grove",
+      "miles": 7.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1746": {
+      "targetStore": "1273",
+      "targetName": "Pensacola NE",
+      "miles": 9.2,
+      "timeZone": "America/Chicago",
+      "region": "target-west-panhandle"
+    },
+    "1747": {
+      "targetStore": "873",
+      "targetName": "Ocala",
+      "miles": 8.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1748": {
+      "targetStore": "2848",
+      "targetName": "Miami Flagler",
+      "miles": 2.9,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1749": {
+      "targetStore": "2210",
+      "targetName": "Boynton Beach SE",
+      "miles": 2.6,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1750": {
+      "targetStore": "873",
+      "targetName": "Ocala",
+      "miles": 4.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1751": {
+      "targetStore": "1519",
+      "targetName": "Clermont",
+      "miles": 1.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1752": {
+      "targetStore": "899",
+      "targetName": "Naples",
+      "miles": 6.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1753": {
+      "targetStore": "1921",
+      "targetName": "Jacksonville East",
+      "miles": 4.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1754": {
+      "targetStore": "2376",
+      "targetName": "Orlando - Sodo",
+      "miles": 0.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1755": {
+      "targetStore": "688",
+      "targetName": "Daytona Beach",
+      "miles": 7.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1759": {
+      "targetStore": "1519",
+      "targetName": "Clermont",
+      "miles": 3.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1760": {
+      "targetStore": "2208",
+      "targetName": "Pier Park",
+      "miles": 10.7,
+      "timeZone": "America/Chicago",
+      "region": "target-west-panhandle"
+    },
+    "1762": {
+      "targetStore": "2062",
+      "targetName": "Mt Dora",
+      "miles": 6.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1763": {
+      "targetStore": "2369",
+      "targetName": "Fort Myers North",
+      "miles": 11.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1764": {
+      "targetStore": "1454",
+      "targetName": "Cape Coral",
+      "miles": 8.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1766": {
+      "targetStore": "669",
+      "targetName": "Southside",
+      "miles": 9.0,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1769": {
+      "targetStore": "813",
+      "targetName": "Venice",
+      "miles": 0.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1770": {
+      "targetStore": "1039",
+      "targetName": "Dadeland",
+      "miles": 1.7,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1771": {
+      "targetStore": "645",
+      "targetName": "Regency",
+      "miles": 9.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1774": {
+      "targetStore": "816",
+      "targetName": "Stuart",
+      "miles": 5.7,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1776": {
+      "targetStore": "1480",
+      "targetName": "Plantation",
+      "miles": 2.0,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1781": {
+      "targetStore": "665",
+      "targetName": "Sarasota Tamiami Trail",
+      "miles": 4.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1782": {
+      "targetStore": "899",
+      "targetName": "Naples",
+      "miles": 2.0,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1783": {
+      "targetStore": "816",
+      "targetName": "Stuart",
+      "miles": 8.3,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1784": {
+      "targetStore": "687",
+      "targetName": "Gainesville",
+      "miles": 2.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1787": {
+      "targetStore": "1935",
+      "targetName": "Royal Palm Beach",
+      "miles": 7.2,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1788": {
+      "targetStore": "2967",
+      "targetName": "Winter Haven",
+      "miles": 10.7,
+      "timeZone": null,
+      "region": null
+    },
+    "1789": {
+      "targetStore": "2032",
+      "targetName": "Winter Park",
+      "miles": 2.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1792": {
+      "targetStore": "2155",
+      "targetName": "Yulee",
+      "miles": 5.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1793": {
+      "targetStore": "647",
+      "targetName": "Altamonte Springs",
+      "miles": 1.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1795": {
+      "targetStore": "1512",
+      "targetName": "Miramar",
+      "miles": 1.9,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1797": {
+      "targetStore": "665",
+      "targetName": "Sarasota Tamiami Trail",
+      "miles": 2.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1798": {
+      "targetStore": "3273",
+      "targetName": "Tallahassee FL State U",
+      "miles": 17.1,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1800": {
+      "targetStore": "1935",
+      "targetName": "Royal Palm Beach",
+      "miles": 7.4,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1803": {
+      "targetStore": "746",
+      "targetName": "Kendall",
+      "miles": 2.4,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1804": {
+      "targetStore": "2109",
+      "targetName": "Hialeah",
+      "miles": 4.1,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1805": {
+      "targetStore": "1053",
+      "targetName": "Merritt Island",
+      "miles": 4.1,
+      "timeZone": null,
+      "region": null
+    },
+    "1807": {
+      "targetStore": "2279",
+      "targetName": "Pace",
+      "miles": 5.3,
+      "timeZone": "America/Chicago",
+      "region": "target-west-panhandle"
+    },
+    "1808": {
+      "targetStore": "1051",
+      "targetName": "Gandy",
+      "miles": 0.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1810": {
+      "targetStore": "3354",
+      "targetName": "Orlando Vineland",
+      "miles": 1.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1813": {
+      "targetStore": "3424",
+      "targetName": "Homestead",
+      "miles": 25.4,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1818": {
+      "targetStore": "1163",
+      "targetName": "Ft Lauderdale",
+      "miles": 0.9,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1820": {
+      "targetStore": "873",
+      "targetName": "Ocala",
+      "miles": 7.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1821": {
+      "targetStore": "2118",
+      "targetName": "Lutz Dale Mabry Highway",
+      "miles": 2.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1826": {
+      "targetStore": "2059",
+      "targetName": "Lee County",
+      "miles": 9.4,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1828": {
+      "targetStore": "689",
+      "targetName": "Melbourne",
+      "miles": 4.7,
+      "timeZone": null,
+      "region": null
+    },
+    "1829": {
+      "targetStore": "1294",
+      "targetName": "St Augustine",
+      "miles": 3.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1832": {
+      "targetStore": "1934",
+      "targetName": "Viera",
+      "miles": 0.8,
+      "timeZone": null,
+      "region": null
+    },
+    "1834": {
+      "targetStore": "2265",
+      "targetName": "Coral Springs NW",
+      "miles": 3.5,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1835": {
+      "targetStore": "740",
+      "targetName": "Mary Esther",
+      "miles": 8.4,
+      "timeZone": "America/Chicago",
+      "region": "target-west-panhandle"
+    },
+    "1836": {
+      "targetStore": "1973",
+      "targetName": "Tallahassee North",
+      "miles": 2.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1837": {
+      "targetStore": "688",
+      "targetName": "Daytona Beach",
+      "miles": 2.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1840": {
+      "targetStore": "2210",
+      "targetName": "Boynton Beach SE",
+      "miles": 2.5,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1841": {
+      "targetStore": "669",
+      "targetName": "Southside",
+      "miles": 1.8,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1842": {
+      "targetStore": "669",
+      "targetName": "Southside",
+      "miles": 3.2,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1843": {
+      "targetStore": "3378",
+      "targetName": "Orlando Flamingo Crossings",
+      "miles": 2.5,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1844": {
+      "targetStore": "873",
+      "targetName": "Ocala",
+      "miles": 1.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1845": {
+      "targetStore": "649",
+      "targetName": "East Colonial",
+      "miles": 3.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1848": {
+      "targetStore": "2927",
+      "targetName": "Bradenton Heritage Harbor",
+      "miles": 6.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1849": {
+      "targetStore": "2370",
+      "targetName": "Orlando SW",
+      "miles": 4.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1850": {
+      "targetStore": "2947",
+      "targetName": "Lake Nona",
+      "miles": 5.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1851": {
+      "targetStore": "1935",
+      "targetName": "Royal Palm Beach",
+      "miles": 1.5,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1852": {
+      "targetStore": "2947",
+      "targetName": "Lake Nona",
+      "miles": 6.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1853": {
+      "targetStore": "2363",
+      "targetName": "Fort Myers SW",
+      "miles": 1.0,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1854": {
+      "targetStore": "1299",
+      "targetName": "Lakeland South",
+      "miles": 0.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1859": {
+      "targetStore": "2233",
+      "targetName": "Jacksonville West",
+      "miles": 5.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1861": {
+      "targetStore": "1820",
+      "targetName": "Clearwater",
+      "miles": 3.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1862": {
+      "targetStore": "2065",
+      "targetName": "Wellington South",
+      "miles": 4.0,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "1864": {
+      "targetStore": "1966",
+      "targetName": "Sanford",
+      "miles": 7.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1871": {
+      "targetStore": "919",
+      "targetName": "Spring Hill",
+      "miles": 3.2,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1875": {
+      "targetStore": "811",
+      "targetName": "Panama City",
+      "miles": 4.7,
+      "timeZone": "America/Chicago",
+      "region": "target-west-panhandle"
+    },
+    "1876": {
+      "targetStore": "2235",
+      "targetName": "Riverview",
+      "miles": 7.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1877": {
+      "targetStore": "2919",
+      "targetName": "Wesley Chapel Grove",
+      "miles": 4.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1879": {
+      "targetStore": "2445",
+      "targetName": "Pensacola West",
+      "miles": 3.0,
+      "timeZone": "America/Chicago",
+      "region": "target-west-panhandle"
+    },
+    "1882": {
+      "targetStore": "799",
+      "targetName": "North Sarasota Fruitville Rd",
+      "miles": 1.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1884": {
+      "targetStore": "2040",
+      "targetName": "Tampa Central Walter's Crossing",
+      "miles": 2.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1889": {
+      "targetStore": "897",
+      "targetName": "Oviedo",
+      "miles": 1.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1894": {
+      "targetStore": "1935",
+      "targetName": "Royal Palm Beach",
+      "miles": 5.2,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1895": {
+      "targetStore": "2146",
+      "targetName": "Coral Springs",
+      "miles": 3.7,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "1896": {
+      "targetStore": "1921",
+      "targetName": "Jacksonville East",
+      "miles": 2.3,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1897": {
+      "targetStore": "817",
+      "targetName": "Bradenton",
+      "miles": 0.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "1898": {
+      "targetStore": "2547",
+      "targetName": "Palm Bay",
+      "miles": 10.0,
+      "timeZone": null,
+      "region": null
+    },
+    "1899": {
+      "targetStore": "2547",
+      "targetName": "Palm Bay",
+      "miles": 5.4,
+      "timeZone": null,
+      "region": null
+    },
+    "2005": {
+      "targetStore": "1163",
+      "targetName": "Ft Lauderdale",
+      "miles": 1.3,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "2007": {
+      "targetStore": "1337",
+      "targetName": "Deerfield Beach",
+      "miles": 2.0,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "2008": {
+      "targetStore": "638",
+      "targetName": "West Boca Raton",
+      "miles": 2.1,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "2012": {
+      "targetStore": "687",
+      "targetName": "Gainesville",
+      "miles": 13.0,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "2013": {
+      "targetStore": "818",
+      "targetName": "Ft Myers",
+      "miles": 1.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "2014": {
+      "targetStore": "1294",
+      "targetName": "St Augustine",
+      "miles": 6.9,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "2018": {
+      "targetStore": "2063",
+      "targetName": "Naples North",
+      "miles": 10.5,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "2021": {
+      "targetStore": "1941",
+      "targetName": "Lake Park/Palm Beach Gardens",
+      "miles": 1.2,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "2022": {
+      "targetStore": "1518",
+      "targetName": "Orlando Millenia",
+      "miles": 3.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "2023": {
+      "targetStore": "2085",
+      "targetName": "Destin",
+      "miles": 0.3,
+      "timeZone": "America/Chicago",
+      "region": "target-west-panhandle"
+    },
+    "2034": {
+      "targetStore": "811",
+      "targetName": "Panama City",
+      "miles": 1.8,
+      "timeZone": "America/Chicago",
+      "region": "target-west-panhandle"
+    },
+    "2035": {
+      "targetStore": "2967",
+      "targetName": "Winter Haven",
+      "miles": 4.1,
+      "timeZone": null,
+      "region": null
+    },
+    "2037": {
+      "targetStore": "1480",
+      "targetName": "Plantation",
+      "miles": 3.6,
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
+    },
+    "2041": {
+      "targetStore": "2366",
+      "targetName": "NE Polk County",
+      "miles": 8.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "2043": {
+      "targetStore": "1299",
+      "targetName": "Lakeland South",
+      "miles": 1.8,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "2088": {
+      "targetStore": "2366",
+      "targetName": "NE Polk County",
+      "miles": 1.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "2091": {
+      "targetStore": "813",
+      "targetName": "Venice",
+      "miles": 8.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "2092": {
+      "targetStore": "2248",
+      "targetName": "Port St Lucie",
+      "miles": 2.3,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "2094": {
+      "targetStore": "1023",
+      "targetName": "Park \\u0026 Tyrone",
+      "miles": 1.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "2095": {
+      "targetStore": "2489",
+      "targetName": "Brooksville",
+      "miles": 5.1,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "2096": {
+      "targetStore": "1294",
+      "targetName": "St Augustine",
+      "miles": 4.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "2099": {
+      "targetStore": "3396",
+      "targetName": "Bradenton Beach",
+      "miles": 2.6,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "2103": {
+      "targetStore": "669",
+      "targetName": "Southside",
+      "miles": 8.5,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "2107": {
+      "targetStore": "2967",
+      "targetName": "Winter Haven",
+      "miles": 4.5,
+      "timeZone": null,
+      "region": null
+    },
+    "2108": {
+      "targetStore": "2927",
+      "targetName": "Bradenton Heritage Harbor",
+      "miles": 6.4,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "2112": {
+      "targetStore": "2155",
+      "targetName": "Yulee",
+      "miles": 6.0,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "2113": {
+      "targetStore": "669",
+      "targetName": "Southside",
+      "miles": 13.5,
+      "timeZone": "America/New_York",
+      "region": null
+    },
+    "2117": {
+      "targetStore": "2967",
+      "targetName": "Winter Haven",
+      "miles": 4.9,
+      "timeZone": null,
+      "region": null
+    },
+    "2121": {
+      "targetStore": "647",
+      "targetName": "Altamonte Springs",
+      "miles": 7.7,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    },
+    "2141": {
+      "targetStore": "2235",
+      "targetName": "Riverview",
+      "miles": 11.6,
+      "timeZone": "America/New_York",
+      "region": "target-main"
+    }
+  }
+}
