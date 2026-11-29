@@ -6,7 +6,7 @@
     "number": 815,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-11-29T09:25:28Z",
+  "generatedAt": "2026-11-29T09:41:37Z",
   "withheld": false,
   "offers": {
     "663433003": {
@@ -9466,6 +9466,22 @@
       "offerIds": [],
       "retailerItemId": "95045073",
       "checkedAt": "2026-11-28T05:00:00Z",
+      "freshUntil": "2026-12-05T05:00:00Z"
+    },
+    "RIO-PCI-608128": {
+      "match": "EXACT",
+      "priceCents": 1529,
+      "offerIds": [],
+      "retailerItemId": "93867399",
+      "checkedAt": "2026-11-29T09:53:00Z",
+      "freshUntil": "2026-12-05T05:00:00Z"
+    },
+    "RIO-PCI-101751": {
+      "match": "EXACT",
+      "priceCents": 339,
+      "offerIds": [],
+      "retailerItemId": "12946477",
+      "checkedAt": "2026-11-29T09:53:00Z",
       "freshUntil": "2026-12-05T05:00:00Z"
     }
   }
