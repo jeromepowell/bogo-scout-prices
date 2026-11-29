@@ -1,6 +1,6 @@
 {
   "schema": "walmart-store-map/1",
-  "generatedAt": "2026-11-29T01:22:40Z",
+  "generatedAt": "2026-11-29T02:27:02Z",
   "regions": {
     "region-1349": {
       "reference": "1349",
@@ -688,8 +688,8 @@
     },
     "422": {
       "walmart": "563",
-      "miles": 0.1,
-      "position": "approximate",
+      "miles": 1.1,
+      "position": "page",
       "region": null
     },
     "424": {
@@ -3454,8 +3454,8 @@
     },
     "1330": {
       "walmart": "563",
-      "miles": 1.8,
-      "position": "approximate",
+      "miles": 0.8,
+      "position": "page",
       "region": null
     },
     "1333": {
@@ -5747,7 +5747,7 @@
     "563": {
       "publixStores": 2,
       "nearestMember": "3782",
-      "milesToMember": 30.5
+      "milesToMember": 30.4
     },
     "649": {
       "publixStores": 2,
