@@ -6,7 +6,7 @@
     "number": 815,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-01T21:35:46Z",
+  "generatedAt": "2026-12-01T21:51:54Z",
   "withheld": false,
   "offers": {},
   "prices": {
@@ -551,8 +551,8 @@
       "priceCents": 399,
       "offerIds": [],
       "retailerItemId": "13105486",
-      "checkedAt": "2026-11-29T01:53:58Z",
-      "freshUntil": "2026-12-07T01:53:58Z"
+      "checkedAt": "2026-12-01T21:51:11Z",
+      "freshUntil": "2026-12-09T21:51:11Z"
     },
     "RIO-PCI-101750": {
       "match": "EXACT",
@@ -591,8 +591,8 @@
       "priceCents": 219,
       "offerIds": [],
       "retailerItemId": "14767639",
-      "checkedAt": "2026-11-29T00:00:40Z",
-      "freshUntil": "2026-12-07T00:00:40Z"
+      "checkedAt": "2026-12-01T21:51:11Z",
+      "freshUntil": "2026-12-09T21:51:11Z"
     },
     "RIO-PCI-101785": {
       "match": "EXACT",
@@ -751,8 +751,8 @@
       "priceCents": 219,
       "offerIds": [],
       "retailerItemId": "14770380",
-      "checkedAt": "2026-11-29T00:00:40Z",
-      "freshUntil": "2026-12-07T00:00:40Z"
+      "checkedAt": "2026-12-01T21:51:11Z",
+      "freshUntil": "2026-12-09T21:51:11Z"
     },
     "RIO-PCI-101915": {
       "match": "EXACT",
@@ -1759,8 +1759,8 @@
       "priceCents": 399,
       "offerIds": [],
       "retailerItemId": "13052005",
-      "checkedAt": "2026-11-29T01:53:58Z",
-      "freshUntil": "2026-12-07T01:53:58Z"
+      "checkedAt": "2026-12-01T21:51:11Z",
+      "freshUntil": "2026-12-09T21:51:11Z"
     },
     "RIO-PCI-104254": {
       "match": "EXACT",
@@ -2295,8 +2295,8 @@
       "priceCents": 289,
       "offerIds": [],
       "retailerItemId": "13055416",
-      "checkedAt": "2026-11-29T01:53:58Z",
-      "freshUntil": "2026-12-07T01:53:58Z"
+      "checkedAt": "2026-12-01T21:51:11Z",
+      "freshUntil": "2026-12-09T21:51:11Z"
     },
     "RIO-PCI-108810": {
       "match": "EXACT",
@@ -2447,8 +2447,8 @@
       "priceCents": 299,
       "offerIds": [],
       "retailerItemId": "13327639",
-      "checkedAt": "2026-11-29T00:00:40Z",
-      "freshUntil": "2026-12-07T00:00:40Z"
+      "checkedAt": "2026-12-01T21:51:11Z",
+      "freshUntil": "2026-12-09T21:51:11Z"
     },
     "RIO-PCI-110218": {
       "match": "EXACT",
@@ -3673,8 +3673,8 @@
       "priceCents": 1529,
       "offerIds": [],
       "retailerItemId": "13055545",
-      "checkedAt": "2026-11-29T01:53:58Z",
-      "freshUntil": "2026-12-07T01:53:58Z"
+      "checkedAt": "2026-12-01T21:51:11Z",
+      "freshUntil": "2026-12-09T21:51:11Z"
     },
     "RIO-PCI-125667": {
       "match": "EXACT",
@@ -3969,8 +3969,8 @@
       "priceCents": 249,
       "offerIds": [],
       "retailerItemId": "13053936",
-      "checkedAt": "2026-11-29T01:53:58Z",
-      "freshUntil": "2026-12-07T01:53:58Z"
+      "checkedAt": "2026-12-01T21:51:11Z",
+      "freshUntil": "2026-12-09T21:51:11Z"
     },
     "RIO-PCI-129036": {
       "match": "EXACT",
@@ -4529,8 +4529,8 @@
       "priceCents": 379,
       "offerIds": [],
       "retailerItemId": "12958799",
-      "checkedAt": "2026-11-29T01:53:58Z",
-      "freshUntil": "2026-12-07T01:53:58Z"
+      "checkedAt": "2026-12-01T21:51:11Z",
+      "freshUntil": "2026-12-09T21:51:11Z"
     },
     "RIO-PCI-144654": {
       "match": "EXACT",
@@ -4995,14 +4995,6 @@
       "retailerItemId": "13304773",
       "checkedAt": "2026-12-01T19:58:10Z",
       "freshUntil": "2026-12-09T19:58:10Z"
-    },
-    "RIO-PCI-148631": {
-      "match": "EXACT",
-      "priceCents": 229,
-      "offerIds": [],
-      "retailerItemId": "47087865",
-      "checkedAt": "2026-11-29T00:00:40Z",
-      "freshUntil": "2026-12-07T00:00:40Z"
     },
     "RIO-PCI-148640": {
       "match": "EXACT",
@@ -5838,11 +5830,11 @@
     },
     "RIO-PCI-155726": {
       "match": "EXACT",
-      "priceCents": 919,
+      "priceCents": 969,
       "offerIds": [],
       "retailerItemId": "13404031",
-      "checkedAt": "2026-11-29T00:00:40Z",
-      "freshUntil": "2026-12-07T00:00:40Z"
+      "checkedAt": "2026-12-01T21:51:11Z",
+      "freshUntil": "2026-12-09T21:51:11Z"
     },
     "RIO-PCI-155853": {
       "match": "EXACT",
@@ -6169,8 +6161,8 @@
       "priceCents": 469,
       "offerIds": [],
       "retailerItemId": "50237908",
-      "checkedAt": "2026-11-29T00:00:40Z",
-      "freshUntil": "2026-12-07T00:00:40Z"
+      "checkedAt": "2026-12-01T21:51:11Z",
+      "freshUntil": "2026-12-09T21:51:11Z"
     },
     "RIO-PCI-159725": {
       "match": "EXACT",
@@ -6657,8 +6649,8 @@
       "priceCents": 229,
       "offerIds": [],
       "retailerItemId": "14909445",
-      "checkedAt": "2026-11-29T00:00:40Z",
-      "freshUntil": "2026-12-07T00:00:40Z"
+      "checkedAt": "2026-12-01T21:51:11Z",
+      "freshUntil": "2026-12-09T21:51:11Z"
     },
     "RIO-PCI-168204": {
       "match": "EXACT",
@@ -7153,8 +7145,8 @@
       "priceCents": 779,
       "offerIds": [],
       "retailerItemId": "16602525",
-      "checkedAt": "2026-11-29T00:00:40Z",
-      "freshUntil": "2026-12-07T00:00:40Z"
+      "checkedAt": "2026-12-01T21:51:11Z",
+      "freshUntil": "2026-12-09T21:51:11Z"
     },
     "RIO-PCI-369842": {
       "match": "EXACT",
@@ -7537,8 +7529,8 @@
       "priceCents": 299,
       "offerIds": [],
       "retailerItemId": "17079652",
-      "checkedAt": "2026-11-29T00:00:40Z",
-      "freshUntil": "2026-12-07T00:00:40Z"
+      "checkedAt": "2026-12-01T21:51:11Z",
+      "freshUntil": "2026-12-09T21:51:11Z"
     },
     "RIO-PCI-515977": {
       "match": "EXACT",
@@ -7617,8 +7609,8 @@
       "priceCents": 699,
       "offerIds": [],
       "retailerItemId": "47955529",
-      "checkedAt": "2026-11-29T00:00:40Z",
-      "freshUntil": "2026-12-07T00:00:40Z"
+      "checkedAt": "2026-12-01T21:51:11Z",
+      "freshUntil": "2026-12-09T21:51:11Z"
     },
     "RIO-PCI-519483": {
       "match": "EXACT",
@@ -7945,8 +7937,8 @@
       "priceCents": 239,
       "offerIds": [],
       "retailerItemId": "50429599",
-      "checkedAt": "2026-11-29T00:00:40Z",
-      "freshUntil": "2026-12-07T00:00:40Z"
+      "checkedAt": "2026-12-01T21:51:11Z",
+      "freshUntil": "2026-12-09T21:51:11Z"
     },
     "RIO-PCI-535171": {
       "match": "EXACT",
@@ -8049,8 +8041,8 @@
       "priceCents": 259,
       "offerIds": [],
       "retailerItemId": "90777456",
-      "checkedAt": "2026-11-29T00:00:40Z",
-      "freshUntil": "2026-12-07T00:00:40Z"
+      "checkedAt": "2026-12-01T21:51:11Z",
+      "freshUntil": "2026-12-09T21:51:11Z"
     },
     "RIO-PCI-541409": {
       "match": "EXACT",
@@ -8121,8 +8113,8 @@
       "priceCents": 569,
       "offerIds": [],
       "retailerItemId": "53319199",
-      "checkedAt": "2026-11-29T00:00:40Z",
-      "freshUntil": "2026-12-07T00:00:40Z"
+      "checkedAt": "2026-12-01T21:51:11Z",
+      "freshUntil": "2026-12-09T21:51:11Z"
     },
     "RIO-PCI-544686": {
       "match": "EXACT",
@@ -8209,8 +8201,8 @@
       "priceCents": 579,
       "offerIds": [],
       "retailerItemId": "53403485",
-      "checkedAt": "2026-11-29T00:00:40Z",
-      "freshUntil": "2026-12-07T00:00:40Z"
+      "checkedAt": "2026-12-01T21:51:11Z",
+      "freshUntil": "2026-12-09T21:51:11Z"
     },
     "RIO-PCI-548183": {
       "match": "EXACT",
@@ -8961,8 +8953,8 @@
       "priceCents": 369,
       "offerIds": [],
       "retailerItemId": "84728736",
-      "checkedAt": "2026-11-29T00:00:40Z",
-      "freshUntil": "2026-12-07T00:00:40Z"
+      "checkedAt": "2026-12-01T21:51:11Z",
+      "freshUntil": "2026-12-09T21:51:11Z"
     },
     "RIO-PCI-591913": {
       "match": "EXACT",
@@ -9105,8 +9097,8 @@
       "priceCents": 729,
       "offerIds": [],
       "retailerItemId": "54350557",
-      "checkedAt": "2026-11-29T00:00:40Z",
-      "freshUntil": "2026-12-07T00:00:40Z"
+      "checkedAt": "2026-12-01T21:51:11Z",
+      "freshUntil": "2026-12-09T21:51:11Z"
     },
     "RIO-PCI-598426": {
       "match": "EXACT",
@@ -9153,8 +9145,8 @@
       "priceCents": 1999,
       "offerIds": [],
       "retailerItemId": "79857544",
-      "checkedAt": "2026-11-29T00:00:40Z",
-      "freshUntil": "2026-12-07T00:00:40Z"
+      "checkedAt": "2026-12-01T21:51:11Z",
+      "freshUntil": "2026-12-09T21:51:11Z"
     },
     "RIO-PCI-599367": {
       "match": "EXACT",
@@ -9665,8 +9657,8 @@
       "priceCents": 849,
       "offerIds": [],
       "retailerItemId": "90147126",
-      "checkedAt": "2026-11-29T00:00:40Z",
-      "freshUntil": "2026-12-07T00:00:40Z"
+      "checkedAt": "2026-12-01T21:51:11Z",
+      "freshUntil": "2026-12-09T21:51:11Z"
     },
     "RIO-PCI-626112": {
       "match": "EXACT",
