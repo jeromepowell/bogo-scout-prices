@@ -1,6 +1,6 @@
 {
   "schema": "walmart-store-map/1",
-  "generatedAt": "2026-12-02T03:32:44Z",
+  "generatedAt": "2026-12-02T04:37:16Z",
   "regions": {
     "region-1349": {
       "reference": "1349",
@@ -51,8 +51,8 @@
       "region": "region-1349"
     },
     "22": {
-      "walmart": "2459",
-      "miles": 2.1,
+      "walmart": "7298",
+      "miles": 0.3,
       "position": "page",
       "region": null
     },
@@ -267,9 +267,9 @@
       "region": "region-1349"
     },
     "148": {
-      "walmart": "7298",
-      "miles": 3.1,
-      "position": "approximate",
+      "walmart": "2459",
+      "miles": 3.4,
+      "position": "page",
       "region": null
     },
     "153": {
@@ -4515,9 +4515,9 @@
       "region": "region-1349"
     },
     "1669": {
-      "walmart": "7298",
-      "miles": 2.5,
-      "position": "approximate",
+      "walmart": "2392",
+      "miles": 2.9,
+      "position": "page",
       "region": null
     },
     "1670": {
@@ -5459,6 +5459,11 @@
       "nearestMember": "2151",
       "milesToMember": 99.4
     },
+    "2392": {
+      "publixStores": 7,
+      "nearestMember": "1960",
+      "milesToMember": 45.5
+    },
     "5727": {
       "publixStores": 7,
       "nearestMember": "1960",
@@ -5468,11 +5473,6 @@
       "publixStores": 6,
       "nearestMember": "1960",
       "milesToMember": 34.9
-    },
-    "2392": {
-      "publixStores": 6,
-      "nearestMember": "1960",
-      "milesToMember": 45.5
     },
     "2727": {
       "publixStores": 6,
@@ -5899,11 +5899,6 @@
       "nearestMember": "1960",
       "milesToMember": 63.9
     },
-    "7298": {
-      "publixStores": 2,
-      "nearestMember": "1960",
-      "milesToMember": 45.1
-    },
     "174": {
       "publixStores": 1,
       "nearestMember": "3782",
@@ -6113,6 +6108,11 @@
       "publixStores": 1,
       "nearestMember": "1960",
       "milesToMember": 71.3
+    },
+    "7298": {
+      "publixStores": 1,
+      "nearestMember": "1960",
+      "milesToMember": 47.7
     },
     "7299": {
       "publixStores": 1,
