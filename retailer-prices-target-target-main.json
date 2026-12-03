@@ -6,7 +6,7 @@
     "number": 1299,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-03T19:58:59Z",
+  "generatedAt": "2026-12-03T20:15:07Z",
   "withheld": false,
   "offers": {
     "905002812": {
@@ -635,6 +635,14 @@
       "checkedAt": "2026-12-02T06:43:33Z",
       "freshUntil": "2026-12-10T06:43:33Z"
     },
+    "RIO-PCI-101757": {
+      "match": "EXACT",
+      "priceCents": 289,
+      "offerIds": [],
+      "retailerItemId": "13029138",
+      "checkedAt": "2026-12-03T20:14:16Z",
+      "freshUntil": "2026-12-11T20:14:16Z"
+    },
     "RIO-PCI-101769": {
       "match": "EXACT",
       "priceCents": 289,
@@ -922,6 +930,14 @@
       "retailerItemId": "47092872",
       "checkedAt": "2026-12-02T18:52:34Z",
       "freshUntil": "2026-12-10T18:52:34Z"
+    },
+    "RIO-PCI-102032": {
+      "match": "EXACT",
+      "priceCents": 249,
+      "offerIds": [],
+      "retailerItemId": "12935613",
+      "checkedAt": "2026-12-03T20:14:16Z",
+      "freshUntil": "2026-12-11T20:14:16Z"
     },
     "RIO-PCI-102042": {
       "match": "EXACT",
@@ -2851,6 +2867,14 @@
       "checkedAt": "2026-12-03T04:01:43Z",
       "freshUntil": "2026-12-11T04:01:43Z"
     },
+    "RIO-PCI-109000": {
+      "match": "EXACT",
+      "priceCents": 549,
+      "offerIds": [],
+      "retailerItemId": "13965921",
+      "checkedAt": "2026-12-03T20:14:16Z",
+      "freshUntil": "2026-12-11T20:14:16Z"
+    },
     "RIO-PCI-109053": {
       "match": "EXACT",
       "priceCents": 599,
@@ -4151,6 +4175,14 @@
       "checkedAt": "2026-12-01T21:34:52Z",
       "freshUntil": "2026-12-09T21:34:52Z"
     },
+    "RIO-PCI-123708": {
+      "match": "EXACT",
+      "priceCents": 349,
+      "offerIds": [],
+      "retailerItemId": "14776138",
+      "checkedAt": "2026-12-03T20:14:16Z",
+      "freshUntil": "2026-12-11T20:14:16Z"
+    },
     "RIO-PCI-123710": {
       "match": "EXACT",
       "priceCents": 349,
@@ -5214,6 +5246,14 @@
       "retailerItemId": "13332021",
       "checkedAt": "2026-12-02T05:38:36Z",
       "freshUntil": "2026-12-10T05:38:36Z"
+    },
+    "RIO-PCI-144689": {
+      "match": "EXACT",
+      "priceCents": 849,
+      "offerIds": [],
+      "retailerItemId": "12989436",
+      "checkedAt": "2026-12-03T20:14:16Z",
+      "freshUntil": "2026-12-11T20:14:16Z"
     },
     "RIO-PCI-144730": {
       "match": "EXACT",
@@ -8835,6 +8875,14 @@
       "checkedAt": "2026-12-02T05:38:36Z",
       "freshUntil": "2026-12-10T05:38:36Z"
     },
+    "RIO-PCI-510730": {
+      "match": "EXACT",
+      "priceCents": 329,
+      "offerIds": [],
+      "retailerItemId": "47769730",
+      "checkedAt": "2026-12-03T20:14:16Z",
+      "freshUntil": "2026-12-11T20:14:16Z"
+    },
     "RIO-PCI-510751": {
       "match": "EXACT",
       "priceCents": 329,
@@ -9242,6 +9290,14 @@
       "retailerItemId": "23974815",
       "checkedAt": "2026-12-01T13:15:34Z",
       "freshUntil": "2026-12-09T13:15:34Z"
+    },
+    "RIO-PCI-523882": {
+      "match": "EXACT",
+      "priceCents": 1359,
+      "offerIds": [],
+      "retailerItemId": "50302226",
+      "checkedAt": "2026-12-03T20:14:16Z",
+      "freshUntil": "2026-12-11T20:14:16Z"
     },
     "RIO-PCI-524340": {
       "match": "EXACT",
@@ -9748,6 +9804,14 @@
       "retailerItemId": "14896180",
       "checkedAt": "2026-12-02T03:45:24Z",
       "freshUntil": "2026-12-10T03:45:24Z"
+    },
+    "RIO-PCI-545867": {
+      "match": "EXACT",
+      "priceCents": 349,
+      "offerIds": [],
+      "retailerItemId": "51857986",
+      "checkedAt": "2026-12-03T20:14:16Z",
+      "freshUntil": "2026-12-11T20:14:16Z"
     },
     "RIO-PCI-545983": {
       "match": "EXACT",
@@ -11356,6 +11420,14 @@
       "retailerItemId": "90542141",
       "checkedAt": "2026-12-02T00:32:15Z",
       "freshUntil": "2026-12-10T00:32:15Z"
+    },
+    "RIO-PCI-609177": {
+      "match": "EXACT",
+      "priceCents": 389,
+      "offerIds": [],
+      "retailerItemId": "54445070",
+      "checkedAt": "2026-12-03T20:14:16Z",
+      "freshUntil": "2026-12-11T20:14:16Z"
     },
     "RIO-PCI-609553": {
       "match": "EXACT",
