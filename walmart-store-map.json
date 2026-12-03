@@ -1,6 +1,6 @@
 {
   "schema": "walmart-store-map/1",
-  "generatedAt": "2026-12-03T03:11:28Z",
+  "generatedAt": "2026-12-03T04:16:23Z",
   "regions": {
     "region-1349": {
       "reference": "1349",
@@ -435,9 +435,9 @@
       "region": null
     },
     "294": {
-      "walmart": "5325",
+      "walmart": "1851",
       "miles": 1.6,
-      "position": "address",
+      "position": "page",
       "region": "region-1349"
     },
     "302": {
@@ -2013,8 +2013,8 @@
       "region": null
     },
     "822": {
-      "walmart": "1851",
-      "miles": 0.2,
+      "walmart": "2930",
+      "miles": 0.4,
       "position": "approximate",
       "region": null
     },
@@ -5824,6 +5824,11 @@
       "nearestMember": "4444",
       "milesToMember": 84.6
     },
+    "2930": {
+      "publixStores": 2,
+      "nearestMember": "1349",
+      "milesToMember": 2.6
+    },
     "3066": {
       "publixStores": 2,
       "nearestMember": "1960",
@@ -5969,11 +5974,6 @@
       "nearestMember": "3782",
       "milesToMember": 44.5
     },
-    "1851": {
-      "publixStores": 1,
-      "nearestMember": "1349",
-      "milesToMember": 2.9
-    },
     "2467": {
       "publixStores": 1,
       "nearestMember": "4444",
@@ -5983,11 +5983,6 @@
       "publixStores": 1,
       "nearestMember": "1960",
       "milesToMember": 322.3
-    },
-    "2930": {
-      "publixStores": 1,
-      "nearestMember": "1349",
-      "milesToMember": 2.6
     },
     "2944": {
       "publixStores": 1,
