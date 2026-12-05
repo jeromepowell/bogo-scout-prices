@@ -1,7 +1,7 @@
 {
   "schema": "target-store-map/1",
   "retailer": "target",
-  "generatedAt": "2026-12-05T15:11:24Z",
+  "generatedAt": "2026-12-05T16:32:05Z",
   "publix": {
     "4": {
       "targetStore": "2058",
@@ -806,7 +806,7 @@
       "targetName": "Palm Bay",
       "miles": 3.2,
       "timeZone": "America/New_York",
-      "region": null
+      "region": "target-main"
     },
     "425": {
       "targetStore": "2967",
@@ -1016,7 +1016,7 @@
       "targetName": "Palm Bay",
       "miles": 7.9,
       "timeZone": "America/New_York",
-      "region": null
+      "region": "target-main"
     },
     "500": {
       "targetStore": "3424",
@@ -1737,7 +1737,7 @@
       "targetName": "Palm Bay",
       "miles": 0.5,
       "timeZone": "America/New_York",
-      "region": null
+      "region": "target-main"
     },
     "696": {
       "targetStore": "665",
@@ -2136,7 +2136,7 @@
       "targetName": "Palm Bay",
       "miles": 6.0,
       "timeZone": "America/New_York",
-      "region": null
+      "region": "target-main"
     },
     "780": {
       "targetStore": "3396",
@@ -6077,14 +6077,14 @@
       "targetName": "Palm Bay",
       "miles": 10.0,
       "timeZone": "America/New_York",
-      "region": null
+      "region": "target-main"
     },
     "1899": {
       "targetStore": "2547",
       "targetName": "Palm Bay",
       "miles": 5.4,
       "timeZone": "America/New_York",
-      "region": null
+      "region": "target-main"
     },
     "2005": {
       "targetStore": "1163",
