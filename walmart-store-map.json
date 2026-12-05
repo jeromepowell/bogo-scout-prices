@@ -1,6 +1,6 @@
 {
   "schema": "walmart-store-map/1",
-  "generatedAt": "2026-12-05T10:27:31Z",
+  "generatedAt": "2026-12-05T19:14:57Z",
   "regions": {
     "region-1349": {
       "reference": "1349",
@@ -12,5438 +12,6297 @@
       "walmart": "4262",
       "miles": 3.7,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "6": {
       "walmart": "2740",
       "miles": 2.1,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "10": {
       "walmart": "4161",
       "miles": 0.8,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "12": {
       "walmart": "1511",
       "miles": 1.5,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "15": {
       "walmart": "2695",
       "miles": 2.6,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "19": {
       "walmart": "3702",
       "miles": 2.1,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "21": {
       "walmart": "2151",
       "miles": 6.4,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "22": {
       "walmart": "7298",
       "miles": 0.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "23": {
       "walmart": "1436",
       "miles": 0.4,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "24": {
       "walmart": "1680",
       "miles": 0.9,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "27": {
       "walmart": "2695",
       "miles": 3.3,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "28": {
       "walmart": "4690",
       "miles": 2.5,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "31": {
       "walmart": "2091",
       "miles": 2.3,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "32": {
       "walmart": "1119",
       "miles": 1.5,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "44": {
       "walmart": "5854",
       "miles": 0.9,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "51": {
       "walmart": "4140",
       "miles": 3.3,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "53": {
       "walmart": "3163",
       "miles": 2.1,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "54": {
       "walmart": "4303",
       "miles": 6.3,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "55": {
       "walmart": "5882",
       "miles": 0.7,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "56": {
       "walmart": "1517",
       "miles": 1.1,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "61": {
       "walmart": "1847",
       "miles": 1.8,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "62": {
       "walmart": "5132",
       "miles": 3.6,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "69": {
       "walmart": "1680",
       "miles": 1.9,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "70": {
       "walmart": "4617",
       "miles": 3.2,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "73": {
       "walmart": "3235",
       "miles": 4.2,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "84": {
       "walmart": "4140",
       "miles": 3.1,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "91": {
       "walmart": "4303",
       "miles": 7.7,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "94": {
       "walmart": "5854",
       "miles": 4.1,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "95": {
       "walmart": "4141",
       "miles": 1.6,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "97": {
       "walmart": "859",
       "miles": 6.2,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "99": {
       "walmart": "579",
       "miles": 0.7,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "102": {
       "walmart": "2391",
       "miles": 1.1,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "103": {
       "walmart": "925",
       "miles": 0.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "111": {
       "walmart": "3013",
       "miles": 0.6,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "114": {
       "walmart": "3625",
       "miles": 3.4,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "118": {
       "walmart": "4260",
       "miles": 26.5,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "126": {
       "walmart": "3858",
       "miles": 4.1,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "127": {
       "walmart": "4140",
       "miles": 4.4,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "128": {
       "walmart": "4621",
       "miles": 0.9,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "129": {
       "walmart": "3463",
       "miles": 1.5,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "133": {
       "walmart": "2499",
       "miles": 0.4,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "140": {
       "walmart": "1390",
       "miles": 3.6,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "144": {
       "walmart": "3415",
       "miles": 0.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "148": {
       "walmart": "2459",
       "miles": 3.4,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "153": {
       "walmart": "8861",
       "miles": 3.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "157": {
       "walmart": "5347",
       "miles": 1.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "162": {
       "walmart": "2237",
       "miles": 6.1,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "167": {
       "walmart": "1511",
       "miles": 1.6,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "179": {
       "walmart": "3348",
       "miles": 3.9,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "180": {
       "walmart": "5758",
       "miles": 1.4,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "181": {
       "walmart": "2406",
       "miles": 1.3,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "184": {
       "walmart": "5759",
       "miles": 2.8,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "188": {
       "walmart": "1590",
       "miles": 2.9,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "212": {
       "walmart": "3348",
       "miles": 3.4,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "223": {
       "walmart": "6397",
       "miles": 3.9,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "227": {
       "walmart": "6894",
       "miles": 0.3,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "228": {
       "walmart": "2176",
       "miles": 0.2,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "229": {
       "walmart": "1079",
       "miles": 6.0,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "235": {
       "walmart": "1086",
       "miles": 0.3,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "238": {
       "walmart": "5719",
       "miles": 0.1,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "239": {
       "walmart": "1349",
       "miles": 2.0,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "240": {
       "walmart": "4546",
       "miles": 0.6,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "242": {
       "walmart": "4380",
       "miles": 1.0,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "246": {
       "walmart": "3104",
       "miles": 0.3,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "252": {
       "walmart": "2987",
       "miles": 2.4,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "263": {
       "walmart": "1090",
       "miles": 1.3,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "266": {
       "walmart": "778",
       "miles": 2.7,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "279": {
       "walmart": "2396",
       "miles": 1.9,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "284": {
       "walmart": "931",
       "miles": 0.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "287": {
       "walmart": "1068",
       "miles": 0.6,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "293": {
       "walmart": "6397",
       "miles": 1.2,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "294": {
       "walmart": "1851",
       "miles": 1.6,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "302": {
       "walmart": "2930",
       "miles": 1.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "303": {
       "walmart": "5932",
       "miles": 0.2,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "306": {
       "walmart": "1081",
       "miles": 3.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "313": {
       "walmart": "2176",
       "miles": 4.9,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "324": {
       "walmart": "3858",
       "miles": 0.9,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "327": {
       "walmart": "5719",
       "miles": 1.4,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "328": {
       "walmart": "5912",
       "miles": 2.6,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "331": {
       "walmart": "1220",
       "miles": 1.4,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "340": {
       "walmart": "929",
       "miles": 2.6,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "343": {
       "walmart": "2814",
       "miles": 1.5,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "348": {
       "walmart": "3104",
       "miles": 1.7,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "353": {
       "walmart": "5876",
       "miles": 0.7,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "361": {
       "walmart": "2459",
       "miles": 0.4,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "368": {
       "walmart": "1511",
       "miles": 2.0,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "369": {
       "walmart": "2406",
       "miles": 0.7,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "371": {
       "walmart": "5301",
       "miles": 1.9,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "372": {
       "walmart": "2151",
       "miles": 2.2,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "374": {
       "walmart": "3372",
       "miles": 0.6,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "375": {
       "walmart": "4161",
       "miles": 1.7,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "379": {
       "walmart": "943",
       "miles": 3.1,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "383": {
       "walmart": "919",
       "miles": 1.0,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "385": {
       "walmart": "4546",
       "miles": 3.2,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "386": {
       "walmart": "2081",
       "miles": 1.3,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "388": {
       "walmart": "1589",
       "miles": 2.7,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "393": {
       "walmart": "1082",
       "miles": 1.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "395": {
       "walmart": "1390",
       "miles": 2.8,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "396": {
       "walmart": "1845",
       "miles": 2.2,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "398": {
       "walmart": "1501",
       "miles": 0.1,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "399": {
       "walmart": "1482",
       "miles": 0.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "401": {
       "walmart": "2176",
       "miles": 3.1,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "402": {
       "walmart": "1996",
       "miles": 0.6,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "405": {
       "walmart": "942",
       "miles": 1.6,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "406": {
       "walmart": "1916",
       "miles": 0.5,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "409": {
       "walmart": "5264",
       "miles": 2.5,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "410": {
       "walmart": "5055",
       "miles": 2.1,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "413": {
       "walmart": "6967",
       "miles": 0.2,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "414": {
       "walmart": "1957",
       "miles": 0.2,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "415": {
       "walmart": "1513",
       "miles": 1.4,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "418": {
       "walmart": "5451",
       "miles": 1.6,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "420": {
       "walmart": "994",
       "miles": 2.6,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "421": {
       "walmart": "3858",
       "miles": 1.2,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "422": {
       "walmart": "563",
       "miles": 1.1,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "424": {
       "walmart": "5455",
       "miles": 0.4,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "425": {
       "walmart": "968",
       "miles": 3.7,
       "position": "approximate",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "426": {
       "walmart": "819",
       "miles": 3.7,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "427": {
       "walmart": "2881",
       "miles": 2.6,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "428": {
       "walmart": "1589",
       "miles": 3.3,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "429": {
       "walmart": "1079",
       "miles": 8.0,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "432": {
       "walmart": "3163",
       "miles": 2.2,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "433": {
       "walmart": "1172",
       "miles": 1.6,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "434": {
       "walmart": "3348",
       "miles": 1.3,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "435": {
       "walmart": "538",
       "miles": 2.1,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "436": {
       "walmart": "3162",
       "miles": 0.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "442": {
       "walmart": "1374",
       "miles": 1.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "446": {
       "walmart": "613",
       "miles": 0.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "447": {
       "walmart": "2345",
       "miles": 1.7,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "448": {
       "walmart": "968",
       "miles": 2.0,
       "position": "approximate",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "452": {
       "walmart": "5453",
       "miles": 0.5,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "453": {
       "walmart": "4354",
       "miles": 2.4,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "454": {
       "walmart": "3235",
       "miles": 2.5,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "457": {
       "walmart": "967",
       "miles": 3.1,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "458": {
       "walmart": "5106",
       "miles": 0.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "467": {
       "walmart": "3538",
       "miles": 1.6,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "475": {
       "walmart": "1104",
       "miles": 4.4,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "478": {
       "walmart": "5912",
       "miles": 0.3,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "481": {
       "walmart": "3075",
       "miles": 0.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "484": {
       "walmart": "3011",
       "miles": 1.7,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "487": {
       "walmart": "5266",
       "miles": 2.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "488": {
       "walmart": "4354",
       "miles": 0.4,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "491": {
       "walmart": "5727",
       "miles": 0.6,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "493": {
       "walmart": "5132",
       "miles": 3.5,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "497": {
       "walmart": "1513",
       "miles": 3.0,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "499": {
       "walmart": "5455",
       "miles": 6.6,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "500": {
       "walmart": "2727",
       "miles": 101.4,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "501": {
       "walmart": "6894",
       "miles": 4.0,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "502": {
       "walmart": "2920",
       "miles": 0.4,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "504": {
       "walmart": "3415",
       "miles": 3.6,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "507": {
       "walmart": "705",
       "miles": 4.0,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "509": {
       "walmart": "2151",
       "miles": 0.2,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "510": {
       "walmart": "3183",
       "miles": 1.4,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "511": {
       "walmart": "5221",
       "miles": 2.1,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "516": {
       "walmart": "3417",
       "miles": 0.7,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "518": {
       "walmart": "1029",
       "miles": 3.4,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "523": {
       "walmart": "649",
       "miles": 6.3,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "524": {
       "walmart": "1501",
       "miles": 3.0,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "527": {
       "walmart": "1081",
       "miles": 2.6,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "528": {
       "walmart": "2591",
       "miles": 0.3,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "529": {
       "walmart": "1680",
       "miles": 1.0,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "532": {
       "walmart": "5826",
       "miles": 0.6,
       "position": "approximate",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "533": {
       "walmart": "1223",
       "miles": 1.5,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "537": {
       "walmart": "538",
       "miles": 1.8,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "549": {
       "walmart": "4380",
       "miles": 1.0,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "550": {
       "walmart": "6397",
       "miles": 4.7,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "551": {
       "walmart": "5214",
       "miles": 2.1,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "552": {
       "walmart": "1172",
       "miles": 4.7,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "553": {
       "walmart": "3104",
       "miles": 3.6,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "555": {
       "walmart": "2392",
       "miles": 2.1,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "557": {
       "walmart": "859",
       "miles": 2.2,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "567": {
       "walmart": "973",
       "miles": 3.0,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "568": {
       "walmart": "4498",
       "miles": 1.2,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "571": {
       "walmart": "1087",
       "miles": 8.2,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "575": {
       "walmart": "2727",
       "miles": 63.7,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "577": {
       "walmart": "1087",
       "miles": 4.5,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "578": {
       "walmart": "4063",
       "miles": 1.8,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "581": {
       "walmart": "4303",
       "miles": 6.7,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "582": {
       "walmart": "5255",
       "miles": 1.4,
       "position": "approximate",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "583": {
       "walmart": "2151",
       "miles": 5.0,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "584": {
       "walmart": "2740",
       "miles": 0.7,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "586": {
       "walmart": "2814",
       "miles": 3.2,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "588": {
       "walmart": "5719",
       "miles": 1.2,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "589": {
       "walmart": "1444",
       "miles": 0.6,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "590": {
       "walmart": "6397",
       "miles": 3.2,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "591": {
       "walmart": "4617",
       "miles": 1.3,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "600": {
       "walmart": "1517",
       "miles": 3.3,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "604": {
       "walmart": "5347",
       "miles": 4.8,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "605": {
       "walmart": "908",
       "miles": 2.8,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "606": {
       "walmart": "3858",
       "miles": 1.8,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "607": {
       "walmart": "3617",
       "miles": 1.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "610": {
       "walmart": "1077",
       "miles": 5.8,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "611": {
       "walmart": "1960",
       "miles": 1.7,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "614": {
       "walmart": "5347",
       "miles": 1.6,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "618": {
       "walmart": "3418",
       "miles": 0.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "619": {
       "walmart": "2591",
       "miles": 2.8,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "620": {
       "walmart": "1541",
       "miles": 2.8,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "621": {
       "walmart": "4303",
       "miles": 7.5,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "622": {
       "walmart": "3417",
       "miles": 7.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "627": {
       "walmart": "5036",
       "miles": 4.4,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "628": {
       "walmart": "1960",
       "miles": 2.9,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "629": {
       "walmart": "3397",
       "miles": 1.5,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "630": {
       "walmart": "6207",
       "miles": 0.2,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "631": {
       "walmart": "5005",
       "miles": 2.4,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "635": {
       "walmart": "5391",
       "miles": 0.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "637": {
       "walmart": "1916",
       "miles": 1.6,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "638": {
       "walmart": "2176",
       "miles": 4.0,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "639": {
       "walmart": "1087",
       "miles": 4.8,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "640": {
       "walmart": "4690",
       "miles": 3.5,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "641": {
       "walmart": "3207",
       "miles": 1.7,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "643": {
       "walmart": "994",
       "miles": 2.0,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "644": {
       "walmart": "1172",
       "miles": 1.5,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "645": {
       "walmart": "4595",
       "miles": 0.6,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "648": {
       "walmart": "4063",
       "miles": 2.0,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "649": {
       "walmart": "1090",
       "miles": 3.9,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "651": {
       "walmart": "4446",
       "miles": 6.8,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "652": {
       "walmart": "5932",
       "miles": 1.8,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "653": {
       "walmart": "1541",
       "miles": 1.7,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "654": {
       "walmart": "2881",
       "miles": 3.3,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "655": {
       "walmart": "2814",
       "miles": 3.5,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "657": {
       "walmart": "1680",
       "miles": 0.9,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "658": {
       "walmart": "5854",
       "miles": 4.3,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "659": {
       "walmart": "3162",
       "miles": 4.1,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "660": {
       "walmart": "613",
       "miles": 10.0,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "662": {
       "walmart": "3162",
       "miles": 2.9,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "663": {
       "walmart": "2387",
       "miles": 0.3,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "667": {
       "walmart": "6398",
       "miles": 2.7,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "668": {
       "walmart": "1225",
       "miles": 2.1,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "669": {
       "walmart": "3235",
       "miles": 1.4,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "671": {
       "walmart": "5035",
       "miles": 3.0,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "673": {
       "walmart": "5932",
       "miles": 2.2,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "674": {
       "walmart": "2591",
       "miles": 1.7,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "675": {
       "walmart": "5106",
       "miles": 3.8,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "676": {
       "walmart": "4354",
       "miles": 2.4,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "677": {
       "walmart": "1362",
       "miles": 1.2,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "678": {
       "walmart": "2963",
       "miles": 0.1,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "679": {
       "walmart": "3163",
       "miles": 1.8,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "680": {
       "walmart": "1081",
       "miles": 0.6,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "681": {
       "walmart": "1004",
       "miles": 6.2,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "682": {
       "walmart": "929",
       "miles": 0.8,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "683": {
       "walmart": "987",
       "miles": 3.1,
       "position": "approximate",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "684": {
       "walmart": "5214",
       "miles": 4.9,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "685": {
       "walmart": "2627",
       "miles": 3.1,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "686": {
       "walmart": "1219",
       "miles": 3.0,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "688": {
       "walmart": "1390",
       "miles": 2.5,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "690": {
       "walmart": "1081",
       "miles": 6.7,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "692": {
       "walmart": "1084",
       "miles": 1.6,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "693": {
       "walmart": "4617",
       "miles": 1.3,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "695": {
       "walmart": "974",
       "miles": 1.1,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "696": {
       "walmart": "2392",
       "miles": 2.8,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "697": {
       "walmart": "1874",
       "miles": 5.6,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "698": {
       "walmart": "857",
       "miles": 2.0,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "699": {
       "walmart": "3348",
       "miles": 1.8,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "701": {
       "walmart": "623",
       "miles": 2.0,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "702": {
       "walmart": "1245",
       "miles": 2.9,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "703": {
       "walmart": "4595",
       "miles": 2.5,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "704": {
       "walmart": "974",
       "miles": 4.0,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "705": {
       "walmart": "1712",
       "miles": 1.1,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "707": {
       "walmart": "817",
       "miles": 2.5,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "708": {
       "walmart": "4561",
       "miles": 2.5,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "709": {
       "walmart": "5727",
       "miles": 3.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "710": {
       "walmart": "800",
       "miles": 6.6,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "712": {
       "walmart": "5622",
       "miles": 2.9,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "713": {
       "walmart": "1172",
       "miles": 2.1,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "714": {
       "walmart": "4303",
       "miles": 4.2,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "715": {
       "walmart": "4563",
       "miles": 3.5,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "716": {
       "walmart": "1082",
       "miles": 4.0,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "727": {
       "walmart": "551",
       "miles": 0.7,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "728": {
       "walmart": "1517",
       "miles": 2.1,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "732": {
       "walmart": "2229",
       "miles": 5.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "733": {
       "walmart": "4368",
       "miles": 0.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "734": {
       "walmart": "769",
       "miles": 3.7,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "735": {
       "walmart": "538",
       "miles": 5.1,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "736": {
       "walmart": "5820",
       "miles": 0.1,
       "position": "approximate",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "737": {
       "walmart": "1874",
       "miles": 3.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "738": {
       "walmart": "5365",
       "miles": 0.3,
       "position": "approximate",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "739": {
       "walmart": "5911",
       "miles": 2.0,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "740": {
       "walmart": "4063",
       "miles": 4.0,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "741": {
       "walmart": "2499",
       "miles": 3.5,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "742": {
       "walmart": "1374",
       "miles": 2.8,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "743": {
       "walmart": "2591",
       "miles": 2.0,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "746": {
       "walmart": "3474",
       "miles": 1.0,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "747": {
       "walmart": "2151",
       "miles": 2.0,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "748": {
       "walmart": "2962",
       "miles": 1.3,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "749": {
       "walmart": "1087",
       "miles": 3.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "750": {
       "walmart": "4617",
       "miles": 2.4,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "751": {
       "walmart": "5831",
       "miles": 1.7,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "754": {
       "walmart": "5036",
       "miles": 2.0,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "755": {
       "walmart": "6937",
       "miles": 2.8,
       "position": "approximate",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "756": {
       "walmart": "2176",
       "miles": 3.7,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "757": {
       "walmart": "771",
       "miles": 1.8,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "758": {
       "walmart": "5250",
       "miles": 0.5,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "759": {
       "walmart": "1845",
       "miles": 4.8,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "760": {
       "walmart": "174",
       "miles": 0.7,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "761": {
       "walmart": "942",
       "miles": 2.0,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "763": {
       "walmart": "5299",
       "miles": 0.7,
       "position": "approximate",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "766": {
       "walmart": "919",
       "miles": 3.4,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "767": {
       "walmart": "1085",
       "miles": 1.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "768": {
       "walmart": "1391",
       "miles": 1.8,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "770": {
       "walmart": "5214",
       "miles": 5.0,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "772": {
       "walmart": "1068",
       "miles": 4.7,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "774": {
       "walmart": "2946",
       "miles": 3.8,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "775": {
       "walmart": "987",
       "miles": 2.8,
       "position": "approximate",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "777": {
       "walmart": "2930",
       "miles": 1.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "778": {
       "walmart": "1874",
       "miles": 5.4,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "779": {
       "walmart": "5455",
       "miles": 3.4,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "780": {
       "walmart": "1004",
       "miles": 2.5,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "781": {
       "walmart": "5391",
       "miles": 3.4,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "782": {
       "walmart": "1408",
       "miles": 2.7,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "784": {
       "walmart": "3538",
       "miles": 4.2,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "785": {
       "walmart": "2406",
       "miles": 2.7,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "787": {
       "walmart": "3625",
       "miles": 1.9,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "788": {
       "walmart": "4563",
       "miles": 1.2,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "791": {
       "walmart": "5035",
       "miles": 1.1,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "792": {
       "walmart": "7221",
       "miles": 0.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "793": {
       "walmart": "547",
       "miles": 3.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "794": {
       "walmart": "4303",
       "miles": 4.2,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "795": {
       "walmart": "3877",
       "miles": 1.5,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "796": {
       "walmart": "5132",
       "miles": 0.5,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "797": {
       "walmart": "1029",
       "miles": 8.7,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "798": {
       "walmart": "3474",
       "miles": 3.2,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "801": {
       "walmart": "944",
       "miles": 0.7,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "802": {
       "walmart": "769",
       "miles": 4.2,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "805": {
       "walmart": "5325",
       "miles": 1.1,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "810": {
       "walmart": "2391",
       "miles": 3.1,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "811": {
       "walmart": "5055",
       "miles": 2.7,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "812": {
       "walmart": "908",
       "miles": 5.6,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "813": {
       "walmart": "6207",
       "miles": 3.4,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "814": {
       "walmart": "3862",
       "miles": 2.5,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "815": {
       "walmart": "800",
       "miles": 1.7,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "817": {
       "walmart": "5882",
       "miles": 2.9,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "818": {
       "walmart": "3011",
       "miles": 2.2,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "819": {
       "walmart": "3527",
       "miles": 4.0,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "820": {
       "walmart": "4826",
       "miles": 1.0,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "821": {
       "walmart": "4446",
       "miles": 2.0,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "822": {
       "walmart": "1851",
       "miles": 0.5,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "823": {
       "walmart": "3075",
       "miles": 2.6,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "826": {
       "walmart": "819",
       "miles": 0.2,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "827": {
       "walmart": "3862",
       "miles": 1.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "828": {
       "walmart": "1171",
       "miles": 0.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "830": {
       "walmart": "3971",
       "miles": 0.9,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "831": {
       "walmart": "988",
       "miles": 1.8,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "832": {
       "walmart": "2814",
       "miles": 1.1,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "833": {
       "walmart": "3207",
       "miles": 1.8,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "834": {
       "walmart": "3197",
       "miles": 1.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "835": {
       "walmart": "6397",
       "miles": 2.2,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "836": {
       "walmart": "968",
       "miles": 2.7,
       "position": "approximate",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "837": {
       "walmart": "2987",
       "miles": 1.8,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "840": {
       "walmart": "5220",
       "miles": 1.3,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "843": {
       "walmart": "5391",
       "miles": 4.1,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "847": {
       "walmart": "5347",
       "miles": 3.1,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "848": {
       "walmart": "5301",
       "miles": 3.4,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "849": {
       "walmart": "3309",
       "miles": 3.9,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "850": {
       "walmart": "2946",
       "miles": 2.0,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "851": {
       "walmart": "1541",
       "miles": 8.4,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "852": {
       "walmart": "4427",
       "miles": 2.7,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "854": {
       "walmart": "5451",
       "miles": 2.2,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "855": {
       "walmart": "7299",
       "miles": 3.9,
       "position": "approximate",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "856": {
       "walmart": "697",
       "miles": 3.4,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "857": {
       "walmart": "4520",
       "miles": 3.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "861": {
       "walmart": "1517",
       "miles": 1.6,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "862": {
       "walmart": "705",
       "miles": 1.9,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "864": {
       "walmart": "987",
       "miles": 3.5,
       "position": "approximate",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "865": {
       "walmart": "6894",
       "miles": 2.6,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "866": {
       "walmart": "1712",
       "miles": 1.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "867": {
       "walmart": "1712",
       "miles": 2.4,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "871": {
       "walmart": "4826",
       "miles": 2.1,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "872": {
       "walmart": "1916",
       "miles": 0.8,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "873": {
       "walmart": "994",
       "miles": 0.4,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "876": {
       "walmart": "2740",
       "miles": 4.5,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "877": {
       "walmart": "988",
       "miles": 1.8,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "878": {
       "walmart": "941",
       "miles": 0.5,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "879": {
       "walmart": "5214",
       "miles": 5.1,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "881": {
       "walmart": "942",
       "miles": 3.5,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "884": {
       "walmart": "1173",
       "miles": 1.1,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "885": {
       "walmart": "5872",
       "miles": 1.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "886": {
       "walmart": "3782",
       "miles": 5.1,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "887": {
       "walmart": "1077",
       "miles": 2.0,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "889": {
       "walmart": "1680",
       "miles": 2.1,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "890": {
       "walmart": "5622",
       "miles": 0.1,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "891": {
       "walmart": "3414",
       "miles": 1.9,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "893": {
       "walmart": "771",
       "miles": 2.9,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "894": {
       "walmart": "4560",
       "miles": 0.2,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "895": {
       "walmart": "5758",
       "miles": 2.2,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "896": {
       "walmart": "4582",
       "miles": 2.2,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "897": {
       "walmart": "3817",
       "miles": 2.1,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "898": {
       "walmart": "931",
       "miles": 3.6,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1003": {
       "walmart": "3235",
       "miles": 2.4,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1004": {
       "walmart": "1004",
       "miles": 2.9,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1005": {
       "walmart": "3119",
       "miles": 7.2,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1006": {
       "walmart": "3348",
       "miles": 4.4,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1007": {
       "walmart": "5453",
       "miles": 3.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1009": {
       "walmart": "4303",
       "miles": 6.6,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1011": {
       "walmart": "1513",
       "miles": 1.9,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1013": {
       "walmart": "721",
       "miles": 0.5,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1014": {
       "walmart": "1087",
       "miles": 3.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1015": {
       "walmart": "3782",
       "miles": 1.3,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1017": {
       "walmart": "3235",
       "miles": 1.4,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1018": {
       "walmart": "1589",
       "miles": 1.4,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1020": {
       "walmart": "1085",
       "miles": 3.5,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1022": {
       "walmart": "1082",
       "miles": 0.9,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1023": {
       "walmart": "3066",
       "miles": 1.5,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1028": {
       "walmart": "928",
       "miles": 9.5,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1029": {
       "walmart": "5671",
       "miles": 0.2,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1030": {
       "walmart": "4260",
       "miles": 1.7,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1032": {
       "walmart": "6968",
       "miles": 0.4,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1034": {
       "walmart": "4141",
       "miles": 1.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1035": {
       "walmart": "1068",
       "miles": 4.9,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1036": {
       "walmart": "4617",
       "miles": 0.2,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1037": {
       "walmart": "1083",
       "miles": 1.1,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1038": {
       "walmart": "1081",
       "miles": 1.8,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1039": {
       "walmart": "2237",
       "miles": 8.2,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1040": {
       "walmart": "4595",
       "miles": 1.4,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1041": {
       "walmart": "2789",
       "miles": 1.9,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1042": {
       "walmart": "1182",
       "miles": 4.0,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1045": {
       "walmart": "5265",
       "miles": 3.6,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1046": {
       "walmart": "1541",
       "miles": 1.1,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1048": {
       "walmart": "1084",
       "miles": 4.4,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1049": {
       "walmart": "2176",
       "miles": 3.3,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1050": {
       "walmart": "2176",
       "miles": 2.2,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1051": {
       "walmart": "4520",
       "miles": 2.2,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1058": {
       "walmart": "956",
       "miles": 1.0,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1062": {
       "walmart": "6397",
       "miles": 3.2,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1066": {
       "walmart": "1082",
       "miles": 0.7,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1067": {
       "walmart": "2396",
       "miles": 2.7,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1068": {
       "walmart": "2591",
       "miles": 2.3,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1070": {
       "walmart": "943",
       "miles": 2.4,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1072": {
       "walmart": "4303",
       "miles": 2.3,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1076": {
       "walmart": "968",
       "miles": 8.7,
       "position": "approximate",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1079": {
       "walmart": "1845",
       "miles": 3.2,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1080": {
       "walmart": "4262",
       "miles": 1.0,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1084": {
       "walmart": "928",
       "miles": 4.4,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1088": {
       "walmart": "3414",
       "miles": 4.0,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1090": {
       "walmart": "4140",
       "miles": 1.7,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1092": {
       "walmart": "3817",
       "miles": 1.6,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1093": {
       "walmart": "1087",
       "miles": 3.1,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1094": {
       "walmart": "2946",
       "miles": 3.1,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1097": {
       "walmart": "2946",
       "miles": 3.3,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1098": {
       "walmart": "771",
       "miles": 3.8,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1099": {
       "walmart": "928",
       "miles": 2.6,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1101": {
       "walmart": "2881",
       "miles": 1.7,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1104": {
       "walmart": "4441",
       "miles": 0.9,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1105": {
       "walmart": "4444",
       "miles": 2.7,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1106": {
       "walmart": "110",
       "miles": 2.8,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1107": {
       "walmart": "6967",
       "miles": 3.0,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1108": {
       "walmart": "5912",
       "miles": 1.3,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1109": {
       "walmart": "1349",
       "miles": 1.5,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1111": {
       "walmart": "1081",
       "miles": 2.9,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1113": {
       "walmart": "2229",
       "miles": 1.8,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1114": {
       "walmart": "4498",
       "miles": 2.2,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1115": {
       "walmart": "1225",
       "miles": 0.4,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1117": {
       "walmart": "5876",
       "miles": 2.4,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1121": {
       "walmart": "1387",
       "miles": 0.4,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1122": {
       "walmart": "1084",
       "miles": 3.3,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1123": {
       "walmart": "3310",
       "miles": 1.0,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1124": {
       "walmart": "2946",
       "miles": 1.6,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1125": {
       "walmart": "1173",
       "miles": 2.5,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1127": {
       "walmart": "525",
       "miles": 3.5,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1128": {
       "walmart": "5704",
       "miles": 4.3,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1129": {
       "walmart": "1590",
       "miles": 1.8,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1131": {
       "walmart": "3162",
       "miles": 2.1,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1132": {
       "walmart": "3526",
       "miles": 0.2,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1135": {
       "walmart": "941",
       "miles": 4.0,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1136": {
       "walmart": "5671",
       "miles": 2.1,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1137": {
       "walmart": "2963",
       "miles": 2.3,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1138": {
       "walmart": "1182",
       "miles": 4.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1140": {
       "walmart": "1172",
       "miles": 4.1,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1142": {
       "walmart": "988",
       "miles": 6.4,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1144": {
       "walmart": "5759",
       "miles": 0.2,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1147": {
       "walmart": "623",
       "miles": 2.9,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1149": {
       "walmart": "1536",
       "miles": 3.5,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1150": {
       "walmart": "4546",
       "miles": 0.5,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1151": {
       "walmart": "5854",
       "miles": 0.1,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1152": {
       "walmart": "3474",
       "miles": 4.7,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1153": {
       "walmart": "5727",
       "miles": 1.6,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1155": {
       "walmart": "4565",
       "miles": 0.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1156": {
       "walmart": "623",
       "miles": 3.2,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1158": {
       "walmart": "110",
       "miles": 2.8,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1159": {
       "walmart": "3104",
       "miles": 4.1,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1160": {
       "walmart": "5670",
       "miles": 0.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1167": {
       "walmart": "5214",
       "miles": 10.9,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1168": {
       "walmart": "2695",
       "miles": 5.8,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1169": {
       "walmart": "4621",
       "miles": 2.3,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1170": {
       "walmart": "5036",
       "miles": 1.6,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1171": {
       "walmart": "779",
       "miles": 5.1,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1173": {
       "walmart": "818",
       "miles": 3.4,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1174": {
       "walmart": "942",
       "miles": 3.9,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1176": {
       "walmart": "3309",
       "miles": 1.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1177": {
       "walmart": "1444",
       "miles": 2.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1179": {
       "walmart": "817",
       "miles": 3.0,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1180": {
       "walmart": "7221",
       "miles": 2.9,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1181": {
       "walmart": "5250",
       "miles": 2.7,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1182": {
       "walmart": "1960",
       "miles": 1.6,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1187": {
       "walmart": "6398",
       "miles": 3.7,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1189": {
       "walmart": "5623",
       "miles": 3.2,
       "position": "approximate",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1191": {
       "walmart": "908",
       "miles": 1.9,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1192": {
       "walmart": "2626",
       "miles": 20.4,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1193": {
       "walmart": "1029",
       "miles": 2.7,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1194": {
       "walmart": "2881",
       "miles": 2.8,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1195": {
       "walmart": "5214",
       "miles": 5.0,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1196": {
       "walmart": "706",
       "miles": 4.8,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1198": {
       "walmart": "1213",
       "miles": 4.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1199": {
       "walmart": "4690",
       "miles": 3.3,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1201": {
       "walmart": "4434",
       "miles": 0.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1204": {
       "walmart": "968",
       "miles": 0.2,
       "position": "approximate",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1208": {
       "walmart": "5055",
       "miles": 4.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1209": {
       "walmart": "4303",
       "miles": 8.4,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1210": {
       "walmart": "2920",
       "miles": 2.0,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1212": {
       "walmart": "547",
       "miles": 0.3,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1214": {
       "walmart": "956",
       "miles": 3.5,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1215": {
       "walmart": "769",
       "miles": 3.5,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1216": {
       "walmart": "5265",
       "miles": 1.8,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1219": {
       "walmart": "988",
       "miles": 2.4,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1221": {
       "walmart": "3011",
       "miles": 3.9,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1223": {
       "walmart": "3309",
       "miles": 2.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1225": {
       "walmart": "990",
       "miles": 0.4,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1229": {
       "walmart": "2727",
       "miles": 1.2,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1230": {
       "walmart": "4140",
       "miles": 4.9,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1231": {
       "walmart": "579",
       "miles": 4.7,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1236": {
       "walmart": "3235",
       "miles": 2.2,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1237": {
       "walmart": "929",
       "miles": 3.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1239": {
       "walmart": "928",
       "miles": 9.3,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1241": {
       "walmart": "818",
       "miles": 1.2,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1243": {
       "walmart": "928",
       "miles": 6.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1245": {
       "walmart": "706",
       "miles": 0.3,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1246": {
       "walmart": "3011",
       "miles": 2.0,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1247": {
       "walmart": "5912",
       "miles": 1.4,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1252": {
       "walmart": "5391",
       "miles": 19.8,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1257": {
       "walmart": "1182",
       "miles": 6.8,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1258": {
       "walmart": "5872",
       "miles": 4.5,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1259": {
       "walmart": "582",
       "miles": 1.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1260": {
       "walmart": "2229",
       "miles": 1.5,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1262": {
       "walmart": "987",
       "miles": 3.1,
       "position": "approximate",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1264": {
       "walmart": "5945",
       "miles": 1.3,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1267": {
       "walmart": "2459",
       "miles": 3.0,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1269": {
       "walmart": "705",
       "miles": 2.0,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1270": {
       "walmart": "779",
       "miles": 1.0,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1271": {
       "walmart": "2391",
       "miles": 7.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1273": {
       "walmart": "6397",
       "miles": 2.8,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1274": {
       "walmart": "1589",
       "miles": 4.5,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1275": {
       "walmart": "705",
       "miles": 4.0,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1277": {
       "walmart": "3463",
       "miles": 0.7,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1278": {
       "walmart": "579",
       "miles": 4.6,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1280": {
       "walmart": "987",
       "miles": 5.7,
       "position": "approximate",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1282": {
       "walmart": "6207",
       "miles": 2.9,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1283": {
       "walmart": "5816",
       "miles": 2.5,
       "position": "approximate",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1284": {
       "walmart": "5704",
       "miles": 0.4,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1285": {
       "walmart": "943",
       "miles": 0.6,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1287": {
       "walmart": "3387",
       "miles": 0.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1288": {
       "walmart": "4140",
       "miles": 3.4,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1289": {
       "walmart": "4245",
       "miles": 0.5,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1290": {
       "walmart": "3862",
       "miles": 5.2,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1295": {
       "walmart": "5894",
       "miles": 0.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1296": {
       "walmart": "1605",
       "miles": 12.3,
       "position": "approximate",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1297": {
       "walmart": "2946",
       "miles": 4.1,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1300": {
       "walmart": "2081",
       "miles": 0.8,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1301": {
       "walmart": "2987",
       "miles": 1.8,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1302": {
       "walmart": "987",
       "miles": 1.6,
       "position": "approximate",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1303": {
       "walmart": "919",
       "miles": 2.4,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1304": {
       "walmart": "3207",
       "miles": 2.0,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1305": {
       "walmart": "3474",
       "miles": 3.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1306": {
       "walmart": "1223",
       "miles": 2.7,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1309": {
       "walmart": "1712",
       "miles": 2.0,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1311": {
       "walmart": "4380",
       "miles": 1.7,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1312": {
       "walmart": "1081",
       "miles": 0.6,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1316": {
       "walmart": "1224",
       "miles": 2.2,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1317": {
       "walmart": "1224",
       "miles": 2.8,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1318": {
       "walmart": "1605",
       "miles": 0.1,
       "position": "approximate",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1320": {
       "walmart": "1536",
       "miles": 2.1,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1321": {
       "walmart": "5218",
       "miles": 1.4,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1324": {
       "walmart": "1482",
       "miles": 2.5,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1325": {
       "walmart": "1957",
       "miles": 5.1,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1326": {
       "walmart": "1004",
       "miles": 0.5,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1327": {
       "walmart": "5451",
       "miles": 1.5,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1328": {
       "walmart": "623",
       "miles": 2.5,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1330": {
       "walmart": "563",
       "miles": 0.8,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1333": {
       "walmart": "2176",
       "miles": 2.2,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1335": {
       "walmart": "3372",
       "miles": 1.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1337": {
       "walmart": "1957",
       "miles": 1.8,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1338": {
       "walmart": "3617",
       "miles": 2.6,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1339": {
       "walmart": "1182",
       "miles": 0.6,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1340": {
       "walmart": "1513",
       "miles": 0.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1341": {
       "walmart": "3414",
       "miles": 0.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1342": {
       "walmart": "3370",
       "miles": 0.9,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1343": {
       "walmart": "1222",
       "miles": 2.5,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1344": {
       "walmart": "1390",
       "miles": 0.9,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1345": {
       "walmart": "2987",
       "miles": 2.6,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1347": {
       "walmart": "666",
       "miles": 0.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1348": {
       "walmart": "5218",
       "miles": 3.7,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1350": {
       "walmart": "929",
       "miles": 4.0,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1351": {
       "walmart": "8861",
       "miles": 10.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1352": {
       "walmart": "623",
       "miles": 3.4,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1353": {
       "walmart": "974",
       "miles": 3.0,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1357": {
       "walmart": "5214",
       "miles": 7.0,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1358": {
       "walmart": "649",
       "miles": 4.3,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1359": {
       "walmart": "3348",
       "miles": 2.3,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1361": {
       "walmart": "3858",
       "miles": 2.8,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1365": {
       "walmart": "697",
       "miles": 4.5,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1366": {
       "walmart": "547",
       "miles": 4.0,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1367": {
       "walmart": "1172",
       "miles": 4.4,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1368": {
       "walmart": "3348",
       "miles": 5.0,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1371": {
       "walmart": "2387",
       "miles": 1.7,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1372": {
       "walmart": "2392",
       "miles": 2.9,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1373": {
       "walmart": "2627",
       "miles": 2.8,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1374": {
       "walmart": "4546",
       "miles": 4.0,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1376": {
       "walmart": "1081",
       "miles": 3.1,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1378": {
       "walmart": "929",
       "miles": 1.9,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1381": {
       "walmart": "943",
       "miles": 2.3,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1382": {
       "walmart": "3235",
       "miles": 5.9,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1384": {
       "walmart": "5882",
       "miles": 1.8,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1385": {
       "walmart": "2392",
       "miles": 0.1,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1386": {
       "walmart": "5945",
       "miles": 1.6,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1387": {
       "walmart": "5894",
       "miles": 2.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1388": {
       "walmart": "943",
       "miles": 4.0,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1389": {
       "walmart": "6397",
       "miles": 3.4,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1393": {
       "walmart": "4617",
       "miles": 1.3,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1394": {
       "walmart": "4690",
       "miles": 1.1,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1395": {
       "walmart": "5301",
       "miles": 4.7,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1396": {
       "walmart": "110",
       "miles": 4.6,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1397": {
       "walmart": "4303",
       "miles": 5.2,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1398": {
       "walmart": "3538",
       "miles": 2.6,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1399": {
       "walmart": "580",
       "miles": 0.6,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1401": {
       "walmart": "4520",
       "miles": 0.5,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1405": {
       "walmart": "5911",
       "miles": 0.9,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1406": {
       "walmart": "5037",
       "miles": 0.9,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1407": {
       "walmart": "623",
       "miles": 3.1,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1408": {
       "walmart": "1086",
       "miles": 2.6,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1410": {
       "walmart": "1245",
       "miles": 0.8,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1413": {
       "walmart": "5876",
       "miles": 2.7,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1414": {
       "walmart": "5264",
       "miles": 4.2,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1421": {
       "walmart": "649",
       "miles": 1.1,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1423": {
       "walmart": "6397",
       "miles": 4.4,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1424": {
       "walmart": "1398",
       "miles": 1.7,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1427": {
       "walmart": "4520",
       "miles": 1.7,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1428": {
       "walmart": "1374",
       "miles": 2.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1429": {
       "walmart": "5854",
       "miles": 2.3,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1430": {
       "walmart": "4159",
       "miles": 5.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1431": {
       "walmart": "5214",
       "miles": 3.8,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1432": {
       "walmart": "3066",
       "miles": 4.6,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1433": {
       "walmart": "5264",
       "miles": 5.7,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1434": {
       "walmart": "4354",
       "miles": 3.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1437": {
       "walmart": "1172",
       "miles": 7.3,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1438": {
       "walmart": "3349",
       "miles": 0.8,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1439": {
       "walmart": "2499",
       "miles": 3.1,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1440": {
       "walmart": "890",
       "miles": 1.3,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1441": {
       "walmart": "1501",
       "miles": 1.3,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1443": {
       "walmart": "2237",
       "miles": 1.1,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1444": {
       "walmart": "860",
       "miles": 0.4,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1445": {
       "walmart": "2727",
       "miles": 101.9,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1447": {
       "walmart": "7307",
       "miles": 1.5,
       "position": "approximate",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1448": {
       "walmart": "1104",
       "miles": 3.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1449": {
       "walmart": "1957",
       "miles": 4.0,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1450": {
       "walmart": "582",
       "miles": 1.1,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1452": {
       "walmart": "2789",
       "miles": 0.4,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1454": {
       "walmart": "4563",
       "miles": 0.2,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1455": {
       "walmart": "1391",
       "miles": 3.1,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1456": {
       "walmart": "4690",
       "miles": 3.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1457": {
       "walmart": "1536",
       "miles": 0.8,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1458": {
       "walmart": "1119",
       "miles": 1.2,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1459": {
       "walmart": "2406",
       "miles": 4.0,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1461": {
       "walmart": "5845",
       "miles": 0.2,
       "position": "approximate",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1465": {
       "walmart": "5912",
       "miles": 2.2,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1467": {
       "walmart": "4161",
       "miles": 0.8,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1468": {
       "walmart": "1444",
       "miles": 3.0,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1469": {
       "walmart": "2151",
       "miles": 4.0,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1471": {
       "walmart": "5831",
       "miles": 0.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1472": {
       "walmart": "3527",
       "miles": 1.8,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1477": {
       "walmart": "697",
       "miles": 0.7,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1487": {
       "walmart": "2800",
       "miles": 3.4,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1488": {
       "walmart": "943",
       "miles": 3.4,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1491": {
       "walmart": "5301",
       "miles": 3.2,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1492": {
       "walmart": "2814",
       "miles": 2.9,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1493": {
       "walmart": "1182",
       "miles": 1.1,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1494": {
       "walmart": "4140",
       "miles": 1.3,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1495": {
       "walmart": "2727",
       "miles": 37.3,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1496": {
       "walmart": "706",
       "miles": 4.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1497": {
       "walmart": "5301",
       "miles": 1.6,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1499": {
       "walmart": "705",
       "miles": 7.6,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1500": {
       "walmart": "2944",
       "miles": 1.8,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1501": {
       "walmart": "1084",
       "miles": 0.1,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1502": {
       "walmart": "4159",
       "miles": 1.6,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1505": {
       "walmart": "538",
       "miles": 12.0,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1506": {
       "walmart": "4681",
       "miles": 1.4,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1507": {
       "walmart": "2800",
       "miles": 0.7,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1513": {
       "walmart": "994",
       "miles": 3.9,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1517": {
       "walmart": "666",
       "miles": 4.2,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1522": {
       "walmart": "1224",
       "miles": 5.1,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1523": {
       "walmart": "6968",
       "miles": 3.0,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1526": {
       "walmart": "1845",
       "miles": 1.1,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1527": {
       "walmart": "5391",
       "miles": 9.2,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1528": {
       "walmart": "811",
       "miles": 0.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1530": {
       "walmart": "579",
       "miles": 2.9,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1531": {
       "walmart": "4690",
       "miles": 2.0,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1534": {
       "walmart": "5036",
       "miles": 0.5,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1535": {
       "walmart": "705",
       "miles": 5.2,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1536": {
       "walmart": "1996",
       "miles": 2.8,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1537": {
       "walmart": "2533",
       "miles": 0.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1538": {
       "walmart": "1541",
       "miles": 5.6,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1541": {
       "walmart": "5218",
       "miles": 1.1,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1547": {
       "walmart": "666",
       "miles": 16.8,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1549": {
       "walmart": "1960",
       "miles": 3.5,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1553": {
       "walmart": "5727",
       "miles": 3.9,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1554": {
       "walmart": "4563",
       "miles": 1.5,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1557": {
       "walmart": "778",
       "miles": 0.8,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1558": {
       "walmart": "1996",
       "miles": 2.1,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1559": {
       "walmart": "5106",
       "miles": 4.8,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1560": {
       "walmart": "3877",
       "miles": 2.4,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1561": {
       "walmart": "4303",
       "miles": 4.6,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1562": {
       "walmart": "4667",
       "miles": 2.7,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1563": {
       "walmart": "771",
       "miles": 3.7,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1564": {
       "walmart": "2237",
       "miles": 6.4,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1567": {
       "walmart": "110",
       "miles": 0.3,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1570": {
       "walmart": "5932",
       "miles": 1.5,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1571": {
       "walmart": "2814",
       "miles": 2.4,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1572": {
       "walmart": "2467",
       "miles": 2.2,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1573": {
       "walmart": "4427",
       "miles": 4.0,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1576": {
       "walmart": "1589",
       "miles": 1.5,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1578": {
       "walmart": "2627",
       "miles": 2.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1579": {
       "walmart": "5831",
       "miles": 0.7,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1581": {
       "walmart": "2345",
       "miles": 2.6,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1585": {
       "walmart": "1087",
       "miles": 5.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1597": {
       "walmart": "5266",
       "miles": 1.8,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1598": {
       "walmart": "5932",
       "miles": 2.0,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1600": {
       "walmart": "5727",
       "miles": 5.0,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1601": {
       "walmart": "5882",
       "miles": 4.1,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1602": {
       "walmart": "944",
       "miles": 4.6,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1606": {
       "walmart": "2987",
       "miles": 0.5,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1607": {
       "walmart": "817",
       "miles": 3.4,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1610": {
       "walmart": "908",
       "miles": 3.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1611": {
       "walmart": "994",
       "miles": 4.8,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1614": {
       "walmart": "4303",
       "miles": 5.6,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1616": {
       "walmart": "960",
       "miles": 0.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1617": {
       "walmart": "928",
       "miles": 9.7,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1618": {
       "walmart": "2176",
       "miles": 3.7,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1625": {
       "walmart": "4159",
       "miles": 1.9,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1628": {
       "walmart": "4690",
       "miles": 2.5,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1630": {
       "walmart": "2627",
       "miles": 1.0,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1639": {
       "walmart": "5264",
       "miles": 1.1,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1644": {
       "walmart": "2392",
       "miles": 2.0,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1649": {
       "walmart": "1079",
       "miles": 2.9,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1651": {
       "walmart": "779",
       "miles": 2.6,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1653": {
       "walmart": "1960",
       "miles": 1.5,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1655": {
       "walmart": "3417",
       "miles": 8.7,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1656": {
       "walmart": "4427",
       "miles": 3.9,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1657": {
       "walmart": "6397",
       "miles": 4.0,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1659": {
       "walmart": "779",
       "miles": 1.5,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1661": {
       "walmart": "1374",
       "miles": 2.9,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1662": {
       "walmart": "4617",
       "miles": 2.6,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1664": {
       "walmart": "613",
       "miles": 3.0,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1666": {
       "walmart": "3370",
       "miles": 6.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1667": {
       "walmart": "928",
       "miles": 6.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1668": {
       "walmart": "1374",
       "miles": 5.4,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1669": {
       "walmart": "2392",
       "miles": 2.9,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1670": {
       "walmart": "941",
       "miles": 3.1,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1674": {
       "walmart": "3858",
       "miles": 2.2,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1681": {
       "walmart": "941",
       "miles": 1.4,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1682": {
       "walmart": "973",
       "miles": 4.2,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1683": {
       "walmart": "769",
       "miles": 4.5,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1684": {
       "walmart": "928",
       "miles": 0.6,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1686": {
       "walmart": "5214",
       "miles": 6.5,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1688": {
       "walmart": "956",
       "miles": 2.9,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1693": {
       "walmart": "1996",
       "miles": 0.6,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1695": {
       "walmart": "5912",
       "miles": 2.4,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1696": {
       "walmart": "2946",
       "miles": 2.1,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1698": {
       "walmart": "705",
       "miles": 8.0,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1699": {
       "walmart": "5932",
       "miles": 1.9,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1701": {
       "walmart": "928",
       "miles": 6.4,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1702": {
       "walmart": "988",
       "miles": 5.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1705": {
       "walmart": "4565",
       "miles": 3.1,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1707": {
       "walmart": "1245",
       "miles": 2.0,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1708": {
       "walmart": "1589",
       "miles": 1.9,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1709": {
       "walmart": "2626",
       "miles": 0.5,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1711": {
       "walmart": "6968",
       "miles": 1.5,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1712": {
       "walmart": "613",
       "miles": 2.5,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1715": {
       "walmart": "3235",
       "miles": 0.7,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1719": {
       "walmart": "4498",
       "miles": 0.9,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1721": {
       "walmart": "1960",
       "miles": 3.5,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1722": {
       "walmart": "4681",
       "miles": 0.3,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1723": {
       "walmart": "5727",
       "miles": 4.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1729": {
       "walmart": "928",
       "miles": 9.1,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1730": {
       "walmart": "3417",
       "miles": 3.1,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1734": {
       "walmart": "1245",
       "miles": 3.1,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1735": {
       "walmart": "2237",
       "miles": 7.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1737": {
       "walmart": "3527",
       "miles": 0.7,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1738": {
       "walmart": "5214",
       "miles": 5.9,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1741": {
       "walmart": "2800",
       "miles": 2.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1742": {
       "walmart": "3418",
       "miles": 7.1,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1746": {
       "walmart": "1222",
       "miles": 6.4,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1747": {
       "walmart": "4368",
       "miles": 4.4,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1748": {
       "walmart": "5854",
       "miles": 3.1,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1749": {
       "walmart": "3011",
       "miles": 1.3,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1750": {
       "walmart": "1847",
       "miles": 2.5,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1751": {
       "walmart": "2695",
       "miles": 1.4,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1752": {
       "walmart": "1119",
       "miles": 0.5,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1753": {
       "walmart": "1172",
       "miles": 4.5,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1754": {
       "walmart": "3162",
       "miles": 0.3,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1755": {
       "walmart": "3862",
       "miles": 3.2,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1759": {
       "walmart": "2695",
       "miles": 4.3,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1760": {
       "walmart": "8861",
       "miles": 4.4,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1762": {
       "walmart": "705",
       "miles": 6.5,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1763": {
       "walmart": "623",
       "miles": 10.9,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1764": {
       "walmart": "5451",
       "miles": 7.8,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1766": {
       "walmart": "928",
       "miles": 2.8,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1769": {
       "walmart": "769",
       "miles": 0.2,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1770": {
       "walmart": "5854",
       "miles": 4.0,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1771": {
       "walmart": "3702",
       "miles": 3.8,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1774": {
       "walmart": "1087",
       "miles": 0.7,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1776": {
       "walmart": "4595",
       "miles": 1.2,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1781": {
       "walmart": "2392",
       "miles": 2.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1782": {
       "walmart": "4354",
       "miles": 2.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1783": {
       "walmart": "1087",
       "miles": 1.9,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1784": {
       "walmart": "1081",
       "miles": 1.9,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1787": {
       "walmart": "1541",
       "miles": 7.9,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1788": {
       "walmart": "718",
       "miles": 6.0,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1789": {
       "walmart": "5894",
       "miles": 1.6,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1792": {
       "walmart": "5037",
       "miles": 6.2,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1793": {
       "walmart": "1374",
       "miles": 1.7,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1795": {
       "walmart": "2591",
       "miles": 2.0,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1797": {
       "walmart": "5264",
       "miles": 2.7,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1798": {
       "walmart": "3307",
       "miles": 0.9,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1800": {
       "walmart": "1541",
       "miles": 8.8,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1803": {
       "walmart": "6397",
       "miles": 2.9,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1804": {
       "walmart": "2814",
       "miles": 3.7,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1805": {
       "walmart": "771",
       "miles": 3.7,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1807": {
       "walmart": "2983",
       "miles": 2.9,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1808": {
       "walmart": "4681",
       "miles": 0.8,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1810": {
       "walmart": "908",
       "miles": 5.5,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1813": {
       "walmart": "2727",
       "miles": 24.1,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1818": {
       "walmart": "4617",
       "miles": 3.5,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1820": {
       "walmart": "4434",
       "miles": 1.9,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1821": {
       "walmart": "988",
       "miles": 2.6,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1826": {
       "walmart": "5347",
       "miles": 10.9,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1828": {
       "walmart": "1702",
       "miles": 1.7,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1829": {
       "walmart": "579",
       "miles": 2.4,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1832": {
       "walmart": "3538",
       "miles": 0.9,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1834": {
       "walmart": "4380",
       "miles": 1.0,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1835": {
       "walmart": "3439",
       "miles": 1.8,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1836": {
       "walmart": "1223",
       "miles": 3.0,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1837": {
       "walmart": "1391",
       "miles": 0.7,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1840": {
       "walmart": "1398",
       "miles": 1.3,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1841": {
       "walmart": "4561",
       "miles": 0.4,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1842": {
       "walmart": "4444",
       "miles": 3.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1843": {
       "walmart": "110",
       "miles": 4.5,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1844": {
       "walmart": "5326",
       "miles": 0.8,
       "position": "approximate",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1845": {
       "walmart": "3162",
       "miles": 4.6,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1848": {
       "walmart": "3474",
       "miles": 7.2,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1849": {
       "walmart": "5214",
       "miles": 2.4,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1850": {
       "walmart": "4159",
       "miles": 6.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1851": {
       "walmart": "1541",
       "miles": 2.0,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1852": {
       "walmart": "3782",
       "miles": 5.0,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1853": {
       "walmart": "4063",
       "miles": 0.4,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1854": {
       "walmart": "779",
       "miles": 0.8,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1859": {
       "walmart": "4621",
       "miles": 5.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1861": {
       "walmart": "1712",
       "miles": 1.7,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1862": {
       "walmart": "6967",
       "miles": 2.3,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1864": {
       "walmart": "857",
       "miles": 4.7,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1871": {
       "walmart": "967",
       "miles": 0.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1875": {
       "walmart": "3075",
       "miles": 5.7,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1876": {
       "walmart": "6968",
       "miles": 2.1,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1877": {
       "walmart": "3418",
       "miles": 4.3,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1879": {
       "walmart": "1605",
       "miles": 4.6,
       "position": "approximate",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1882": {
       "walmart": "2459",
       "miles": 3.2,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1884": {
       "walmart": "1960",
       "miles": 2.2,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1889": {
       "walmart": "5106",
       "miles": 2.6,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1894": {
       "walmart": "1541",
       "miles": 4.5,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "1895": {
       "walmart": "5325",
       "miles": 1.3,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1896": {
       "walmart": "5054",
       "miles": 1.8,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1897": {
       "walmart": "1004",
       "miles": 2.9,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "1898": {
       "walmart": "5455",
       "miles": 7.0,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1899": {
       "walmart": "974",
       "miles": 5.9,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "2005": {
       "walmart": "2946",
       "miles": 4.0,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "2007": {
       "walmart": "1517",
       "miles": 1.4,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "2008": {
       "walmart": "3858",
       "miles": 2.6,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "2012": {
       "walmart": "1081",
       "miles": 12.7,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "2013": {
       "walmart": "987",
       "miles": 1.3,
       "position": "approximate",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "2014": {
       "walmart": "579",
       "miles": 7.5,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "2018": {
       "walmart": "5391",
       "miles": 10.8,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "2021": {
       "walmart": "3348",
       "miles": 2.0,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "2022": {
       "walmart": "1220",
       "miles": 1.3,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "2023": {
       "walmart": "1362",
       "miles": 2.1,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "2034": {
       "walmart": "3075",
       "miles": 1.3,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "2035": {
       "walmart": "718",
       "miles": 2.9,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "2037": {
       "walmart": "2946",
       "miles": 1.6,
       "position": "address",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "2041": {
       "walmart": "5250",
       "miles": 8.8,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "2043": {
       "walmart": "779",
       "miles": 1.6,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "2088": {
       "walmart": "5214",
       "miles": 8.7,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "2091": {
       "walmart": "1874",
       "miles": 1.8,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "2092": {
       "walmart": "4260",
       "miles": 2.6,
       "position": "address",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "2094": {
       "walmart": "3013",
       "miles": 2.2,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "2095": {
       "walmart": "6207",
       "miles": 4.7,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "2096": {
       "walmart": "579",
       "miles": 3.7,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "2099": {
       "walmart": "1004",
       "miles": 1.4,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "2103": {
       "walmart": "928",
       "miles": 4.5,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "2107": {
       "walmart": "968",
       "miles": 3.7,
       "position": "approximate",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "2108": {
       "walmart": "5727",
       "miles": 5.9,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "checked"
     },
     "2112": {
       "walmart": "977",
       "miles": 0.4,
       "position": "page",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "2113": {
       "walmart": "928",
       "miles": 6.4,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "2117": {
       "walmart": "968",
       "miles": 4.0,
       "position": "approximate",
-      "region": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "2121": {
       "walmart": "955",
       "miles": 4.4,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     },
     "2141": {
       "walmart": "2229",
       "miles": 1.5,
       "position": "page",
-      "region": "region-1349"
+      "region": "region-1349",
+      "regionSource": "radius"
     }
   },
   "unchecked": {
-    "6397": {
-      "publixStores": 11,
-      "nearestMember": "2151",
-      "milesToMember": 36.5
-    },
-    "1081": {
-      "publixStores": 10,
-      "nearestMember": "4444",
-      "milesToMember": 62.8
-    },
-    "1087": {
-      "publixStores": 9,
-      "nearestMember": "1349",
-      "milesToMember": 68.4
-    },
-    "1541": {
-      "publixStores": 9,
-      "nearestMember": "1349",
-      "milesToMember": 36.3
-    },
-    "2176": {
-      "publixStores": 9,
-      "nearestMember": "1349",
-      "milesToMember": 53.5
-    },
-    "705": {
-      "publixStores": 8,
-      "nearestMember": "3782",
-      "milesToMember": 33.4
-    },
-    "3348": {
-      "publixStores": 8,
-      "nearestMember": "1349",
-      "milesToMember": 44.5
-    },
-    "623": {
-      "publixStores": 7,
-      "nearestMember": "1960",
-      "milesToMember": 95.7
-    },
     "968": {
       "publixStores": 7,
       "nearestMember": "3782",
@@ -5451,108 +6310,33 @@
     },
     "987": {
       "publixStores": 7,
-      "nearestMember": "2151",
-      "milesToMember": 99.4
-    },
-    "2392": {
-      "publixStores": 7,
-      "nearestMember": "1960",
-      "milesToMember": 45.5
-    },
-    "5727": {
-      "publixStores": 7,
-      "nearestMember": "1960",
-      "milesToMember": 36.0
+      "nearestMember": "623",
+      "milesToMember": 10.1
     },
     "779": {
       "publixStores": 6,
       "nearestMember": "1960",
       "milesToMember": 33.5
     },
-    "1004": {
-      "publixStores": 6,
-      "nearestMember": "1960",
-      "milesToMember": 34.9
-    },
-    "2727": {
-      "publixStores": 6,
-      "nearestMember": "2151",
-      "milesToMember": 48.5
-    },
-    "5391": {
-      "publixStores": 6,
-      "nearestMember": "2151",
-      "milesToMember": 89.0
-    },
-    "5912": {
-      "publixStores": 6,
-      "nearestMember": "2151",
-      "milesToMember": 39.9
-    },
-    "769": {
-      "publixStores": 5,
-      "nearestMember": "1960",
-      "milesToMember": 63.1
-    },
     "771": {
       "publixStores": 5,
       "nearestMember": "3782",
       "milesToMember": 38.4
-    },
-    "929": {
-      "publixStores": 5,
-      "nearestMember": "1349",
-      "milesToMember": 75.9
     },
     "1182": {
       "publixStores": 5,
       "nearestMember": "4444",
       "milesToMember": 47.8
     },
-    "1680": {
-      "publixStores": 5,
-      "nearestMember": "2151",
-      "milesToMember": 32.9
-    },
-    "2237": {
-      "publixStores": 5,
-      "nearestMember": "2151",
-      "milesToMember": 89.6
-    },
-    "3474": {
-      "publixStores": 5,
-      "nearestMember": "1960",
-      "milesToMember": 31.8
-    },
     "4354": {
       "publixStores": 5,
-      "nearestMember": "2151",
-      "milesToMember": 90.0
-    },
-    "5264": {
-      "publixStores": 5,
-      "nearestMember": "1960",
-      "milesToMember": 52.7
-    },
-    "5301": {
-      "publixStores": 5,
-      "nearestMember": "1349",
-      "milesToMember": 37.3
-    },
-    "5347": {
-      "publixStores": 5,
-      "nearestMember": "2151",
-      "milesToMember": 95.3
-    },
-    "538": {
-      "publixStores": 4,
-      "nearestMember": "4444",
-      "milesToMember": 57.9
+      "nearestMember": "623",
+      "milesToMember": 33.6
     },
     "613": {
       "publixStores": 4,
-      "nearestMember": "3782",
-      "milesToMember": 55.2
+      "nearestMember": "705",
+      "milesToMember": 45.5
     },
     "974": {
       "publixStores": 4,
@@ -5564,30 +6348,15 @@
       "nearestMember": "1960",
       "milesToMember": 34.2
     },
-    "1874": {
-      "publixStores": 4,
-      "nearestMember": "1960",
-      "milesToMember": 71.7
-    },
-    "1957": {
-      "publixStores": 4,
-      "nearestMember": "2151",
-      "milesToMember": 92.6
-    },
-    "2459": {
-      "publixStores": 4,
-      "nearestMember": "1960",
-      "milesToMember": 46.0
-    },
     "3075": {
       "publixStores": 4,
-      "nearestMember": "1960",
-      "milesToMember": 245.4
+      "nearestMember": "1081",
+      "milesToMember": 200.2
     },
     "3417": {
       "publixStores": 4,
-      "nearestMember": "2151",
-      "milesToMember": 85.8
+      "nearestMember": "623",
+      "milesToMember": 44.8
     },
     "3538": {
       "publixStores": 4,
@@ -5596,38 +6365,23 @@
     },
     "3862": {
       "publixStores": 4,
-      "nearestMember": "3782",
-      "milesToMember": 55.2
-    },
-    "4063": {
-      "publixStores": 4,
-      "nearestMember": "2151",
-      "milesToMember": 103.3
+      "nearestMember": "705",
+      "milesToMember": 47.2
     },
     "4520": {
       "publixStores": 4,
-      "nearestMember": "4444",
-      "milesToMember": 159.9
+      "nearestMember": "1081",
+      "milesToMember": 123.6
     },
     "4546": {
       "publixStores": 4,
-      "nearestMember": "3782",
-      "milesToMember": 79.8
-    },
-    "5451": {
-      "publixStores": 4,
-      "nearestMember": "1960",
-      "milesToMember": 100.2
+      "nearestMember": "1087",
+      "milesToMember": 34.5
     },
     "5455": {
       "publixStores": 4,
       "nearestMember": "3782",
       "milesToMember": 51.2
-    },
-    "5882": {
-      "publixStores": 4,
-      "nearestMember": "1349",
-      "milesToMember": 33.5
     },
     "6207": {
       "publixStores": 4,
@@ -5636,18 +6390,18 @@
     },
     "666": {
       "publixStores": 3,
-      "nearestMember": "3782",
-      "milesToMember": 67.6
+      "nearestMember": "5727",
+      "milesToMember": 59.1
     },
     "697": {
       "publixStores": 3,
-      "nearestMember": "3782",
-      "milesToMember": 71.2
+      "nearestMember": "1081",
+      "milesToMember": 35.1
     },
     "919": {
       "publixStores": 3,
-      "nearestMember": "1960",
-      "milesToMember": 302.8
+      "nearestMember": "1081",
+      "milesToMember": 260.5
     },
     "956": {
       "publixStores": 3,
@@ -5656,13 +6410,13 @@
     },
     "1029": {
       "publixStores": 3,
-      "nearestMember": "1960",
-      "milesToMember": 55.8
+      "nearestMember": "705",
+      "milesToMember": 53.2
     },
     "1068": {
       "publixStores": 3,
-      "nearestMember": "3782",
-      "milesToMember": 66.2
+      "nearestMember": "1087",
+      "milesToMember": 49.3
     },
     "1079": {
       "publixStores": 3,
@@ -5671,98 +6425,58 @@
     },
     "1119": {
       "publixStores": 3,
-      "nearestMember": "2151",
-      "milesToMember": 89.7
+      "nearestMember": "623",
+      "milesToMember": 39.2
     },
     "1223": {
       "publixStores": 3,
-      "nearestMember": "4444",
-      "milesToMember": 161.4
+      "nearestMember": "1081",
+      "milesToMember": 127.0
     },
     "1224": {
       "publixStores": 3,
-      "nearestMember": "1960",
-      "milesToMember": 332.7
+      "nearestMember": "1081",
+      "milesToMember": 293.5
     },
     "1391": {
       "publixStores": 3,
-      "nearestMember": "3782",
-      "milesToMember": 50.7
+      "nearestMember": "705",
+      "milesToMember": 46.0
     },
     "1605": {
       "publixStores": 3,
-      "nearestMember": "1960",
-      "milesToMember": 336.9
-    },
-    "2800": {
-      "publixStores": 3,
-      "nearestMember": "3782",
-      "milesToMember": 48.3
-    },
-    "3527": {
-      "publixStores": 3,
-      "nearestMember": "1349",
-      "milesToMember": 79.6
-    },
-    "4260": {
-      "publixStores": 3,
-      "nearestMember": "1349",
-      "milesToMember": 76.3
+      "nearestMember": "1081",
+      "milesToMember": 299.3
     },
     "4427": {
       "publixStores": 3,
-      "nearestMember": "4444",
-      "milesToMember": 166.1
+      "nearestMember": "1081",
+      "milesToMember": 129.8
     },
     "5055": {
       "publixStores": 3,
-      "nearestMember": "2151",
-      "milesToMember": 85.1
-    },
-    "6967": {
-      "publixStores": 3,
-      "nearestMember": "1349",
-      "milesToMember": 31.3
+      "nearestMember": "623",
+      "milesToMember": 38.9
     },
     "8861": {
       "publixStores": 3,
-      "nearestMember": "4444",
-      "milesToMember": 269.8
-    },
-    "563": {
-      "publixStores": 2,
-      "nearestMember": "3782",
-      "milesToMember": 30.4
+      "nearestMember": "1081",
+      "milesToMember": 226.0
     },
     "582": {
       "publixStores": 2,
-      "nearestMember": "3782",
-      "milesToMember": 47.3
+      "nearestMember": "705",
+      "milesToMember": 44.6
     },
     "718": {
       "publixStores": 2,
       "nearestMember": "1960",
       "milesToMember": 42.7
     },
-    "778": {
-      "publixStores": 2,
-      "nearestMember": "1960",
-      "milesToMember": 79.4
-    },
-    "800": {
-      "publixStores": 2,
-      "nearestMember": "3782",
-      "milesToMember": 45.0
-    },
     "818": {
       "publixStores": 2,
-      "nearestMember": "1960",
-      "milesToMember": 251.6
-    },
-    "819": {
-      "publixStores": 2,
-      "nearestMember": "1960",
-      "milesToMember": 98.6
+      "nearestMember": "1081",
+      "milesToMember": 208.1
     },
     "859": {
       "publixStores": 2,
@@ -5771,98 +6485,53 @@
     },
     "931": {
       "publixStores": 2,
-      "nearestMember": "3782",
-      "milesToMember": 77.4
+      "nearestMember": "1087",
+      "milesToMember": 35.9
     },
     "944": {
       "publixStores": 2,
-      "nearestMember": "4444",
-      "milesToMember": 300.7
+      "nearestMember": "1081",
+      "milesToMember": 260.7
     },
     "967": {
       "publixStores": 2,
       "nearestMember": "1960",
       "milesToMember": 35.6
     },
-    "973": {
-      "publixStores": 2,
-      "nearestMember": "1349",
-      "milesToMember": 86.8
-    },
     "1077": {
       "publixStores": 2,
-      "nearestMember": "4444",
-      "milesToMember": 159.5
+      "nearestMember": "1081",
+      "milesToMember": 122.3
     },
     "1104": {
       "publixStores": 2,
-      "nearestMember": "1960",
-      "milesToMember": 62.7
+      "nearestMember": "705",
+      "milesToMember": 43.6
     },
     "1222": {
       "publixStores": 2,
-      "nearestMember": "1960",
-      "milesToMember": 337.8
+      "nearestMember": "1081",
+      "milesToMember": 298.5
     },
     "1362": {
       "publixStores": 2,
-      "nearestMember": "1960",
-      "milesToMember": 291.3
+      "nearestMember": "1081",
+      "milesToMember": 248.6
     },
     "1847": {
       "publixStores": 2,
-      "nearestMember": "3782",
-      "milesToMember": 69.2
-    },
-    "2345": {
-      "publixStores": 2,
-      "nearestMember": "3782",
-      "milesToMember": 50.6
+      "nearestMember": "1081",
+      "milesToMember": 34.9
     },
     "2626": {
       "publixStores": 2,
-      "nearestMember": "4444",
-      "milesToMember": 84.6
-    },
-    "3066": {
-      "publixStores": 2,
-      "nearestMember": "1960",
-      "milesToMember": 40.8
-    },
-    "3370": {
-      "publixStores": 2,
-      "nearestMember": "1960",
-      "milesToMember": 30.0
-    },
-    "3877": {
-      "publixStores": 2,
-      "nearestMember": "4444",
-      "milesToMember": 57.1
-    },
-    "4262": {
-      "publixStores": 2,
-      "nearestMember": "3782",
-      "milesToMember": 55.0
-    },
-    "4368": {
-      "publixStores": 2,
-      "nearestMember": "3782",
-      "milesToMember": 63.0
+      "nearestMember": "1081",
+      "milesToMember": 59.2
     },
     "4434": {
       "publixStores": 2,
-      "nearestMember": "3782",
-      "milesToMember": 72.2
-    },
-    "4446": {
-      "publixStores": 2,
-      "nearestMember": "1349",
-      "milesToMember": 42.1
-    },
-    "4565": {
-      "publixStores": 2,
-      "nearestMember": "3782",
-      "milesToMember": 48.7
+      "nearestMember": "1081",
+      "milesToMember": 38.2
     },
     "5035": {
       "publixStores": 2,
@@ -5874,40 +6543,10 @@
       "nearestMember": "4444",
       "milesToMember": 30.5
     },
-    "5453": {
-      "publixStores": 2,
-      "nearestMember": "1960",
-      "milesToMember": 95.8
-    },
-    "5671": {
-      "publixStores": 2,
-      "nearestMember": "2151",
-      "milesToMember": 45.2
-    },
-    "5704": {
-      "publixStores": 2,
-      "nearestMember": "1349",
-      "milesToMember": 75.4
-    },
-    "5758": {
-      "publixStores": 2,
-      "nearestMember": "1349",
-      "milesToMember": 31.9
-    },
     "5872": {
       "publixStores": 2,
-      "nearestMember": "4444",
-      "milesToMember": 282.7
-    },
-    "6398": {
-      "publixStores": 2,
-      "nearestMember": "3782",
-      "milesToMember": 30.0
-    },
-    "7221": {
-      "publixStores": 2,
-      "nearestMember": "1960",
-      "milesToMember": 63.9
+      "nearestMember": "1081",
+      "milesToMember": 239.0
     },
     "174": {
       "publixStores": 1,
@@ -5924,25 +6563,15 @@
       "nearestMember": "1960",
       "milesToMember": 41.2
     },
-    "721": {
-      "publixStores": 1,
-      "nearestMember": "1960",
-      "milesToMember": 68.8
-    },
     "811": {
       "publixStores": 1,
-      "nearestMember": "1960",
-      "milesToMember": 66.3
-    },
-    "860": {
-      "publixStores": 1,
-      "nearestMember": "3782",
-      "milesToMember": 40.6
+      "nearestMember": "623",
+      "milesToMember": 36.7
     },
     "960": {
       "publixStores": 1,
-      "nearestMember": "1960",
-      "milesToMember": 76.6
+      "nearestMember": "1081",
+      "milesToMember": 39.2
     },
     "977": {
       "publixStores": 1,
@@ -5951,13 +6580,8 @@
     },
     "990": {
       "publixStores": 1,
-      "nearestMember": "1960",
-      "milesToMember": 332.6
-    },
-    "1171": {
-      "publixStores": 1,
-      "nearestMember": "1960",
-      "milesToMember": 38.9
+      "nearestMember": "1081",
+      "milesToMember": 290.5
     },
     "1213": {
       "publixStores": 1,
@@ -5966,13 +6590,8 @@
     },
     "1408": {
       "publixStores": 1,
-      "nearestMember": "4444",
-      "milesToMember": 168.3
-    },
-    "1436": {
-      "publixStores": 1,
-      "nearestMember": "1349",
-      "milesToMember": 34.1
+      "nearestMember": "1081",
+      "milesToMember": 131.2
     },
     "1702": {
       "publixStores": 1,
@@ -5981,53 +6600,33 @@
     },
     "2467": {
       "publixStores": 1,
-      "nearestMember": "4444",
-      "milesToMember": 334.5
+      "nearestMember": "1081",
+      "milesToMember": 292.7
     },
     "2533": {
       "publixStores": 1,
-      "nearestMember": "1960",
-      "milesToMember": 322.3
-    },
-    "2944": {
-      "publixStores": 1,
-      "nearestMember": "3782",
-      "milesToMember": 37.2
+      "nearestMember": "1081",
+      "milesToMember": 284.7
     },
     "2983": {
       "publixStores": 1,
-      "nearestMember": "4444",
-      "milesToMember": 329.5
+      "nearestMember": "1081",
+      "milesToMember": 287.4
     },
     "3119": {
       "publixStores": 1,
-      "nearestMember": "1960",
-      "milesToMember": 256.1
-    },
-    "3183": {
-      "publixStores": 1,
-      "nearestMember": "2151",
-      "milesToMember": 48.3
+      "nearestMember": "1081",
+      "milesToMember": 212.2
     },
     "3307": {
       "publixStores": 1,
-      "nearestMember": "4444",
-      "milesToMember": 167.5
-    },
-    "3349": {
-      "publixStores": 1,
-      "nearestMember": "1960",
-      "milesToMember": 70.2
-    },
-    "3387": {
-      "publixStores": 1,
-      "nearestMember": "1960",
-      "milesToMember": 66.1
+      "nearestMember": "1081",
+      "milesToMember": 124.9
     },
     "3439": {
       "publixStores": 1,
-      "nearestMember": "1960",
-      "milesToMember": 311.2
+      "nearestMember": "1081",
+      "milesToMember": 271.2
     },
     "3526": {
       "publixStores": 1,
@@ -6036,23 +6635,13 @@
     },
     "4245": {
       "publixStores": 1,
-      "nearestMember": "3782",
-      "milesToMember": 67.9
-    },
-    "4441": {
-      "publixStores": 1,
-      "nearestMember": "1349",
-      "milesToMember": 34.6
-    },
-    "4560": {
-      "publixStores": 1,
-      "nearestMember": "1349",
-      "milesToMember": 37.9
+      "nearestMember": "705",
+      "milesToMember": 34.5
     },
     "4582": {
       "publixStores": 1,
-      "nearestMember": "1960",
-      "milesToMember": 315.1
+      "nearestMember": "1081",
+      "milesToMember": 276.0
     },
     "5255": {
       "publixStores": 1,
@@ -6061,13 +6650,13 @@
     },
     "5299": {
       "publixStores": 1,
-      "nearestMember": "3782",
-      "milesToMember": 25.5
+      "nearestMember": "705",
+      "milesToMember": 22.3
     },
     "5326": {
       "publixStores": 1,
-      "nearestMember": "3782",
-      "milesToMember": 70.0
+      "nearestMember": "1081",
+      "milesToMember": 35.6
     },
     "5365": {
       "publixStores": 1,
@@ -6076,8 +6665,8 @@
     },
     "5623": {
       "publixStores": 1,
-      "nearestMember": "1960",
-      "milesToMember": 324.3
+      "nearestMember": "1081",
+      "milesToMember": 287.4
     },
     "5816": {
       "publixStores": 1,
@@ -6096,28 +6685,23 @@
     },
     "5845": {
       "publixStores": 1,
-      "nearestMember": "4444",
-      "milesToMember": 292.8
+      "nearestMember": "1081",
+      "milesToMember": 250.5
     },
     "6937": {
       "publixStores": 1,
-      "nearestMember": "1960",
-      "milesToMember": 71.3
-    },
-    "7298": {
-      "publixStores": 1,
-      "nearestMember": "1960",
-      "milesToMember": 47.7
+      "nearestMember": "623",
+      "milesToMember": 25.1
     },
     "7299": {
       "publixStores": 1,
-      "nearestMember": "1349",
-      "milesToMember": 77.4
+      "nearestMember": "1087",
+      "milesToMember": 12.2
     },
     "7307": {
       "publixStores": 1,
-      "nearestMember": "1960",
-      "milesToMember": 34.3
+      "nearestMember": "5727",
+      "milesToMember": 2.5
     }
   }
 }
