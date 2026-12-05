@@ -1,7 +1,7 @@
 {
   "schema": "target-store-map/1",
   "retailer": "target",
-  "generatedAt": "2026-11-25T01:51:24Z",
+  "generatedAt": "2026-12-05T15:11:24Z",
   "publix": {
     "4": {
       "targetStore": "2058",
@@ -126,7 +126,7 @@
       "targetStore": "3383",
       "targetName": "Miami Downtown",
       "miles": 0.9,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "55": {
@@ -189,7 +189,7 @@
       "targetStore": "3269",
       "targetName": "South Beach",
       "miles": 1.4,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "94": {
@@ -210,7 +210,7 @@
       "targetStore": "2967",
       "targetName": "Winter Haven",
       "miles": 7.5,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "99": {
@@ -434,8 +434,8 @@
       "targetStore": "1050",
       "targetName": "Vero Beach",
       "miles": 3.7,
-      "timeZone": null,
-      "region": null
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
     },
     "242": {
       "targetStore": "2265",
@@ -483,15 +483,15 @@
       "targetStore": "1050",
       "targetName": "Vero Beach",
       "miles": 0.2,
-      "timeZone": null,
-      "region": null
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
     },
     "287": {
       "targetStore": "1050",
       "targetName": "Vero Beach",
       "miles": 13.9,
-      "timeZone": null,
-      "region": null
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
     },
     "293": {
       "targetStore": "746",
@@ -658,8 +658,8 @@
       "targetStore": "1050",
       "targetName": "Vero Beach",
       "miles": 5.7,
-      "timeZone": null,
-      "region": null
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
     },
     "386": {
       "targetStore": "1820",
@@ -805,14 +805,14 @@
       "targetStore": "2547",
       "targetName": "Palm Bay",
       "miles": 3.2,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "425": {
       "targetStore": "2967",
       "targetName": "Winter Haven",
       "miles": 2.7,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "426": {
@@ -903,7 +903,7 @@
       "targetStore": "2967",
       "targetName": "Winter Haven",
       "miles": 3.1,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "452": {
@@ -945,7 +945,7 @@
       "targetStore": "1934",
       "targetName": "Viera",
       "miles": 1.4,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "475": {
@@ -1015,7 +1015,7 @@
       "targetStore": "2547",
       "targetName": "Palm Bay",
       "miles": 7.9,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "500": {
@@ -1092,7 +1092,7 @@
       "targetStore": "2269",
       "targetName": "Titusville",
       "miles": 6.1,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "524": {
@@ -1190,7 +1190,7 @@
       "targetStore": "2967",
       "targetName": "Winter Haven",
       "miles": 11.6,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "567": {
@@ -1239,7 +1239,7 @@
       "targetStore": "3383",
       "targetName": "Miami Downtown",
       "miles": 1.3,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "582": {
@@ -1379,7 +1379,7 @@
       "targetStore": "3269",
       "targetName": "South Beach",
       "miles": 1.4,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "622": {
@@ -1736,7 +1736,7 @@
       "targetStore": "2547",
       "targetName": "Palm Bay",
       "miles": 0.5,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "696": {
@@ -1792,8 +1792,8 @@
       "targetStore": "689",
       "targetName": "Melbourne",
       "miles": 2.8,
-      "timeZone": null,
-      "region": null
+      "timeZone": "America/New_York",
+      "region": "target-main"
     },
     "705": {
       "targetStore": "654",
@@ -1814,7 +1814,7 @@
       "targetName": "Southside",
       "miles": 2.3,
       "timeZone": "America/New_York",
-      "region": null
+      "region": "target-main"
     },
     "709": {
       "targetStore": "2034",
@@ -1925,7 +1925,7 @@
       "targetStore": "1934",
       "targetName": "Viera",
       "miles": 4.7,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "739": {
@@ -2030,7 +2030,7 @@
       "targetStore": "1053",
       "targetName": "Merritt Island",
       "miles": 2.2,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "758": {
@@ -2051,7 +2051,7 @@
       "targetStore": "1053",
       "targetName": "Merritt Island",
       "miles": 3.7,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "761": {
@@ -2100,8 +2100,8 @@
       "targetStore": "1050",
       "targetName": "Vero Beach",
       "miles": 8.9,
-      "timeZone": null,
-      "region": null
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
     },
     "774": {
       "targetStore": "1163",
@@ -2135,7 +2135,7 @@
       "targetStore": "2547",
       "targetName": "Palm Bay",
       "miles": 6.0,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "780": {
@@ -2163,7 +2163,7 @@
       "targetStore": "1934",
       "targetName": "Viera",
       "miles": 4.5,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "785": {
@@ -2422,7 +2422,7 @@
       "targetStore": "2967",
       "targetName": "Winter Haven",
       "miles": 2.3,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "837": {
@@ -2667,7 +2667,7 @@
       "targetStore": "1053",
       "targetName": "Merritt Island",
       "miles": 0.3,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "894": {
@@ -2702,8 +2702,8 @@
       "targetStore": "1050",
       "targetName": "Vero Beach",
       "miles": 3.9,
-      "timeZone": null,
-      "region": null
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
     },
     "1003": {
       "targetStore": "1038",
@@ -2744,7 +2744,7 @@
       "targetStore": "3383",
       "targetName": "Miami Downtown",
       "miles": 1.1,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "1011": {
@@ -2849,8 +2849,8 @@
       "targetStore": "1050",
       "targetName": "Vero Beach",
       "miles": 9.5,
-      "timeZone": null,
-      "region": null
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
     },
     "1036": {
       "targetStore": "1163",
@@ -2947,8 +2947,8 @@
       "targetStore": "689",
       "targetName": "Melbourne",
       "miles": 5.9,
-      "timeZone": null,
-      "region": null
+      "timeZone": "America/New_York",
+      "region": "target-main"
     },
     "1062": {
       "targetStore": "746",
@@ -3066,7 +3066,7 @@
       "targetStore": "1053",
       "targetName": "Merritt Island",
       "miles": 6.0,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "1099": {
@@ -3074,7 +3074,7 @@
       "targetName": "Southside",
       "miles": 9.5,
       "timeZone": "America/New_York",
-      "region": null
+      "region": "target-main"
     },
     "1101": {
       "targetStore": "1790",
@@ -3095,7 +3095,7 @@
       "targetName": "Southside",
       "miles": 3.7,
       "timeZone": "America/New_York",
-      "region": null
+      "region": "target-main"
     },
     "1106": {
       "targetStore": "2264",
@@ -3297,8 +3297,8 @@
       "targetStore": "1050",
       "targetName": "Vero Beach",
       "miles": 4.0,
-      "timeZone": null,
-      "region": null
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
     },
     "1151": {
       "targetStore": "968",
@@ -3528,7 +3528,7 @@
       "targetStore": "2967",
       "targetName": "Winter Haven",
       "miles": 1.0,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "1208": {
@@ -3542,7 +3542,7 @@
       "targetStore": "3269",
       "targetName": "South Beach",
       "miles": 0.1,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "1210": {
@@ -3563,7 +3563,7 @@
       "targetStore": "1934",
       "targetName": "Viera",
       "miles": 8.2,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "1215": {
@@ -3662,7 +3662,7 @@
       "targetName": "Southside",
       "miles": 9.6,
       "timeZone": "America/New_York",
-      "region": null
+      "region": "target-main"
     },
     "1245": {
       "targetStore": "2919",
@@ -4109,7 +4109,7 @@
       "targetStore": "2967",
       "targetName": "Winter Haven",
       "miles": 36.6,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "1348": {
@@ -4144,8 +4144,8 @@
       "targetStore": "689",
       "targetName": "Melbourne",
       "miles": 0.4,
-      "timeZone": null,
-      "region": null
+      "timeZone": "America/New_York",
+      "region": "target-main"
     },
     "1357": {
       "targetStore": "3378",
@@ -4158,7 +4158,7 @@
       "targetStore": "2269",
       "targetName": "Titusville",
       "miles": 4.5,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "1359": {
@@ -4228,8 +4228,8 @@
       "targetStore": "1050",
       "targetName": "Vero Beach",
       "miles": 4.0,
-      "timeZone": null,
-      "region": null
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
     },
     "1376": {
       "targetStore": "687",
@@ -4333,21 +4333,21 @@
       "targetStore": "3383",
       "targetName": "Miami Downtown",
       "miles": 1.1,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "1398": {
       "targetStore": "1934",
       "targetName": "Viera",
       "miles": 3.0,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "1399": {
       "targetStore": "2967",
       "targetName": "Winter Haven",
       "miles": 9.6,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "1401": {
@@ -4410,7 +4410,7 @@
       "targetStore": "2269",
       "targetName": "Titusville",
       "miles": 1.0,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "1423": {
@@ -4795,7 +4795,7 @@
       "targetStore": "2967",
       "targetName": "Winter Haven",
       "miles": 40.6,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "1522": {
@@ -4949,7 +4949,7 @@
       "targetStore": "3383",
       "targetName": "Miami Downtown",
       "miles": 1.3,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "1562": {
@@ -4963,7 +4963,7 @@
       "targetStore": "1053",
       "targetName": "Merritt Island",
       "miles": 6.4,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "1564": {
@@ -5110,7 +5110,7 @@
       "targetStore": "3383",
       "targetName": "Miami Downtown",
       "miles": 0.1,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "1616": {
@@ -5292,8 +5292,8 @@
       "targetStore": "1050",
       "targetName": "Vero Beach",
       "miles": 13.7,
-      "timeZone": null,
-      "region": null
+      "timeZone": "America/New_York",
+      "region": "target-southeast"
     },
     "1683": {
       "targetStore": "813",
@@ -5307,7 +5307,7 @@
       "targetName": "Southside",
       "miles": 6.6,
       "timeZone": "America/New_York",
-      "region": null
+      "region": "target-main"
     },
     "1686": {
       "targetStore": "2366",
@@ -5320,8 +5320,8 @@
       "targetStore": "689",
       "targetName": "Melbourne",
       "miles": 6.0,
-      "timeZone": null,
-      "region": null
+      "timeZone": "America/New_York",
+      "region": "target-main"
     },
     "1693": {
       "targetStore": "1074",
@@ -5363,7 +5363,7 @@
       "targetName": "Southside",
       "miles": 9.8,
       "timeZone": "America/New_York",
-      "region": null
+      "region": "target-main"
     },
     "1702": {
       "targetStore": "2118",
@@ -5615,7 +5615,7 @@
       "targetName": "Southside",
       "miles": 9.0,
       "timeZone": "America/New_York",
-      "region": null
+      "region": "target-main"
     },
     "1769": {
       "targetStore": "813",
@@ -5691,7 +5691,7 @@
       "targetStore": "2967",
       "targetName": "Winter Haven",
       "miles": 10.7,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "1789": {
@@ -5761,7 +5761,7 @@
       "targetStore": "1053",
       "targetName": "Merritt Island",
       "miles": 4.1,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "1807": {
@@ -5824,8 +5824,8 @@
       "targetStore": "689",
       "targetName": "Melbourne",
       "miles": 4.7,
-      "timeZone": null,
-      "region": null
+      "timeZone": "America/New_York",
+      "region": "target-main"
     },
     "1829": {
       "targetStore": "1294",
@@ -5838,7 +5838,7 @@
       "targetStore": "1934",
       "targetName": "Viera",
       "miles": 0.8,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "1834": {
@@ -5881,14 +5881,14 @@
       "targetName": "Southside",
       "miles": 1.8,
       "timeZone": "America/New_York",
-      "region": null
+      "region": "target-main"
     },
     "1842": {
       "targetStore": "669",
       "targetName": "Southside",
       "miles": 3.2,
       "timeZone": "America/New_York",
-      "region": null
+      "region": "target-main"
     },
     "1843": {
       "targetStore": "3378",
@@ -6076,14 +6076,14 @@
       "targetStore": "2547",
       "targetName": "Palm Bay",
       "miles": 10.0,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "1899": {
       "targetStore": "2547",
       "targetName": "Palm Bay",
       "miles": 5.4,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "2005": {
@@ -6167,7 +6167,7 @@
       "targetStore": "2967",
       "targetName": "Winter Haven",
       "miles": 4.1,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "2037": {
@@ -6245,13 +6245,13 @@
       "targetName": "Southside",
       "miles": 8.5,
       "timeZone": "America/New_York",
-      "region": null
+      "region": "target-main"
     },
     "2107": {
       "targetStore": "2967",
       "targetName": "Winter Haven",
       "miles": 4.5,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "2108": {
@@ -6273,13 +6273,13 @@
       "targetName": "Southside",
       "miles": 13.5,
       "timeZone": "America/New_York",
-      "region": null
+      "region": "target-main"
     },
     "2117": {
       "targetStore": "2967",
       "targetName": "Winter Haven",
       "miles": 4.9,
-      "timeZone": null,
+      "timeZone": "America/New_York",
       "region": null
     },
     "2121": {
