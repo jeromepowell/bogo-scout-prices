@@ -1,6 +1,6 @@
 {
   "schema": "walmart-store-map/1",
-  "generatedAt": "2026-12-05T23:19:52Z",
+  "generatedAt": "2026-12-06T00:24:30Z",
   "regions": {
     "region-1349": {
       "reference": "1349",
@@ -1689,8 +1689,8 @@
       "regionSource": "nearest"
     },
     "684": {
-      "walmart": "5214",
-      "miles": 4.9,
+      "walmart": "5299",
+      "miles": 0.6,
       "position": "page",
       "region": "region-1349",
       "regionSource": "radius"
@@ -2067,11 +2067,11 @@
       "regionSource": "radius"
     },
     "763": {
-      "walmart": "5299",
-      "miles": 0.7,
-      "position": "approximate",
+      "walmart": "2695",
+      "miles": 2.2,
+      "position": "page",
       "region": "region-1349",
-      "regionSource": "nearest"
+      "regionSource": "radius"
     },
     "766": {
       "walmart": "919",
@@ -2606,8 +2606,8 @@
       "regionSource": "radius"
     },
     "879": {
-      "walmart": "5214",
-      "miles": 5.1,
+      "walmart": "5299",
+      "miles": 3.0,
       "position": "page",
       "region": "region-1349",
       "regionSource": "radius"
@@ -4153,8 +4153,8 @@
       "regionSource": "nearest"
     },
     "1357": {
-      "walmart": "5214",
-      "miles": 7.0,
+      "walmart": "5299",
+      "miles": 2.1,
       "position": "page",
       "region": "region-1349",
       "regionSource": "radius"
@@ -5490,8 +5490,8 @@
       "regionSource": "radius"
     },
     "1738": {
-      "walmart": "5214",
-      "miles": 5.9,
+      "walmart": "5299",
+      "miles": 5.7,
       "position": "page",
       "region": "region-1349",
       "regionSource": "radius"
@@ -5896,7 +5896,7 @@
       "regionSource": "checked"
     },
     "1843": {
-      "walmart": "110",
+      "walmart": "5299",
       "miles": 4.5,
       "position": "page",
       "region": "region-1349",
@@ -6642,11 +6642,6 @@
       "publixStores": 1,
       "nearestMember": "1081",
       "milesToMember": 276.0
-    },
-    "5299": {
-      "publixStores": 1,
-      "nearestMember": "705",
-      "milesToMember": 22.3
     },
     "5326": {
       "publixStores": 1,
