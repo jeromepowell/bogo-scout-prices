@@ -6,7 +6,7 @@
     "number": 1299,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-07T20:01:21Z",
+  "generatedAt": "2026-12-07T20:17:30Z",
   "withheld": false,
   "offers": {
     "883796037": {
@@ -4516,6 +4516,13 @@
       "retailerItemId": "13419751",
       "checkedAt": "2026-12-06T11:07:06Z"
     },
+    "RIO-PCI-128501": {
+      "match": "EXACT",
+      "priceCents": 239,
+      "offerIds": [],
+      "retailerItemId": "13674112",
+      "checkedAt": "2026-12-07T20:17:30Z"
+    },
     "RIO-PCI-128670": {
       "match": "EXACT",
       "priceCents": 99,
@@ -5944,12 +5951,26 @@
       "retailerItemId": "12989423",
       "checkedAt": "2026-12-06T18:58:03Z"
     },
+    "RIO-PCI-148435": {
+      "match": "EXACT",
+      "priceCents": 639,
+      "offerIds": [],
+      "retailerItemId": "12989002",
+      "checkedAt": "2026-12-07T20:17:30Z"
+    },
     "RIO-PCI-148476": {
       "match": "EXACT",
       "priceCents": 639,
       "offerIds": [],
       "retailerItemId": "15275590",
       "checkedAt": "2026-12-06T23:33:06Z"
+    },
+    "RIO-PCI-148543": {
+      "match": "EXACT",
+      "priceCents": 639,
+      "offerIds": [],
+      "retailerItemId": "12989447",
+      "checkedAt": "2026-12-07T20:17:30Z"
     },
     "RIO-PCI-148569": {
       "match": "EXACT",
@@ -8015,6 +8036,13 @@
       "offerIds": [],
       "retailerItemId": "93410935",
       "checkedAt": "2026-12-07T00:21:32Z"
+    },
+    "RIO-PCI-166636": {
+      "match": "EXACT",
+      "priceCents": 849,
+      "offerIds": [],
+      "retailerItemId": "13260298",
+      "checkedAt": "2026-12-07T20:17:30Z"
     },
     "RIO-PCI-166806": {
       "match": "EXACT",
@@ -13799,6 +13827,13 @@
       "offerIds": [],
       "retailerItemId": "94913522",
       "checkedAt": "2026-12-07T03:51:06Z"
+    },
+    "RIO-PCI-637981": {
+      "match": "EXACT",
+      "priceCents": 729,
+      "offerIds": [],
+      "retailerItemId": "94967443",
+      "checkedAt": "2026-12-07T20:17:30Z"
     },
     "RIO-PCI-637987": {
       "match": "EXACT",
