@@ -6,7 +6,7 @@
     "number": 815,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-07T23:14:49Z",
+  "generatedAt": "2026-12-07T23:30:55Z",
   "withheld": false,
   "offers": {
     "883796037": {
@@ -12146,6 +12146,13 @@
       "retailerItemId": "52235226",
       "checkedAt": "2026-12-06T14:37:57Z"
     },
+    "RIO-PCI-583161": {
+      "match": "EXACT",
+      "priceCents": 1199,
+      "offerIds": [],
+      "retailerItemId": "75664835",
+      "checkedAt": "2026-12-07T23:30:45Z"
+    },
     "RIO-PCI-583238": {
       "match": "EXACT",
       "priceCents": 479,
@@ -13452,6 +13459,13 @@
       "retailerItemId": "89564284",
       "checkedAt": "2026-12-06T16:48:13Z"
     },
+    "RIO-PCI-613750": {
+      "match": "EXACT",
+      "priceCents": 259,
+      "offerIds": [],
+      "retailerItemId": "89980243",
+      "checkedAt": "2026-12-07T23:30:45Z"
+    },
     "RIO-PCI-613967": {
       "match": "EXACT",
       "priceCents": 759,
@@ -13585,6 +13599,13 @@
       "offerIds": [],
       "retailerItemId": "91273294",
       "checkedAt": "2026-12-06T17:53:04Z"
+    },
+    "RIO-PCI-618114": {
+      "match": "EXACT",
+      "priceCents": 399,
+      "offerIds": [],
+      "retailerItemId": "85321675",
+      "checkedAt": "2026-12-07T23:30:45Z"
     },
     "RIO-PCI-618122": {
       "match": "EXACT",
@@ -14207,6 +14228,13 @@
       "retailerItemId": "50280065",
       "checkedAt": "2026-12-06T17:20:38Z"
     },
+    "RIO-PCI-626656": {
+      "match": "EXACT",
+      "priceCents": 419,
+      "offerIds": [],
+      "retailerItemId": "93733129",
+      "checkedAt": "2026-12-07T23:30:45Z"
+    },
     "RIO-PCI-626661": {
       "match": "EXACT",
       "priceCents": 579,
@@ -14326,6 +14354,13 @@
       "offerIds": [],
       "retailerItemId": "1010893219",
       "checkedAt": "2026-12-07T06:00:29Z"
+    },
+    "RIO-PCI-628037": {
+      "match": "EXACT",
+      "priceCents": 1989,
+      "offerIds": [],
+      "retailerItemId": "84209225",
+      "checkedAt": "2026-12-07T23:30:45Z"
     },
     "RIO-PCI-628103": {
       "match": "EXACT",
@@ -14785,6 +14820,14 @@
       "retailerItemId": "94967904",
       "checkedAt": "2026-12-07T03:02:33Z"
     },
+    "RIO-PCI-633648": {
+      "match": "EXACT",
+      "priceCents": 949,
+      "wasCents": 1029,
+      "offerIds": [],
+      "retailerItemId": "94892792",
+      "checkedAt": "2026-12-07T23:30:45Z"
+    },
     "RIO-PCI-633679": {
       "match": "EXACT",
       "priceCents": 949,
@@ -15143,6 +15186,13 @@
       "retailerItemId": "93963532",
       "checkedAt": "2026-12-06T13:33:06Z"
     },
+    "RIO-PCI-637501": {
+      "match": "EXACT",
+      "priceCents": 399,
+      "offerIds": [],
+      "retailerItemId": "94742816",
+      "checkedAt": "2026-12-07T23:30:45Z"
+    },
     "RIO-PCI-637503": {
       "match": "EXACT",
       "priceCents": 499,
@@ -15239,6 +15289,22 @@
       "offerIds": [],
       "retailerItemId": "94980007",
       "checkedAt": "2026-12-07T06:32:43Z"
+    },
+    "RIO-PCI-638340": {
+      "match": "EXACT",
+      "priceCents": 169,
+      "wasCents": 249,
+      "offerIds": [],
+      "retailerItemId": "1006143461",
+      "checkedAt": "2026-12-07T23:30:45Z"
+    },
+    "RIO-PCI-638341": {
+      "match": "EXACT",
+      "priceCents": 169,
+      "wasCents": 249,
+      "offerIds": [],
+      "retailerItemId": "94980012",
+      "checkedAt": "2026-12-07T23:30:45Z"
     },
     "RIO-PCI-638398": {
       "match": "EXACT",
@@ -15611,6 +15677,14 @@
       "retailerItemId": "54558699",
       "checkedAt": "2026-12-07T04:39:26Z",
       "substituteNote": "Classic Caesar Salad Kit - 10.3oz - Good & Gather"
+    },
+    "RIO-PCI-137336": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 159,
+      "offerIds": [],
+      "retailerItemId": "54581340",
+      "checkedAt": "2026-12-07T23:30:45Z",
+      "substituteNote": "Beef Broth - 32oz - Good & Gather"
     },
     "RIO-PCI-160292": {
       "match": "SUBSTITUTE_SIMILAR",
