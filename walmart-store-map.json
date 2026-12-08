@@ -1,6 +1,6 @@
 {
   "schema": "walmart-store-map/1",
-  "generatedAt": "2026-12-08T13:05:20Z",
+  "generatedAt": "2026-12-08T14:10:10Z",
   "regions": {
     "region-1349": {
       "reference": "1349",
@@ -7338,6 +7338,12 @@
       "name": "Haines City",
       "address": "36205 Us Highway 27",
       "city": "Haines City",
+      "region": "region-1349"
+    },
+    "759": {
+      "name": "Wauchula",
+      "address": "1480 Us Highway 17 N",
+      "city": "Wauchula",
       "region": "region-1349"
     },
     "769": {
@@ -50626,6 +50632,10 @@
       [
         "666",
         0.3
+      ],
+      [
+        "759",
+        19.9
       ]
     ],
     "1348": [
