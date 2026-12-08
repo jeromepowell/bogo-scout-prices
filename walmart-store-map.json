@@ -1,6 +1,6 @@
 {
   "schema": "walmart-store-map/1",
-  "generatedAt": "2026-12-08T14:10:10Z",
+  "generatedAt": "2026-12-08T15:15:09Z",
   "regions": {
     "region-1349": {
       "reference": "1349",
@@ -3969,12 +3969,12 @@
       "regionSource": "radius"
     },
     "1192": {
-      "walmart": "2626",
-      "walmartName": "Live Oak",
-      "miles": 20.4,
+      "walmart": "767",
+      "walmartName": "Lake City",
+      "miles": 0.8,
       "position": "page",
-      "region": null,
-      "regionSource": null
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "1193": {
       "walmart": "1029",
@@ -7344,6 +7344,12 @@
       "name": "Wauchula",
       "address": "1480 Us Highway 17 N",
       "city": "Wauchula",
+      "region": "region-1349"
+    },
+    "767": {
+      "name": "Lake City",
+      "address": "2767 W Us Highway 90",
+      "city": "Lake City",
       "region": "region-1349"
     },
     "769": {
@@ -45327,7 +45333,12 @@
         19.7
       ]
     ],
-    "1192": [],
+    "1192": [
+      [
+        "767",
+        0.8
+      ]
+    ],
     "1193": [
       [
         "1029",
@@ -62690,6 +62701,10 @@
       [
         "2626",
         0.5
+      ],
+      [
+        "767",
+        20.0
       ]
     ],
     "1711": [
@@ -70339,11 +70354,6 @@
       "nearestMember": "1081",
       "milesToMember": 34.9
     },
-    "2626": {
-      "publixStores": 2,
-      "nearestMember": "1081",
-      "milesToMember": 59.2
-    },
     "4434": {
       "publixStores": 2,
       "nearestMember": "1081",
@@ -70389,6 +70399,11 @@
       "nearestMember": "1960",
       "milesToMember": 41.2
     },
+    "767": {
+      "publixStores": 1,
+      "nearestMember": "1081",
+      "milesToMember": 42.0
+    },
     "811": {
       "publixStores": 1,
       "nearestMember": "623",
@@ -70428,6 +70443,11 @@
       "publixStores": 1,
       "nearestMember": "1081",
       "milesToMember": 284.7
+    },
+    "2626": {
+      "publixStores": 1,
+      "nearestMember": "1081",
+      "milesToMember": 59.2
     },
     "2983": {
       "publixStores": 1,
