@@ -6,7 +6,7 @@
     "number": 815,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-08T21:20:12Z",
+  "generatedAt": "2026-12-08T21:36:26Z",
   "withheld": false,
   "offers": {
     "883796037": {
@@ -6335,6 +6335,13 @@
       "retailerItemId": "13373288",
       "checkedAt": "2026-12-06T06:32:06Z"
     },
+    "RIO-PCI-145155": {
+      "match": "EXACT",
+      "priceCents": 399,
+      "offerIds": [],
+      "retailerItemId": "13042016",
+      "checkedAt": "2026-12-08T21:35:32Z"
+    },
     "RIO-PCI-145179": {
       "match": "EXACT",
       "priceCents": 379,
@@ -6827,6 +6834,13 @@
       "offerIds": [],
       "retailerItemId": "15275590",
       "checkedAt": "2026-12-07T02:46:23Z"
+    },
+    "RIO-PCI-148484": {
+      "match": "EXACT",
+      "priceCents": 639,
+      "offerIds": [],
+      "retailerItemId": "14993494",
+      "checkedAt": "2026-12-08T21:35:32Z"
     },
     "RIO-PCI-148543": {
       "match": "EXACT",
@@ -12730,6 +12744,13 @@
       "retailerItemId": "86833818",
       "checkedAt": "2026-12-06T23:32:54Z"
     },
+    "RIO-PCI-592919": {
+      "match": "EXACT",
+      "priceCents": 359,
+      "offerIds": [],
+      "retailerItemId": "95032730",
+      "checkedAt": "2026-12-08T21:35:32Z"
+    },
     "RIO-PCI-592927": {
       "match": "EXACT",
       "priceCents": 999,
@@ -14093,6 +14114,13 @@
       "retailerItemId": "89967835",
       "checkedAt": "2026-12-07T05:44:19Z"
     },
+    "RIO-PCI-622950": {
+      "match": "EXACT",
+      "priceCents": 299,
+      "offerIds": [],
+      "retailerItemId": "88857244",
+      "checkedAt": "2026-12-08T21:35:32Z"
+    },
     "RIO-PCI-622980": {
       "match": "EXACT",
       "priceCents": 539,
@@ -14643,6 +14671,13 @@
       "offerIds": [],
       "retailerItemId": "89551871",
       "checkedAt": "2026-12-08T19:09:58Z"
+    },
+    "RIO-PCI-627548": {
+      "match": "EXACT",
+      "priceCents": 1799,
+      "offerIds": [],
+      "retailerItemId": "16792969",
+      "checkedAt": "2026-12-08T21:35:32Z"
     },
     "RIO-PCI-627811": {
       "match": "EXACT",
