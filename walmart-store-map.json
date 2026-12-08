@@ -1,6 +1,6 @@
 {
   "schema": "walmart-store-map/1",
-  "generatedAt": "2026-12-08T15:15:09Z",
+  "generatedAt": "2026-12-08T16:20:11Z",
   "regions": {
     "region-1349": {
       "reference": "1349",
@@ -289,12 +289,12 @@
       "regionSource": "radius"
     },
     "118": {
-      "walmart": "4260",
-      "walmartName": "Port St Lucie SW Gatlin Blvd",
-      "miles": 26.5,
-      "position": "address",
-      "region": null,
-      "regionSource": null
+      "walmart": "814",
+      "walmartName": "Okeechobee",
+      "miles": 0.8,
+      "position": "page",
+      "region": "region-1349",
+      "regionSource": "nearest"
     },
     "126": {
       "walmart": "3858",
@@ -7388,6 +7388,12 @@
       "city": "Arcadia",
       "region": "region-1349"
     },
+    "814": {
+      "name": "Okeechobee",
+      "address": "2101 S Parrott Ave",
+      "city": "Okeechobee",
+      "region": "region-1349"
+    },
     "817": {
       "name": "Kissimmee W Vine St",
       "address": "4444 W Vine St",
@@ -11792,7 +11798,12 @@
         18.8
       ]
     ],
-    "118": [],
+    "118": [
+      [
+        "814",
+        0.8
+      ]
+    ],
     "126": [
       [
         "3858",
@@ -70408,6 +70419,11 @@
       "publixStores": 1,
       "nearestMember": "623",
       "milesToMember": 36.7
+    },
+    "814": {
+      "publixStores": 1,
+      "nearestMember": "1087",
+      "milesToMember": 37.7
     },
     "960": {
       "publixStores": 1,
