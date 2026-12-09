@@ -1,6 +1,6 @@
 {
   "schema": "walmart-store-map/1",
-  "generatedAt": "2026-12-09T13:55:13Z",
+  "generatedAt": "2026-12-09T15:00:18Z",
   "regions": {
     "region-1349": {
       "reference": "1349",
@@ -7758,6 +7758,12 @@
       "name": "Starke",
       "address": "14500 Us Highway 301 S",
       "city": "Starke",
+      "region": "region-1349"
+    },
+    "1297": {
+      "name": "Chiefland",
+      "address": "2201 N Young Blvd",
+      "city": "Chiefland",
       "region": "region-1349"
     },
     "1349": {
@@ -69277,6 +69283,10 @@
       [
         "3877",
         17.8
+      ],
+      [
+        "1297",
+        19.3
       ]
     ],
     "2013": [
