@@ -1,6 +1,6 @@
 {
   "schema": "walmart-store-map/1",
-  "generatedAt": "2026-12-09T12:50:08Z",
+  "generatedAt": "2026-12-09T13:55:13Z",
   "regions": {
     "region-1349": {
       "reference": "1349",
@@ -7752,6 +7752,12 @@
       "name": "Lakeland US Hwy 98 N",
       "address": "5800 Us Highway 98 N",
       "city": "Lakeland",
+      "region": "region-1349"
+    },
+    "1283": {
+      "name": "Starke",
+      "address": "14500 Us Highway 301 S",
+      "city": "Starke",
       "region": "region-1349"
     },
     "1349": {
@@ -29670,6 +29676,10 @@
       [
         "5818",
         17.7
+      ],
+      [
+        "1283",
+        18.4
       ],
       [
         "1205",
