@@ -1,6 +1,6 @@
 {
   "schema": "walmart-store-map/1",
-  "generatedAt": "2026-12-09T04:12:27Z",
+  "generatedAt": "2026-12-09T05:17:36Z",
   "regions": {
     "region-1349": {
       "reference": "1349",
@@ -7656,6 +7656,12 @@
       "name": "Naples Tamiami Trail E",
       "address": "3451 Tamiami Trl E",
       "city": "Naples",
+      "region": "region-1349"
+    },
+    "1134": {
+      "name": "Defuniak Springs",
+      "address": "1226 Freeport Hwy S",
+      "city": "Defuniak Springs",
       "region": "region-1349"
     },
     "1171": {
@@ -50824,6 +50830,10 @@
       [
         "5872",
         12.4
+      ],
+      [
+        "1134",
+        15.0
       ]
     ],
     "1352": [
