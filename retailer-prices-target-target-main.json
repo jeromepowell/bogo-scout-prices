@@ -6,7 +6,7 @@
     "number": 1299,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-09T22:29:03Z",
+  "generatedAt": "2026-12-09T22:45:22Z",
   "withheld": false,
   "offers": {
     "883796037": {
@@ -12658,6 +12658,15 @@
       "retailerItemId": "79823941",
       "checkedAt": "2026-12-09T16:30:34Z"
     },
+    "RIO-PCI-609176": {
+      "match": "EXACT",
+      "priceCents": 349,
+      "wasCents": 389,
+      "saleUntil": "2026-12-13T05:00:00Z",
+      "offerIds": [],
+      "retailerItemId": "94596268",
+      "checkedAt": "2026-12-09T22:44:30Z"
+    },
     "RIO-PCI-609177": {
       "match": "EXACT",
       "priceCents": 349,
@@ -15182,6 +15191,18 @@
       "retailerItemId": "86676070",
       "checkedAt": "2026-12-09T20:18:21Z",
       "substituteNote": "Fresh All Natural Boneless & Skinless Chicken Breast Value Pack"
+    },
+    "RIO-PCI-120714": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": null,
+      "perUnit": {
+        "cents": 399,
+        "per": "lb"
+      },
+      "offerIds": [],
+      "retailerItemId": "53659627",
+      "checkedAt": "2026-12-09T22:44:30Z",
+      "substituteNote": "Perdue Boneless & Skinless Antibiotic Free Chicken Thigh Filets"
     },
     "RIO-PCI-121125": {
       "match": "SUBSTITUTE_SIMILAR",
