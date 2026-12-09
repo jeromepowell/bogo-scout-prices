@@ -6,7 +6,7 @@
     "number": 815,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-09T20:51:32Z",
+  "generatedAt": "2026-12-09T21:07:48Z",
   "withheld": false,
   "offers": {
     "883796037": {
@@ -16626,6 +16626,18 @@
       "substituteNote": "Fresh All Natural Boneless & Skinless Chicken Breast Value Pack"
     },
     "RIO-PCI-119913": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": null,
+      "perUnit": {
+        "cents": 259,
+        "per": "lb"
+      },
+      "offerIds": [],
+      "retailerItemId": "86676070",
+      "checkedAt": "2026-12-09T20:17:51Z",
+      "substituteNote": "Fresh All Natural Boneless & Skinless Chicken Breast Value Pack"
+    },
+    "RIO-PCI-121125": {
       "match": "SUBSTITUTE_SIMILAR",
       "priceCents": null,
       "perUnit": {
