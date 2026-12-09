@@ -6,7 +6,7 @@
     "number": 815,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-09T21:56:30Z",
+  "generatedAt": "2026-12-09T22:12:46Z",
   "withheld": false,
   "offers": {
     "883796037": {
@@ -5451,6 +5451,13 @@
       "offerIds": [],
       "retailerItemId": "13053888",
       "checkedAt": "2026-12-06T18:41:39Z"
+    },
+    "RIO-PCI-129347": {
+      "match": "EXACT",
+      "priceCents": 469,
+      "offerIds": [],
+      "retailerItemId": "94708527",
+      "checkedAt": "2026-12-09T22:12:13Z"
     },
     "RIO-PCI-129351": {
       "match": "EXACT",
@@ -13878,6 +13885,15 @@
       "retailerItemId": "79823941",
       "checkedAt": "2026-12-09T16:14:21Z"
     },
+    "RIO-PCI-609176": {
+      "match": "EXACT",
+      "priceCents": 349,
+      "wasCents": 389,
+      "saleUntil": "2026-12-13T05:00:00Z",
+      "offerIds": [],
+      "retailerItemId": "94596268",
+      "checkedAt": "2026-12-09T22:12:13Z"
+    },
     "RIO-PCI-609177": {
       "match": "EXACT",
       "priceCents": 349,
@@ -16613,6 +16629,14 @@
       "checkedAt": "2026-12-07T04:39:26Z",
       "substituteNote": "Classic Caesar Salad Kit - 10.3oz - Good & Gather"
     },
+    "RIO-PCI-119321": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 799,
+      "offerIds": [],
+      "retailerItemId": "13288296",
+      "checkedAt": "2026-12-09T22:12:13Z",
+      "substituteNote": "Fresh All Natural 93/7 Ground Beef - 1lb - Good & Gather"
+    },
     "RIO-PCI-119468": {
       "match": "SUBSTITUTE_SIMILAR",
       "priceCents": null,
@@ -16636,6 +16660,18 @@
       "retailerItemId": "86676070",
       "checkedAt": "2026-12-09T20:17:51Z",
       "substituteNote": "Fresh All Natural Boneless & Skinless Chicken Breast Value Pack"
+    },
+    "RIO-PCI-120714": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": null,
+      "perUnit": {
+        "cents": 399,
+        "per": "lb"
+      },
+      "offerIds": [],
+      "retailerItemId": "53659627",
+      "checkedAt": "2026-12-09T22:12:13Z",
+      "substituteNote": "Perdue Boneless & Skinless Antibiotic Free Chicken Thigh Filets"
     },
     "RIO-PCI-121125": {
       "match": "SUBSTITUTE_SIMILAR",
