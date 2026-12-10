@@ -6,7 +6,7 @@
     "number": 815,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-10T06:44:24Z",
+  "generatedAt": "2026-12-10T07:00:37Z",
   "withheld": false,
   "offers": {
     "883796037": {
@@ -16746,6 +16746,18 @@
       "retailerItemId": "95162001",
       "checkedAt": "2026-12-07T16:46:06Z",
       "substituteNote": "All Purpose Flour - 10lbs - Good & Gather"
+    },
+    "RIO-PCI-106776": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": null,
+      "perUnit": {
+        "cents": 529,
+        "per": "lb"
+      },
+      "offerIds": [],
+      "retailerItemId": "53659622",
+      "checkedAt": "2026-12-10T03:44:54Z",
+      "substituteNote": "Perdue Chicken Breast Tenderloins Antibiotic Free"
     },
     "RIO-PCI-108008": {
       "match": "SUBSTITUTE_SIMILAR",
