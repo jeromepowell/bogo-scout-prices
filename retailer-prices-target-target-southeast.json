@@ -6,7 +6,7 @@
     "number": 815,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-10T17:33:44Z",
+  "generatedAt": "2026-12-10T17:49:49Z",
   "withheld": false,
   "offers": {
     "883796037": {
@@ -2733,6 +2733,13 @@
       "offerIds": [],
       "retailerItemId": "13026022",
       "checkedAt": "2026-12-07T03:18:42Z"
+    },
+    "RIO-PCI-105538": {
+      "match": "EXACT",
+      "priceCents": 1549,
+      "offerIds": [],
+      "retailerItemId": "13291564",
+      "checkedAt": "2026-12-10T17:48:56Z"
     },
     "RIO-PCI-105588": {
       "match": "EXACT",
@@ -16892,6 +16899,18 @@
       "retailerItemId": "54558699",
       "checkedAt": "2026-12-07T04:39:26Z",
       "substituteNote": "Classic Caesar Salad Kit - 10.3oz - Good & Gather"
+    },
+    "RIO-PCI-119037": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": null,
+      "perUnit": {
+        "cents": 699,
+        "per": "lb"
+      },
+      "offerIds": [],
+      "retailerItemId": "93567418",
+      "checkedAt": "2026-12-10T17:48:56Z",
+      "substituteNote": "Farmer Focus Organic Boneless Skinless Chicken Breast"
     },
     "RIO-PCI-119321": {
       "match": "SUBSTITUTE_SIMILAR",
