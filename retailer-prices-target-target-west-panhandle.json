@@ -6,7 +6,7 @@
     "number": 686,
     "timeZone": "America/Chicago"
   },
-  "generatedAt": "2026-12-10T04:34:31Z",
+  "generatedAt": "2026-12-10T04:50:44Z",
   "withheld": false,
   "offers": {
     "883796037": {
@@ -11784,6 +11784,13 @@
       "retailerItemId": "79433480",
       "checkedAt": "2026-12-07T04:06:54Z"
     },
+    "RIO-PCI-582204": {
+      "match": "EXACT",
+      "priceCents": 899,
+      "offerIds": [],
+      "retailerItemId": "77334620",
+      "checkedAt": "2026-12-10T04:49:59Z"
+    },
     "RIO-PCI-582235": {
       "match": "EXACT",
       "priceCents": 439,
@@ -13137,6 +13144,13 @@
       "offerIds": [],
       "retailerItemId": "89966334",
       "checkedAt": "2026-12-06T10:50:34Z"
+    },
+    "RIO-PCI-615286": {
+      "match": "EXACT",
+      "priceCents": 1049,
+      "offerIds": [],
+      "retailerItemId": "95231313",
+      "checkedAt": "2026-12-10T04:49:59Z"
     },
     "RIO-PCI-615859": {
       "match": "EXACT",
@@ -15379,6 +15393,18 @@
       "retailerItemId": "86676070",
       "checkedAt": "2026-12-09T21:06:55Z",
       "substituteNote": "Fresh All Natural Boneless & Skinless Chicken Breast Value Pack"
+    },
+    "RIO-PCI-119979": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": null,
+      "perUnit": {
+        "cents": 399,
+        "per": "lb"
+      },
+      "offerIds": [],
+      "retailerItemId": "53659628",
+      "checkedAt": "2026-12-10T04:49:59Z",
+      "substituteNote": "Perdue Chicken Wings Antibiotic Free"
     },
     "RIO-PCI-120640": {
       "match": "SUBSTITUTE_SIMILAR",
