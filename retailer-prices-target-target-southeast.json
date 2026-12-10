@@ -6,7 +6,7 @@
     "number": 815,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-10T02:40:54Z",
+  "generatedAt": "2026-12-10T02:57:09Z",
   "withheld": false,
   "offers": {
     "883796037": {
@@ -16715,6 +16715,14 @@
       "retailerItemId": "86676070",
       "checkedAt": "2026-12-09T20:17:51Z",
       "substituteNote": "Fresh All Natural Boneless & Skinless Chicken Breast Value Pack"
+    },
+    "RIO-PCI-120640": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 799,
+      "offerIds": [],
+      "retailerItemId": "13288296",
+      "checkedAt": "2026-12-09T22:12:13Z",
+      "substituteNote": "Fresh All Natural 93/7 Ground Beef - 1lb - Good & Gather"
     },
     "RIO-PCI-120714": {
       "match": "SUBSTITUTE_SIMILAR",
