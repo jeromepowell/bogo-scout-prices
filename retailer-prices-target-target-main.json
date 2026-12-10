@@ -6,7 +6,7 @@
     "number": 1299,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-10T11:23:32Z",
+  "generatedAt": "2026-12-10T11:39:53Z",
   "withheld": false,
   "offers": {
     "883796037": {
@@ -15207,6 +15207,17 @@
       "offerIds": [],
       "retailerItemId": "47085248",
       "checkedAt": "2026-12-06T13:00:41Z"
+    },
+    "RIO-PCI-119472": {
+      "match": "EXACT",
+      "priceCents": null,
+      "perUnit": {
+        "cents": 199,
+        "per": "lb"
+      },
+      "offerIds": [],
+      "retailerItemId": "53659615",
+      "checkedAt": "2026-12-10T04:49:48Z"
     },
     "RIO-PCI-101392": {
       "match": "SUBSTITUTE_SIMILAR",

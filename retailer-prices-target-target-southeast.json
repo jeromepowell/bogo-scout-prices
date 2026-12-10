@@ -6,7 +6,7 @@
     "number": 815,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-10T11:23:33Z",
+  "generatedAt": "2026-12-10T11:39:54Z",
   "withheld": false,
   "offers": {
     "883796037": {
@@ -10789,6 +10789,13 @@
       "retailerItemId": "47955529",
       "checkedAt": "2026-12-06T11:06:55Z"
     },
+    "RIO-PCI-519208": {
+      "match": "EXACT",
+      "priceCents": 449,
+      "offerIds": [],
+      "retailerItemId": "79713170",
+      "checkedAt": "2026-12-10T11:39:03Z"
+    },
     "RIO-PCI-519357": {
       "match": "EXACT",
       "priceCents": 159,
@@ -16734,6 +16741,17 @@
       "retailerItemId": "47085248",
       "checkedAt": "2026-12-06T14:21:43Z"
     },
+    "RIO-PCI-119472": {
+      "match": "EXACT",
+      "priceCents": null,
+      "perUnit": {
+        "cents": 199,
+        "per": "lb"
+      },
+      "offerIds": [],
+      "retailerItemId": "53659615",
+      "checkedAt": "2026-12-10T11:39:42Z"
+    },
     "RIO-PCI-101299": {
       "match": "SUBSTITUTE_SIMILAR",
       "priceCents": null,
@@ -16810,18 +16828,6 @@
       "checkedAt": "2026-12-09T22:12:13Z",
       "substituteNote": "Fresh All Natural 93/7 Ground Beef - 1lb - Good & Gather"
     },
-    "RIO-PCI-119440": {
-      "match": "SUBSTITUTE_SIMILAR",
-      "priceCents": null,
-      "perUnit": {
-        "cents": 199,
-        "per": "lb"
-      },
-      "offerIds": [],
-      "retailerItemId": "53659615",
-      "checkedAt": "2026-12-10T03:44:54Z",
-      "substituteNote": "Perdue Antibiotic Free Chicken Drumsticks"
-    },
     "RIO-PCI-119468": {
       "match": "SUBSTITUTE_SIMILAR",
       "priceCents": null,
@@ -16877,18 +16883,6 @@
       "retailerItemId": "13288296",
       "checkedAt": "2026-12-09T22:12:13Z",
       "substituteNote": "Fresh All Natural 93/7 Ground Beef - 1lb - Good & Gather"
-    },
-    "RIO-PCI-120682": {
-      "match": "SUBSTITUTE_SIMILAR",
-      "priceCents": null,
-      "perUnit": {
-        "cents": 199,
-        "per": "lb"
-      },
-      "offerIds": [],
-      "retailerItemId": "53659615",
-      "checkedAt": "2026-12-10T03:44:54Z",
-      "substituteNote": "Perdue Antibiotic Free Chicken Drumsticks"
     },
     "RIO-PCI-120714": {
       "match": "SUBSTITUTE_SIMILAR",
