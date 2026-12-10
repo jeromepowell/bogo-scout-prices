@@ -6,7 +6,7 @@
     "number": 686,
     "timeZone": "America/Chicago"
   },
-  "generatedAt": "2026-12-10T04:50:44Z",
+  "generatedAt": "2026-12-10T05:07:16Z",
   "withheld": false,
   "offers": {
     "883796037": {
@@ -15413,6 +15413,18 @@
       "retailerItemId": "13288296",
       "checkedAt": "2026-12-09T21:06:55Z",
       "substituteNote": "Fresh All Natural 93/7 Ground Beef - 1lb - Good & Gather"
+    },
+    "RIO-PCI-120682": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": null,
+      "perUnit": {
+        "cents": 199,
+        "per": "lb"
+      },
+      "offerIds": [],
+      "retailerItemId": "53659615",
+      "checkedAt": "2026-12-10T02:24:00Z",
+      "substituteNote": "Perdue Antibiotic Free Chicken Drumsticks"
     },
     "RIO-PCI-120714": {
       "match": "SUBSTITUTE_SIMILAR",
