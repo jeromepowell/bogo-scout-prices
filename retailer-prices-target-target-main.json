@@ -6,7 +6,7 @@
     "number": 1299,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-10T14:09:08Z",
+  "generatedAt": "2026-12-10T14:25:31Z",
   "withheld": false,
   "offers": {
     "883796037": {
@@ -15269,6 +15269,18 @@
       "retailerItemId": "86676070",
       "checkedAt": "2026-12-09T20:18:21Z",
       "substituteNote": "Fresh All Natural Boneless & Skinless Chicken Breast Value Pack"
+    },
+    "RIO-PCI-101455": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": null,
+      "perUnit": {
+        "cents": 199,
+        "per": "lb"
+      },
+      "offerIds": [],
+      "retailerItemId": "53659615",
+      "checkedAt": "2026-12-10T04:49:48Z",
+      "substituteNote": "Perdue Antibiotic Free Chicken Drumsticks"
     },
     "RIO-PCI-102472": {
       "match": "SUBSTITUTE_SIMILAR",
