@@ -6,7 +6,7 @@
     "number": 815,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-10T12:12:59Z",
+  "generatedAt": "2026-12-10T12:29:17Z",
   "withheld": false,
   "offers": {
     "883796037": {
@@ -16771,6 +16771,18 @@
       "retailerItemId": "79359679",
       "checkedAt": "2026-12-07T05:28:08Z",
       "substituteNote": "Diced Tomatoes - 14.5oz - Good & Gather"
+    },
+    "RIO-PCI-101403": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": null,
+      "perUnit": {
+        "cents": 399,
+        "per": "lb"
+      },
+      "offerIds": [],
+      "retailerItemId": "53659627",
+      "checkedAt": "2026-12-09T22:12:13Z",
+      "substituteNote": "Perdue Boneless & Skinless Antibiotic Free Chicken Thigh Filets"
     },
     "RIO-PCI-101449": {
       "match": "SUBSTITUTE_SIMILAR",
