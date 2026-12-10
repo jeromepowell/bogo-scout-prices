@@ -6,7 +6,7 @@
     "number": 1299,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-10T12:45:46Z",
+  "generatedAt": "2026-12-10T13:01:57Z",
   "withheld": false,
   "offers": {
     "883796037": {
@@ -9772,6 +9772,13 @@
       "retailerItemId": "47955529",
       "checkedAt": "2026-12-06T10:02:23Z"
     },
+    "RIO-PCI-519208": {
+      "match": "EXACT",
+      "priceCents": 449,
+      "offerIds": [],
+      "retailerItemId": "79713170",
+      "checkedAt": "2026-12-10T13:01:07Z"
+    },
     "RIO-PCI-519357": {
       "match": "EXACT",
       "priceCents": 159,
@@ -15218,6 +15225,18 @@
       "offerIds": [],
       "retailerItemId": "53659615",
       "checkedAt": "2026-12-10T04:49:48Z"
+    },
+    "RIO-PCI-101313": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": null,
+      "perUnit": {
+        "cents": 199,
+        "per": "lb"
+      },
+      "offerIds": [],
+      "retailerItemId": "54571039",
+      "checkedAt": "2026-12-10T13:01:07Z",
+      "substituteNote": "Perdue Bone-In Chicken Thighs"
     },
     "RIO-PCI-101392": {
       "match": "SUBSTITUTE_SIMILAR",
