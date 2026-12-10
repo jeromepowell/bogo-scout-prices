@@ -6,7 +6,7 @@
     "number": 815,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-10T03:29:34Z",
+  "generatedAt": "2026-12-10T03:45:46Z",
   "withheld": false,
   "offers": {
     "883796037": {
@@ -4585,6 +4585,13 @@
       "offerIds": [],
       "retailerItemId": "13056163",
       "checkedAt": "2026-12-06T16:48:13Z"
+    },
+    "RIO-PCI-122028": {
+      "match": "EXACT",
+      "priceCents": 699,
+      "offerIds": [],
+      "retailerItemId": "79952375",
+      "checkedAt": "2026-12-10T03:44:54Z"
     },
     "RIO-PCI-122061": {
       "match": "EXACT",
@@ -12760,6 +12767,13 @@
       "retailerItemId": "79433480",
       "checkedAt": "2026-12-07T06:00:29Z"
     },
+    "RIO-PCI-582204": {
+      "match": "EXACT",
+      "priceCents": 899,
+      "offerIds": [],
+      "retailerItemId": "77334620",
+      "checkedAt": "2026-12-10T03:44:54Z"
+    },
     "RIO-PCI-582235": {
       "match": "EXACT",
       "priceCents": 439,
@@ -14290,6 +14304,13 @@
       "retailerItemId": "89966334",
       "checkedAt": "2026-12-06T11:06:55Z"
     },
+    "RIO-PCI-615286": {
+      "match": "EXACT",
+      "priceCents": 1049,
+      "offerIds": [],
+      "retailerItemId": "95231313",
+      "checkedAt": "2026-12-10T03:44:54Z"
+    },
     "RIO-PCI-615859": {
       "match": "EXACT",
       "priceCents": 999,
@@ -14381,6 +14402,13 @@
       "offerIds": [],
       "retailerItemId": "89408788",
       "checkedAt": "2026-12-08T19:09:58Z"
+    },
+    "RIO-PCI-617432": {
+      "match": "EXACT",
+      "priceCents": 999,
+      "offerIds": [],
+      "retailerItemId": "89878753",
+      "checkedAt": "2026-12-10T03:44:54Z"
     },
     "RIO-PCI-617438": {
       "match": "EXACT",
@@ -14842,6 +14870,14 @@
       "offerIds": [],
       "retailerItemId": "89115723",
       "checkedAt": "2026-12-09T23:34:01Z"
+    },
+    "RIO-PCI-625070": {
+      "match": "EXACT",
+      "priceCents": 1299,
+      "wasCents": 1499,
+      "offerIds": [],
+      "retailerItemId": "95032139",
+      "checkedAt": "2026-12-10T03:44:54Z"
     },
     "RIO-PCI-625311": {
       "match": "EXACT",
@@ -15356,6 +15392,13 @@
       "offerIds": [],
       "retailerItemId": "50259282",
       "checkedAt": "2026-12-06T06:15:51Z"
+    },
+    "RIO-PCI-629680": {
+      "match": "EXACT",
+      "priceCents": 1699,
+      "offerIds": [],
+      "retailerItemId": "94053356",
+      "checkedAt": "2026-12-10T03:44:54Z"
     },
     "RIO-PCI-629690": {
       "match": "EXACT",
@@ -16640,6 +16683,18 @@
       "retailerItemId": "47085248",
       "checkedAt": "2026-12-06T14:21:43Z"
     },
+    "RIO-PCI-101299": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": null,
+      "perUnit": {
+        "cents": 529,
+        "per": "lb"
+      },
+      "offerIds": [],
+      "retailerItemId": "53659622",
+      "checkedAt": "2026-12-10T03:44:54Z",
+      "substituteNote": "Perdue Chicken Breast Tenderloins Antibiotic Free"
+    },
     "RIO-PCI-101392": {
       "match": "SUBSTITUTE_SIMILAR",
       "priceCents": 99,
@@ -16692,6 +16747,18 @@
       "checkedAt": "2026-12-09T22:12:13Z",
       "substituteNote": "Fresh All Natural 93/7 Ground Beef - 1lb - Good & Gather"
     },
+    "RIO-PCI-119440": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": null,
+      "perUnit": {
+        "cents": 199,
+        "per": "lb"
+      },
+      "offerIds": [],
+      "retailerItemId": "53659615",
+      "checkedAt": "2026-12-10T03:44:54Z",
+      "substituteNote": "Perdue Antibiotic Free Chicken Drumsticks"
+    },
     "RIO-PCI-119468": {
       "match": "SUBSTITUTE_SIMILAR",
       "priceCents": null,
@@ -16715,6 +16782,18 @@
       "retailerItemId": "86676070",
       "checkedAt": "2026-12-09T20:17:51Z",
       "substituteNote": "Fresh All Natural Boneless & Skinless Chicken Breast Value Pack"
+    },
+    "RIO-PCI-119979": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": null,
+      "perUnit": {
+        "cents": 399,
+        "per": "lb"
+      },
+      "offerIds": [],
+      "retailerItemId": "53659628",
+      "checkedAt": "2026-12-10T03:44:54Z",
+      "substituteNote": "Perdue Chicken Wings Antibiotic Free"
     },
     "RIO-PCI-120640": {
       "match": "SUBSTITUTE_SIMILAR",
