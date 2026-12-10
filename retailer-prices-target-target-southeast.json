@@ -6,7 +6,7 @@
     "number": 815,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-10T01:17:31Z",
+  "generatedAt": "2026-12-10T01:36:14Z",
   "withheld": false,
   "offers": {
     "883796037": {
@@ -16647,6 +16647,18 @@
       "retailerItemId": "79359679",
       "checkedAt": "2026-12-07T05:28:08Z",
       "substituteNote": "Diced Tomatoes - 14.5oz - Good & Gather"
+    },
+    "RIO-PCI-101449": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": null,
+      "perUnit": {
+        "cents": 259,
+        "per": "lb"
+      },
+      "offerIds": [],
+      "retailerItemId": "86676070",
+      "checkedAt": "2026-12-09T20:17:51Z",
+      "substituteNote": "Fresh All Natural Boneless & Skinless Chicken Breast Value Pack"
     },
     "RIO-PCI-102472": {
       "match": "SUBSTITUTE_SIMILAR",
