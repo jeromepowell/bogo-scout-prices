@@ -15458,6 +15458,22 @@
       "retailerItemId": "54581353",
       "checkedAt": "2026-12-07T01:42:03Z",
       "substituteNote": "Chicken Stock - 32oz - Good & Gather"
+    },
+    "RIO-PCI-605208": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 329,
+      "offerIds": [],
+      "retailerItemId": "12935624",
+      "checkedAt": "2026-12-06T07:36:23Z",
+      "substituteNote": "Reese's Puffs Corn Puffs, 11.5 oz (326 g)"
+    },
+    "RIO-PCI-101576": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 99,
+      "offerIds": [],
+      "retailerItemId": "79359666",
+      "checkedAt": "2026-12-10T21:09:46Z",
+      "substituteNote": "Tomato Paste - 6oz - Good & Gather"
     }
   }
 }
