@@ -1,6 +1,6 @@
 {
   "schema": "walmart-store-map/1",
-  "generatedAt": "2026-12-14T05:58:07Z",
+  "generatedAt": "2026-12-14T09:09:24Z",
   "regions": {
     "region-1349": {
       "reference": "1349",
@@ -1089,9 +1089,9 @@
       "regionSource": "nearest"
     },
     "475": {
-      "walmart": "1104",
-      "walmartName": "Inverness",
-      "miles": 4.4,
+      "walmart": "5772",
+      "walmartName": "Lecanto",
+      "miles": 2.7,
       "position": "page",
       "region": "region-1349",
       "regionSource": "nearest"
@@ -2553,9 +2553,9 @@
       "regionSource": "radius"
     },
     "797": {
-      "walmart": "1029",
-      "walmartName": "Homosassa",
-      "miles": 8.7,
+      "walmart": "5772",
+      "walmartName": "Lecanto",
+      "miles": 3.6,
       "position": "page",
       "region": "region-1349",
       "regionSource": "nearest"
@@ -8874,6 +8874,12 @@
       "name": "Lake Worth S Jog Rd",
       "address": "6177 S Jog Rd",
       "city": "Lake Worth",
+      "region": "region-1349"
+    },
+    "5772": {
+      "name": "Lecanto",
+      "address": "1936 N Lecanto Hwy",
+      "city": "Lecanto",
       "region": "region-1349"
     },
     "5816": {
@@ -20054,6 +20060,10 @@
     ],
     "475": [
       [
+        "5772",
+        2.7
+      ],
+      [
         "1104",
         4.4
       ],
@@ -21253,6 +21263,10 @@
       [
         "1029",
         3.4
+      ],
+      [
+        "5772",
+        8.1
       ],
       [
         "1104",
@@ -33481,6 +33495,10 @@
       ]
     ],
     "797": [
+      [
+        "5772",
+        3.6
+      ],
       [
         "1029",
         8.7
@@ -46430,6 +46448,10 @@
         2.7
       ],
       [
+        "5772",
+        12.2
+      ],
+      [
         "1104",
         13.4
       ],
@@ -46788,6 +46810,10 @@
       [
         "2843",
         19.4
+      ],
+      [
+        "5772",
+        19.5
       ]
     ],
     "1204": [
@@ -55739,6 +55765,10 @@
         3.3
       ],
       [
+        "5772",
+        9.6
+      ],
+      [
         "1029",
         13.5
       ],
@@ -61534,6 +61564,10 @@
       [
         "5326",
         10.9
+      ],
+      [
+        "5772",
+        11.8
       ],
       [
         "4434",
@@ -72122,11 +72156,6 @@
       "nearestMember": "3782",
       "milesToMember": 48.8
     },
-    "1029": {
-      "publixStores": 3,
-      "nearestMember": "705",
-      "milesToMember": 53.2
-    },
     "1068": {
       "publixStores": 3,
       "nearestMember": "1087",
@@ -72212,6 +72241,11 @@
       "nearestMember": "1960",
       "milesToMember": 35.6
     },
+    "1029": {
+      "publixStores": 2,
+      "nearestMember": "705",
+      "milesToMember": 53.2
+    },
     "1032": {
       "publixStores": 2,
       "nearestMember": "1081",
@@ -72221,11 +72255,6 @@
       "publixStores": 2,
       "nearestMember": "1081",
       "milesToMember": 122.3
-    },
-    "1104": {
-      "publixStores": 2,
-      "nearestMember": "705",
-      "milesToMember": 43.6
     },
     "1222": {
       "publixStores": 2,
@@ -72277,6 +72306,11 @@
       "nearestMember": "1081",
       "milesToMember": 290.5
     },
+    "5772": {
+      "publixStores": 2,
+      "nearestMember": "705",
+      "milesToMember": 49.7
+    },
     "5872": {
       "publixStores": 2,
       "nearestMember": "1081",
@@ -72326,6 +72360,11 @@
       "publixStores": 1,
       "nearestMember": "1081",
       "milesToMember": 290.5
+    },
+    "1104": {
+      "publixStores": 1,
+      "nearestMember": "705",
+      "milesToMember": 43.6
     },
     "1213": {
       "publixStores": 1,
