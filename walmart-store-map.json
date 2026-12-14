@@ -1,6 +1,6 @@
 {
   "schema": "walmart-store-map/1",
-  "generatedAt": "2026-12-14T02:14:18Z",
+  "generatedAt": "2026-12-14T02:41:57Z",
   "regions": {
     "region-1349": {
       "reference": "1349",
@@ -8430,6 +8430,12 @@
       "name": "Gainesville NE 12th Ave",
       "address": "1800 Ne 12th Ave",
       "city": "Gainesville",
+      "region": "region-1349"
+    },
+    "3887": {
+      "name": "Avon Park",
+      "address": "1041 Us Highway 27 N",
+      "city": "Avon Park",
       "region": "region-1349"
     },
     "3935": {
@@ -51416,6 +51422,10 @@
         0.3
       ],
       [
+        "3887",
+        6.6
+      ],
+      [
         "759",
         19.9
       ]
@@ -57556,6 +57566,10 @@
       [
         "666",
         4.2
+      ],
+      [
+        "3887",
+        10.4
       ]
     ],
     "1522": [
