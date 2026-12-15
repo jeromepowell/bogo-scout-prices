@@ -6,9 +6,18 @@
     "number": 815,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-14T00:08:33Z",
+  "generatedAt": "2026-12-15T00:55:45Z",
   "withheld": false,
-  "offers": {},
+  "offers": {
+    "429234304": {
+      "kind": "N_FOR_X",
+      "n": 2,
+      "xCents": 500,
+      "startsAt": "2026-12-13T05:00:00Z",
+      "endsBefore": "2026-12-20T05:00:00Z",
+      "finePrint": ""
+    }
+  },
   "prices": {
     "RIO-CBV-145135": {
       "match": "EXACT",
@@ -218,7 +227,7 @@
       "priceCents": 129,
       "offerIds": [],
       "retailerItemId": "12954183",
-      "checkedAt": "2026-12-06T06:00:18Z"
+      "checkedAt": "2026-12-15T00:55:02Z"
     },
     "RIO-PCI-100803": {
       "match": "EXACT",
@@ -470,7 +479,7 @@
       "priceCents": 179,
       "offerIds": [],
       "retailerItemId": "12935983",
-      "checkedAt": "2026-12-06T06:00:18Z"
+      "checkedAt": "2026-12-15T00:55:02Z"
     },
     "RIO-PCI-101430": {
       "match": "EXACT",
@@ -505,7 +514,7 @@
       "priceCents": 179,
       "offerIds": [],
       "retailerItemId": "13199090",
-      "checkedAt": "2026-12-06T06:00:18Z"
+      "checkedAt": "2026-12-15T00:55:02Z"
     },
     "RIO-PCI-101557": {
       "match": "EXACT",
@@ -584,7 +593,7 @@
       "priceCents": 159,
       "offerIds": [],
       "retailerItemId": "12936119",
-      "checkedAt": "2026-12-06T06:00:18Z"
+      "checkedAt": "2026-12-15T00:55:02Z"
     },
     "RIO-PCI-101681": {
       "match": "EXACT",
@@ -2383,10 +2392,11 @@
     },
     "RIO-PCI-104306": {
       "match": "EXACT",
-      "priceCents": 569,
+      "priceCents": 449,
+      "wasCents": 569,
       "offerIds": [],
       "retailerItemId": "13052039",
-      "checkedAt": "2026-12-06T06:00:18Z"
+      "checkedAt": "2026-12-15T00:55:02Z"
     },
     "RIO-PCI-104317": {
       "match": "EXACT",
@@ -2404,10 +2414,11 @@
     },
     "RIO-PCI-104348": {
       "match": "EXACT",
-      "priceCents": 369,
+      "priceCents": 299,
+      "wasCents": 369,
       "offerIds": [],
       "retailerItemId": "12935969",
-      "checkedAt": "2026-12-06T06:00:18Z"
+      "checkedAt": "2026-12-15T00:55:02Z"
     },
     "RIO-PCI-104354": {
       "match": "EXACT",
@@ -2584,7 +2595,7 @@
       "priceCents": 179,
       "offerIds": [],
       "retailerItemId": "12935848",
-      "checkedAt": "2026-12-06T06:00:18Z"
+      "checkedAt": "2026-12-15T00:55:02Z"
     },
     "RIO-PCI-104843": {
       "match": "EXACT",
@@ -3832,7 +3843,9 @@
     "RIO-PCI-112897": {
       "match": "EXACT",
       "priceCents": 299,
-      "offerIds": [],
+      "offerIds": [
+        "429234304"
+      ],
       "retailerItemId": "12958523",
       "checkedAt": "2026-12-06T12:44:19Z"
     },
@@ -3888,7 +3901,9 @@
     "RIO-PCI-112974": {
       "match": "EXACT",
       "priceCents": 299,
-      "offerIds": [],
+      "offerIds": [
+        "429234304"
+      ],
       "retailerItemId": "12958524",
       "checkedAt": "2026-12-06T12:44:19Z"
     },
@@ -4033,14 +4048,14 @@
       "priceCents": 499,
       "offerIds": [],
       "retailerItemId": "12955138",
-      "checkedAt": "2026-12-06T06:00:18Z"
+      "checkedAt": "2026-12-15T00:55:02Z"
     },
     "RIO-PCI-113476": {
       "match": "EXACT",
       "priceCents": 399,
       "offerIds": [],
       "retailerItemId": "12955140",
-      "checkedAt": "2026-12-06T06:00:18Z"
+      "checkedAt": "2026-12-15T00:55:02Z"
     },
     "RIO-PCI-113527": {
       "match": "EXACT",
@@ -4688,11 +4703,10 @@
     },
     "RIO-PCI-122686": {
       "match": "EXACT",
-      "priceCents": 119,
-      "wasCents": 139,
+      "priceCents": 99,
       "offerIds": [],
       "retailerItemId": "13183141",
-      "checkedAt": "2026-12-06T06:00:18Z"
+      "checkedAt": "2026-12-15T00:55:02Z"
     },
     "RIO-PCI-122731": {
       "match": "EXACT",
@@ -4743,7 +4757,7 @@
       "wasCents": 159,
       "offerIds": [],
       "retailerItemId": "12935253",
-      "checkedAt": "2026-12-06T06:00:18Z"
+      "checkedAt": "2026-12-15T00:55:02Z"
     },
     "RIO-PCI-123157": {
       "match": "EXACT",
@@ -5003,7 +5017,7 @@
       "priceCents": 419,
       "offerIds": [],
       "retailerItemId": "14775121",
-      "checkedAt": "2026-12-06T06:00:18Z"
+      "checkedAt": "2026-12-15T00:55:02Z"
     },
     "RIO-PCI-125167": {
       "match": "EXACT",
@@ -5080,7 +5094,7 @@
       "priceCents": 199,
       "offerIds": [],
       "retailerItemId": "53244828",
-      "checkedAt": "2026-12-06T06:00:18Z"
+      "checkedAt": "2026-12-15T00:55:02Z"
     },
     "RIO-PCI-125686": {
       "match": "EXACT",
@@ -5763,7 +5777,7 @@
       "priceCents": 419,
       "offerIds": [],
       "retailerItemId": "14963243",
-      "checkedAt": "2026-12-06T06:00:18Z"
+      "checkedAt": "2026-12-15T00:55:02Z"
     },
     "RIO-PCI-132541": {
       "match": "EXACT",
@@ -6797,7 +6811,7 @@
       "priceCents": 619,
       "offerIds": [],
       "retailerItemId": "14940473",
-      "checkedAt": "2026-12-06T06:00:18Z"
+      "checkedAt": "2026-12-15T00:55:02Z"
     },
     "RIO-PCI-146064": {
       "match": "EXACT",
@@ -9908,7 +9922,7 @@
       "priceCents": 389,
       "offerIds": [],
       "retailerItemId": "14491441",
-      "checkedAt": "2026-12-06T06:00:18Z"
+      "checkedAt": "2026-12-15T00:55:02Z"
     },
     "RIO-PCI-180096": {
       "match": "EXACT",
@@ -10103,10 +10117,10 @@
     },
     "RIO-PCI-199287": {
       "match": "EXACT",
-      "priceCents": 429,
+      "priceCents": 499,
       "offerIds": [],
       "retailerItemId": "47085568",
-      "checkedAt": "2026-12-06T06:00:18Z"
+      "checkedAt": "2026-12-15T00:55:02Z"
     },
     "RIO-PCI-204001": {
       "match": "EXACT",
@@ -10915,7 +10929,7 @@
       "priceCents": 559,
       "offerIds": [],
       "retailerItemId": "23974815",
-      "checkedAt": "2026-12-06T06:00:18Z"
+      "checkedAt": "2026-12-15T00:55:02Z"
     },
     "RIO-PCI-523648": {
       "match": "EXACT",
@@ -11933,10 +11947,11 @@
     },
     "RIO-PCI-556034": {
       "match": "EXACT",
-      "priceCents": 379,
+      "priceCents": 299,
+      "wasCents": 379,
       "offerIds": [],
       "retailerItemId": "50447512",
-      "checkedAt": "2026-12-06T06:00:18Z"
+      "checkedAt": "2026-12-15T00:55:02Z"
     },
     "RIO-PCI-556679": {
       "match": "EXACT",
@@ -12256,10 +12271,11 @@
     },
     "RIO-PCI-568606": {
       "match": "EXACT",
-      "priceCents": 599,
+      "priceCents": 529,
+      "wasCents": 599,
       "offerIds": [],
       "retailerItemId": "15114532",
-      "checkedAt": "2026-12-06T06:00:18Z"
+      "checkedAt": "2026-12-15T00:55:02Z"
     },
     "RIO-PCI-568607": {
       "match": "EXACT",
@@ -12791,7 +12807,7 @@
       "priceCents": 439,
       "offerIds": [],
       "retailerItemId": "53081700",
-      "checkedAt": "2026-12-06T06:00:18Z"
+      "checkedAt": "2026-12-15T00:55:02Z"
     },
     "RIO-PCI-582337": {
       "match": "EXACT",
@@ -14438,7 +14454,7 @@
       "priceCents": 1119,
       "offerIds": [],
       "retailerItemId": "82320780",
-      "checkedAt": "2026-12-06T06:00:18Z"
+      "checkedAt": "2026-12-15T00:55:02Z"
     },
     "RIO-PCI-617571": {
       "match": "EXACT",
@@ -15510,7 +15526,7 @@
       "priceCents": 479,
       "offerIds": [],
       "retailerItemId": "91807548",
-      "checkedAt": "2026-12-06T06:00:18Z"
+      "checkedAt": "2026-12-15T00:55:02Z"
     },
     "RIO-PCI-630981": {
       "match": "EXACT",
@@ -15524,7 +15540,7 @@
       "priceCents": 1049,
       "offerIds": [],
       "retailerItemId": "94577337",
-      "checkedAt": "2026-12-06T06:00:18Z"
+      "checkedAt": "2026-12-15T00:55:02Z"
     },
     "RIO-PCI-631108": {
       "match": "EXACT",
@@ -17012,7 +17028,7 @@
       "priceCents": 499,
       "offerIds": [],
       "retailerItemId": "12955138",
-      "checkedAt": "2026-12-06T06:00:18Z",
+      "checkedAt": "2026-12-15T00:55:02Z",
       "substituteNote": "Kraft American Cheese Slices, 24 ct"
     },
     "RIO-PCI-119037": {
@@ -17345,7 +17361,7 @@
       "offerIds": [],
       "retailerItemId": "12935871",
       "checkedAt": "2026-12-06T20:02:40Z",
-      "substituteNote": "Oroweat 100% Whole Wheat Whole Wheat Bread, 24 oz, 24 oz"
+      "substituteNote": "Oroweat Oroweat 100% Whole Wheat Bread, 24 oz, 24 oz"
     },
     "target-11213449": {
       "match": "EXACT",
