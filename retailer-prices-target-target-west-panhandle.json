@@ -6,7 +6,7 @@
     "number": 686,
     "timeZone": "America/Chicago"
   },
-  "generatedAt": "2026-12-16T02:23:08Z",
+  "generatedAt": "2026-12-16T02:40:11Z",
   "withheld": false,
   "offers": {
     "696680944": {
@@ -3844,6 +3844,13 @@
       "retailerItemId": "14062784",
       "checkedAt": "2026-12-16T01:31:24Z"
     },
+    "RIO-PCI-114794": {
+      "match": "EXACT",
+      "priceCents": 199,
+      "offerIds": [],
+      "retailerItemId": "1011167761",
+      "checkedAt": "2026-12-16T02:39:26Z"
+    },
     "RIO-PCI-114826": {
       "match": "EXACT",
       "priceCents": 499,
@@ -4818,6 +4825,14 @@
       "retailerItemId": "13028378",
       "checkedAt": "2026-12-15T07:57:23Z"
     },
+    "RIO-PCI-127881": {
+      "match": "EXACT",
+      "priceCents": 549,
+      "wasCents": 699,
+      "offerIds": [],
+      "retailerItemId": "94276624",
+      "checkedAt": "2026-12-16T02:39:26Z"
+    },
     "RIO-PCI-127897": {
       "match": "EXACT",
       "priceCents": 299,
@@ -5369,6 +5384,13 @@
       "retailerItemId": "50174127",
       "checkedAt": "2026-12-15T23:35:25Z"
     },
+    "RIO-PCI-135667": {
+      "match": "EXACT",
+      "priceCents": 769,
+      "offerIds": [],
+      "retailerItemId": "50542184",
+      "checkedAt": "2026-12-16T02:39:26Z"
+    },
     "RIO-PCI-135689": {
       "match": "EXACT",
       "priceCents": 1279,
@@ -5908,6 +5930,13 @@
       "offerIds": [],
       "retailerItemId": "13022339",
       "checkedAt": "2026-12-15T12:41:24Z"
+    },
+    "RIO-PCI-145054": {
+      "match": "EXACT",
+      "priceCents": 339,
+      "offerIds": [],
+      "retailerItemId": "13283295",
+      "checkedAt": "2026-12-16T02:39:26Z"
     },
     "RIO-PCI-145081": {
       "match": "EXACT",
@@ -9642,6 +9671,13 @@
       "retailerItemId": "14449891",
       "checkedAt": "2026-12-15T07:07:23Z"
     },
+    "RIO-PCI-509219": {
+      "match": "EXACT",
+      "priceCents": 899,
+      "offerIds": [],
+      "retailerItemId": "47968936",
+      "checkedAt": "2026-12-16T02:39:26Z"
+    },
     "RIO-PCI-509807": {
       "match": "EXACT",
       "priceCents": 299,
@@ -10466,6 +10502,13 @@
       "offerIds": [],
       "retailerItemId": "1009898971",
       "checkedAt": "2026-12-16T01:31:24Z"
+    },
+    "RIO-PCI-530193": {
+      "match": "EXACT",
+      "priceCents": 569,
+      "offerIds": [],
+      "retailerItemId": "50395189",
+      "checkedAt": "2026-12-16T02:39:26Z"
     },
     "RIO-PCI-530389": {
       "match": "EXACT",
@@ -11913,6 +11956,13 @@
       "retailerItemId": "80930333",
       "checkedAt": "2026-12-15T18:48:23Z"
     },
+    "RIO-PCI-581412": {
+      "match": "EXACT",
+      "priceCents": 329,
+      "offerIds": [],
+      "retailerItemId": "51972907",
+      "checkedAt": "2026-12-16T02:39:26Z"
+    },
     "RIO-PCI-581570": {
       "match": "EXACT",
       "priceCents": 359,
@@ -12078,6 +12128,13 @@
       "offerIds": [],
       "retailerItemId": "81874858",
       "checkedAt": "2026-12-15T21:36:24Z"
+    },
+    "RIO-PCI-585043": {
+      "match": "EXACT",
+      "priceCents": 319,
+      "offerIds": [],
+      "retailerItemId": "79684594",
+      "checkedAt": "2026-12-16T02:39:26Z"
     },
     "RIO-PCI-585213": {
       "match": "EXACT",
@@ -13068,6 +13125,13 @@
       "offerIds": [],
       "retailerItemId": "84095713",
       "checkedAt": "2026-12-15T18:14:23Z"
+    },
+    "RIO-PCI-610064": {
+      "match": "EXACT",
+      "priceCents": 329,
+      "offerIds": [],
+      "retailerItemId": "88666786",
+      "checkedAt": "2026-12-16T02:39:26Z"
     },
     "RIO-PCI-610163": {
       "match": "EXACT",
@@ -14098,6 +14162,13 @@
       "offerIds": [],
       "retailerItemId": "95288534",
       "checkedAt": "2026-12-15T08:48:24Z"
+    },
+    "RIO-PCI-626295": {
+      "match": "EXACT",
+      "priceCents": 159,
+      "offerIds": [],
+      "retailerItemId": "93825611",
+      "checkedAt": "2026-12-16T02:39:26Z"
     },
     "RIO-PCI-626311": {
       "match": "EXACT",
@@ -15786,6 +15857,18 @@
       "checkedAt": "2026-12-15T01:11:35Z",
       "substituteNote": "Kraft American Cheese Slices, 24 ct"
     },
+    "RIO-PCI-119037": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": null,
+      "perUnit": {
+        "cents": 699,
+        "per": "lb"
+      },
+      "offerIds": [],
+      "retailerItemId": "93567418",
+      "checkedAt": "2026-12-16T02:39:26Z",
+      "substituteNote": "Farmer Focus Organic Boneless Skinless Chicken Breast"
+    },
     "RIO-PCI-119321": {
       "match": "SUBSTITUTE_SIMILAR",
       "priceCents": 799,
@@ -16375,18 +16458,6 @@
       "retailerItemId": "79359666",
       "checkedAt": "2026-12-10T21:24:51Z",
       "substituteNote": "Tomato Paste - 6oz - Good & Gather"
-    },
-    "RIO-PCI-119037": {
-      "match": "SUBSTITUTE_SIMILAR",
-      "priceCents": null,
-      "perUnit": {
-        "cents": 699,
-        "per": "lb"
-      },
-      "offerIds": [],
-      "retailerItemId": "93567418",
-      "checkedAt": "2026-12-10T21:24:51Z",
-      "substituteNote": "Farmer Focus Organic Boneless Skinless Chicken Breast"
     },
     "RIO-PCI-605208": {
       "match": "SUBSTITUTE_SIMILAR",
