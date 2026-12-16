@@ -6,7 +6,7 @@
     "number": 686,
     "timeZone": "America/Chicago"
   },
-  "generatedAt": "2026-12-16T18:01:07Z",
+  "generatedAt": "2026-12-16T18:23:12Z",
   "withheld": false,
   "offers": {
     "696680944": {
@@ -15309,6 +15309,13 @@
       "retailerItemId": "91113073",
       "checkedAt": "2026-12-16T00:26:25Z"
     },
+    "RIO-PCI-638505": {
+      "match": "EXACT",
+      "priceCents": 299,
+      "offerIds": [],
+      "retailerItemId": "94759210",
+      "checkedAt": "2026-12-16T18:22:15Z"
+    },
     "RIO-PCI-638637": {
       "match": "EXACT",
       "priceCents": 449,
@@ -16252,6 +16259,18 @@
       "retailerItemId": "12965295",
       "checkedAt": "2026-12-15T02:18:36Z",
       "substituteNote": "Dr Pepper Soda, 2 liters (2.1 qt)"
+    },
+    "RIO-PCI-221096": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": null,
+      "perUnit": {
+        "cents": 259,
+        "per": "lb"
+      },
+      "offerIds": [],
+      "retailerItemId": "86676070",
+      "checkedAt": "2026-12-16T02:05:26Z",
+      "substituteNote": "Fresh All Natural Boneless & Skinless Chicken Breast Value Pack"
     },
     "RIO-PCI-513026": {
       "match": "SUBSTITUTE_SIMILAR",
