@@ -6,7 +6,7 @@
     "number": 686,
     "timeZone": "America/Chicago"
   },
-  "generatedAt": "2026-12-16T03:14:05Z",
+  "generatedAt": "2026-12-16T03:30:08Z",
   "withheld": false,
   "offers": {
     "696680944": {
@@ -10950,6 +10950,13 @@
       "retailerItemId": "90043206",
       "checkedAt": "2026-12-15T16:18:25Z"
     },
+    "RIO-PCI-550944": {
+      "match": "EXACT",
+      "priceCents": 569,
+      "offerIds": [],
+      "retailerItemId": "89668740",
+      "checkedAt": "2026-12-16T03:29:24Z"
+    },
     "RIO-PCI-550945": {
       "match": "EXACT",
       "priceCents": 569,
@@ -16139,6 +16146,14 @@
       "retailerItemId": "12935361",
       "checkedAt": "2026-12-15T21:02:24Z",
       "substituteNote": "Ragu Old World Style Old World Style Traditional Pasta, 45 oz"
+    },
+    "RIO-PCI-513605": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 569,
+      "offerIds": [],
+      "retailerItemId": "89668740",
+      "checkedAt": "2026-12-16T03:29:24Z",
+      "substituteNote": "Oreo Thins Chocolate Sandwich Cookies, 11.78 oz"
     },
     "RIO-PCI-523657": {
       "match": "SUBSTITUTE_SIMILAR",
