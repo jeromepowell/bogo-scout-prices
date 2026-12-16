@@ -6,7 +6,7 @@
     "number": 1299,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-16T06:02:10Z",
+  "generatedAt": "2026-12-16T06:19:08Z",
   "withheld": false,
   "offers": {
     "696680944": {
@@ -15429,6 +15429,18 @@
       "checkedAt": "2026-12-15T05:42:36Z",
       "substituteNote": "Coca-Cola Cola, 6 - 16.9 fl oz"
     },
+    "RIO-PCI-101299": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": null,
+      "perUnit": {
+        "cents": 529,
+        "per": "lb"
+      },
+      "offerIds": [],
+      "retailerItemId": "53659622",
+      "checkedAt": "2026-12-16T06:18:35Z",
+      "substituteNote": "Perdue Chicken Breast Tenderloins Antibiotic Free"
+    },
     "RIO-PCI-101313": {
       "match": "SUBSTITUTE_SIMILAR",
       "priceCents": null,
@@ -15581,6 +15593,18 @@
       "checkedAt": "2026-12-15T19:22:33Z",
       "substituteNote": "Pop Secret Movie Theater Butter Microwave Popcorn, 12 - 3.2 oz"
     },
+    "RIO-PCI-106776": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": null,
+      "perUnit": {
+        "cents": 529,
+        "per": "lb"
+      },
+      "offerIds": [],
+      "retailerItemId": "53659622",
+      "checkedAt": "2026-12-16T06:18:35Z",
+      "substituteNote": "Perdue Chicken Breast Tenderloins Antibiotic Free"
+    },
     "RIO-PCI-108008": {
       "match": "SUBSTITUTE_SIMILAR",
       "priceCents": 389,
@@ -15716,6 +15740,30 @@
       "retailerItemId": "86676070",
       "checkedAt": "2026-12-16T00:09:31Z",
       "substituteNote": "Fresh All Natural Boneless & Skinless Chicken Breast Value Pack"
+    },
+    "RIO-PCI-119979": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": null,
+      "perUnit": {
+        "cents": 399,
+        "per": "lb"
+      },
+      "offerIds": [],
+      "retailerItemId": "53659628",
+      "checkedAt": "2026-12-16T06:18:35Z",
+      "substituteNote": "Perdue Chicken Wings Antibiotic Free"
+    },
+    "RIO-PCI-120220": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": null,
+      "perUnit": {
+        "cents": 399,
+        "per": "lb"
+      },
+      "offerIds": [],
+      "retailerItemId": "53659628",
+      "checkedAt": "2026-12-16T06:18:35Z",
+      "substituteNote": "Perdue Chicken Wings Antibiotic Free"
     },
     "RIO-PCI-120640": {
       "match": "SUBSTITUTE_SIMILAR",
