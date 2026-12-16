@@ -6,7 +6,7 @@
     "number": 815,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-16T14:01:07Z",
+  "generatedAt": "2026-12-16T14:23:07Z",
   "withheld": false,
   "offers": {
     "696680944": {
@@ -17514,6 +17514,18 @@
       "retailerItemId": "12955138",
       "checkedAt": "2026-12-15T00:55:02Z",
       "substituteNote": "Kraft American Cheese Slices, 24 ct"
+    },
+    "RIO-PCI-118608": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": null,
+      "perUnit": {
+        "cents": 399,
+        "per": "lb"
+      },
+      "offerIds": [],
+      "retailerItemId": "53659627",
+      "checkedAt": "2026-12-16T04:20:15Z",
+      "substituteNote": "Perdue Boneless & Skinless Antibiotic Free Chicken Thigh Filets"
     },
     "RIO-PCI-119037": {
       "match": "SUBSTITUTE_SIMILAR",
