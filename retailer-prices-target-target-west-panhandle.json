@@ -6,7 +6,7 @@
     "number": 686,
     "timeZone": "America/Chicago"
   },
-  "generatedAt": "2026-12-16T12:33:10Z",
+  "generatedAt": "2026-12-16T12:55:08Z",
   "withheld": false,
   "offers": {
     "696680944": {
@@ -15705,6 +15705,18 @@
       "retailerItemId": "53659622",
       "checkedAt": "2026-12-16T06:52:15Z",
       "substituteNote": "Perdue Chicken Breast Tenderloins Antibiotic Free"
+    },
+    "RIO-PCI-101305": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": null,
+      "perUnit": {
+        "cents": 399,
+        "per": "lb"
+      },
+      "offerIds": [],
+      "retailerItemId": "53659628",
+      "checkedAt": "2026-12-16T02:05:26Z",
+      "substituteNote": "Perdue Chicken Wings Antibiotic Free"
     },
     "RIO-PCI-101350": {
       "match": "SUBSTITUTE_SIMILAR",
