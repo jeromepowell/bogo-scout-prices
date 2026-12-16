@@ -1,6 +1,6 @@
 {
   "schema": "walmart-store-map/1",
-  "generatedAt": "2026-12-16T20:15:03Z",
+  "generatedAt": "2026-12-16T21:20:00Z",
   "regions": {
     "region-1349": {
       "reference": "1349",
@@ -6297,9 +6297,9 @@
       "regionSource": "nearest"
     },
     "1746": {
-      "walmart": "1222",
-      "walmartName": "Pensacola Pensacola Blvd",
-      "miles": 6.4,
+      "walmart": "4357",
+      "walmartName": "Pensacola Mobile Hwy",
+      "miles": 5.7,
       "position": "page",
       "region": "region-1349",
       "regionSource": "nearest"
@@ -8550,6 +8550,12 @@
       "name": "Naples Airport Pulling Rd N",
       "address": "5010 Airport Pulling Rd N",
       "city": "Naples",
+      "region": "region-1349"
+    },
+    "4357": {
+      "name": "Pensacola Mobile Hwy",
+      "address": "6670 Mobile Highway",
+      "city": "Pensacola",
       "region": "region-1349"
     },
     "4368": {
@@ -47466,6 +47472,10 @@
         11.8
       ],
       [
+        "4357",
+        11.8
+      ],
+      [
         "1222",
         13.3
       ],
@@ -48746,6 +48756,10 @@
       [
         "1222",
         10.1
+      ],
+      [
+        "4357",
+        13.9
       ],
       [
         "2533",
@@ -50832,6 +50846,10 @@
         10.3
       ],
       [
+        "4357",
+        13.1
+      ],
+      [
         "5623",
         15.7
       ],
@@ -51740,6 +51758,10 @@
         5.1
       ],
       [
+        "4357",
+        5.6
+      ],
+      [
         "3785",
         6.6
       ],
@@ -51782,6 +51804,10 @@
         2.9
       ],
       [
+        "4357",
+        6.2
+      ],
+      [
         "990",
         8.0
       ],
@@ -51811,6 +51837,10 @@
       ]
     ],
     "1318": [
+      [
+        "4357",
+        1.4
+      ],
       [
         "3785",
         4.6
@@ -53000,6 +53030,10 @@
       [
         "1222",
         2.5
+      ],
+      [
+        "4357",
+        4.0
       ],
       [
         "1224",
@@ -59800,6 +59834,10 @@
         5.1
       ],
       [
+        "4357",
+        7.2
+      ],
+      [
         "1222",
         8.2
       ],
@@ -60554,6 +60592,10 @@
       [
         "1222",
         15.8
+      ],
+      [
+        "4357",
+        15.9
       ],
       [
         "3484",
@@ -61950,6 +61992,10 @@
       [
         "1224",
         9.9
+      ],
+      [
+        "4357",
+        13.6
       ],
       [
         "3785",
@@ -67222,6 +67268,10 @@
     ],
     "1746": [
       [
+        "4357",
+        5.7
+      ],
+      [
         "1222",
         6.4
       ],
@@ -69446,6 +69496,10 @@
       [
         "4582",
         18.8
+      ],
+      [
+        "4357",
+        19.1
       ]
     ],
     "1808": [
@@ -71829,6 +71883,10 @@
       [
         "3785",
         4.0
+      ],
+      [
+        "4357",
+        5.5
       ],
       [
         "1222",
@@ -74439,11 +74497,6 @@
       "nearestMember": "1081",
       "milesToMember": 122.3
     },
-    "1222": {
-      "publixStores": 2,
-      "nearestMember": "1081",
-      "milesToMember": 298.5
-    },
     "1224": {
       "publixStores": 2,
       "nearestMember": "1081",
@@ -74564,6 +74617,11 @@
       "nearestMember": "1960",
       "milesToMember": 39.8
     },
+    "1222": {
+      "publixStores": 1,
+      "nearestMember": "1081",
+      "milesToMember": 298.5
+    },
     "1408": {
       "publixStores": 1,
       "nearestMember": "1081",
@@ -74618,6 +74676,11 @@
       "publixStores": 1,
       "nearestMember": "705",
       "milesToMember": 34.5
+    },
+    "4357": {
+      "publixStores": 1,
+      "nearestMember": "1081",
+      "milesToMember": 300.0
     },
     "4582": {
       "publixStores": 1,
