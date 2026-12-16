@@ -6,7 +6,7 @@
     "number": 686,
     "timeZone": "America/Chicago"
   },
-  "generatedAt": "2026-12-16T06:36:08Z",
+  "generatedAt": "2026-12-16T07:13:16Z",
   "withheld": false,
   "offers": {
     "696680944": {
@@ -5600,6 +5600,13 @@
       "offerIds": [],
       "retailerItemId": "15389403",
       "checkedAt": "2026-12-16T02:05:26Z"
+    },
+    "RIO-PCI-139096": {
+      "match": "EXACT",
+      "priceCents": 1269,
+      "offerIds": [],
+      "retailerItemId": "15389407",
+      "checkedAt": "2026-12-16T06:52:15Z"
     },
     "RIO-PCI-139561": {
       "match": "EXACT",
@@ -15652,6 +15659,18 @@
       "checkedAt": "2026-12-15T06:33:25Z",
       "substituteNote": "Coca-Cola Cola, 6 - 16.9 fl oz"
     },
+    "RIO-PCI-101299": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": null,
+      "perUnit": {
+        "cents": 529,
+        "per": "lb"
+      },
+      "offerIds": [],
+      "retailerItemId": "53659622",
+      "checkedAt": "2026-12-16T06:52:15Z",
+      "substituteNote": "Perdue Chicken Breast Tenderloins Antibiotic Free"
+    },
     "RIO-PCI-101350": {
       "match": "SUBSTITUTE_SIMILAR",
       "priceCents": 329,
@@ -15815,6 +15834,18 @@
       "retailerItemId": "15835719",
       "checkedAt": "2026-12-15T21:53:23Z",
       "substituteNote": "Pop Secret Movie Theater Butter Microwave Popcorn, 12 - 3.2 oz"
+    },
+    "RIO-PCI-106776": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": null,
+      "perUnit": {
+        "cents": 529,
+        "per": "lb"
+      },
+      "offerIds": [],
+      "retailerItemId": "53659622",
+      "checkedAt": "2026-12-16T06:52:15Z",
+      "substituteNote": "Perdue Chicken Breast Tenderloins Antibiotic Free"
     },
     "RIO-PCI-108008": {
       "match": "SUBSTITUTE_SIMILAR",
