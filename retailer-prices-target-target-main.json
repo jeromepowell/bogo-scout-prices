@@ -6,7 +6,7 @@
     "number": 1299,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-18T22:20:11Z",
+  "generatedAt": "2026-12-18T22:42:10Z",
   "withheld": false,
   "offers": {
     "696680944": {
@@ -584,6 +584,13 @@
       "offerIds": [],
       "retailerItemId": "13028013",
       "checkedAt": "2026-12-16T00:42:34Z"
+    },
+    "RIO-PCI-101691": {
+      "match": "EXACT",
+      "priceCents": 349,
+      "offerIds": [],
+      "retailerItemId": "12946470",
+      "checkedAt": "2026-12-18T22:41:18Z"
     },
     "RIO-PCI-101698": {
       "match": "EXACT",
@@ -4297,6 +4304,13 @@
       "offerIds": [],
       "retailerItemId": "11191925",
       "checkedAt": "2026-12-15T17:57:34Z"
+    },
+    "RIO-PCI-121328": {
+      "match": "EXACT",
+      "priceCents": 549,
+      "offerIds": [],
+      "retailerItemId": "49159664",
+      "checkedAt": "2026-12-18T22:41:18Z"
     },
     "RIO-PCI-121372": {
       "match": "EXACT",
@@ -11880,6 +11894,13 @@
       "retailerItemId": "79482267",
       "checkedAt": "2026-12-15T17:06:36Z"
     },
+    "RIO-PCI-573514": {
+      "match": "EXACT",
+      "priceCents": 319,
+      "offerIds": [],
+      "retailerItemId": "79761030",
+      "checkedAt": "2026-12-18T22:41:18Z"
+    },
     "RIO-PCI-574039": {
       "match": "EXACT",
       "priceCents": 499,
@@ -13205,6 +13226,13 @@
       "offerIds": [],
       "retailerItemId": "87689369",
       "checkedAt": "2026-12-15T20:45:36Z"
+    },
+    "RIO-PCI-606567": {
+      "match": "EXACT",
+      "priceCents": 659,
+      "offerIds": [],
+      "retailerItemId": "92269035",
+      "checkedAt": "2026-12-18T22:41:18Z"
     },
     "RIO-PCI-606838": {
       "match": "EXACT",
@@ -16566,6 +16594,14 @@
       "retailerItemId": "12935468",
       "checkedAt": "2026-12-15T21:19:57Z",
       "substituteNote": "Ragu Alfredo Classic Alfredo Sauce, 16 oz"
+    },
+    "RIO-PCI-556813": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 389,
+      "offerIds": [],
+      "retailerItemId": "54556309",
+      "checkedAt": "2026-12-18T22:41:18Z",
+      "substituteNote": "Sweet Kale Chopped Salad Kit - 12oz - Good & Gather"
     },
     "RIO-PCI-579607": {
       "match": "SUBSTITUTE_SIMILAR",
