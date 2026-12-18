@@ -6,7 +6,7 @@
     "number": 686,
     "timeZone": "America/Chicago"
   },
-  "generatedAt": "2026-12-18T07:21:11Z",
+  "generatedAt": "2026-12-18T07:43:11Z",
   "withheld": false,
   "offers": {
     "696680944": {
@@ -886,6 +886,13 @@
       "offerIds": [],
       "retailerItemId": "47111273",
       "checkedAt": "2026-12-15T08:48:24Z"
+    },
+    "RIO-PCI-101924": {
+      "match": "EXACT",
+      "priceCents": 219,
+      "offerIds": [],
+      "retailerItemId": "14767641",
+      "checkedAt": "2026-12-18T07:42:17Z"
     },
     "RIO-PCI-101932": {
       "match": "EXACT",
@@ -4911,6 +4918,13 @@
       "retailerItemId": "12943432",
       "checkedAt": "2026-12-15T14:04:23Z"
     },
+    "RIO-PCI-127765": {
+      "match": "EXACT",
+      "priceCents": 419,
+      "offerIds": [],
+      "retailerItemId": "12856530",
+      "checkedAt": "2026-12-18T07:42:17Z"
+    },
     "RIO-PCI-127791": {
       "match": "EXACT",
       "priceCents": 649,
@@ -5152,6 +5166,13 @@
       "offerIds": [],
       "retailerItemId": "14708727",
       "checkedAt": "2026-12-15T15:11:25Z"
+    },
+    "RIO-PCI-130889": {
+      "match": "EXACT",
+      "priceCents": 399,
+      "offerIds": [],
+      "retailerItemId": "12856592",
+      "checkedAt": "2026-12-18T07:42:17Z"
     },
     "RIO-PCI-131014": {
       "match": "EXACT",
@@ -5735,6 +5756,13 @@
       "offerIds": [],
       "retailerItemId": "14773733",
       "checkedAt": "2026-12-15T01:45:32Z"
+    },
+    "RIO-PCI-140154": {
+      "match": "EXACT",
+      "priceCents": 469,
+      "offerIds": [],
+      "retailerItemId": "14773742",
+      "checkedAt": "2026-12-18T07:42:17Z"
     },
     "RIO-PCI-140716": {
       "match": "EXACT",
@@ -12519,6 +12547,13 @@
       "offerIds": [],
       "retailerItemId": "1010891645",
       "checkedAt": "2026-12-15T17:23:23Z"
+    },
+    "RIO-PCI-586910": {
+      "match": "EXACT",
+      "priceCents": 479,
+      "offerIds": [],
+      "retailerItemId": "52825286",
+      "checkedAt": "2026-12-18T07:42:17Z"
     },
     "RIO-PCI-586913": {
       "match": "EXACT",
