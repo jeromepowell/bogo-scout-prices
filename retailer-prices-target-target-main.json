@@ -6,7 +6,7 @@
     "number": 1299,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-18T12:50:05Z",
+  "generatedAt": "2026-12-18T13:12:07Z",
   "withheld": false,
   "offers": {
     "696680944": {
@@ -16485,6 +16485,14 @@
       "retailerItemId": "12935468",
       "checkedAt": "2026-12-15T21:19:57Z",
       "substituteNote": "Ragu Alfredo Classic Alfredo Sauce, 16 oz"
+    },
+    "RIO-PCI-579607": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 249,
+      "offerIds": [],
+      "retailerItemId": "13053936",
+      "checkedAt": "2026-12-15T05:08:54Z",
+      "substituteNote": "Pringles Potato Crisps Chips Original, Lunch Snacks, 5.2 oz"
     },
     "RIO-PCI-590801": {
       "match": "SUBSTITUTE_SIMILAR",

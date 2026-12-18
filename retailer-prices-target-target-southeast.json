@@ -6,7 +6,7 @@
     "number": 815,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-18T12:50:06Z",
+  "generatedAt": "2026-12-18T13:12:08Z",
   "withheld": false,
   "offers": {
     "696680944": {
@@ -18364,6 +18364,14 @@
       "retailerItemId": "12935346",
       "checkedAt": "2026-12-16T01:31:14Z",
       "substituteNote": "Ragu Chunky Chunky Tomato Garlic and Onion Pasta Sauce, 45 oz"
+    },
+    "RIO-PCI-579607": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 249,
+      "offerIds": [],
+      "retailerItemId": "13053936",
+      "checkedAt": "2026-12-15T06:16:18Z",
+      "substituteNote": "Pringles Potato Crisps Chips Original, Lunch Snacks, 5.2 oz"
     },
     "RIO-PCI-590801": {
       "match": "SUBSTITUTE_SIMILAR",
