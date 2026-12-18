@@ -6,7 +6,7 @@
     "number": 815,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-18T23:04:13Z",
+  "generatedAt": "2026-12-18T23:26:15Z",
   "withheld": false,
   "offers": {
     "696680944": {
@@ -696,6 +696,13 @@
       "offerIds": [],
       "retailerItemId": "13028013",
       "checkedAt": "2026-12-15T08:14:16Z"
+    },
+    "RIO-PCI-101691": {
+      "match": "EXACT",
+      "priceCents": 339,
+      "offerIds": [],
+      "retailerItemId": "12946470",
+      "checkedAt": "2026-12-18T23:25:18Z"
     },
     "RIO-PCI-101698": {
       "match": "EXACT",
@@ -12021,6 +12028,13 @@
       "retailerItemId": "51592392",
       "checkedAt": "2026-12-16T01:15:15Z"
     },
+    "RIO-PCI-538169": {
+      "match": "EXACT",
+      "priceCents": 519,
+      "offerIds": [],
+      "retailerItemId": "52125035",
+      "checkedAt": "2026-12-18T23:25:18Z"
+    },
     "RIO-PCI-538199": {
       "match": "EXACT",
       "priceCents": 1199,
@@ -12596,6 +12610,13 @@
       "offerIds": [],
       "retailerItemId": "53040922",
       "checkedAt": "2026-12-15T19:05:15Z"
+    },
+    "RIO-PCI-553759": {
+      "match": "EXACT",
+      "priceCents": 499,
+      "offerIds": [],
+      "retailerItemId": "53279419",
+      "checkedAt": "2026-12-18T23:25:18Z"
     },
     "RIO-PCI-553837": {
       "match": "EXACT",
@@ -14728,6 +14749,20 @@
       "offerIds": [],
       "retailerItemId": "89057467",
       "checkedAt": "2026-12-16T00:58:15Z"
+    },
+    "RIO-PCI-606370": {
+      "match": "EXACT",
+      "priceCents": 729,
+      "offerIds": [],
+      "retailerItemId": "87886608",
+      "checkedAt": "2026-12-18T23:25:18Z"
+    },
+    "RIO-PCI-606567": {
+      "match": "EXACT",
+      "priceCents": 659,
+      "offerIds": [],
+      "retailerItemId": "92269035",
+      "checkedAt": "2026-12-18T23:25:18Z"
     },
     "RIO-PCI-606838": {
       "match": "EXACT",
@@ -18510,6 +18545,14 @@
       "checkedAt": "2026-12-16T01:31:14Z",
       "substituteNote": "Ragu Chunky Chunky Tomato Garlic and Onion Pasta Sauce, 45 oz"
     },
+    "RIO-PCI-556813": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 389,
+      "offerIds": [],
+      "retailerItemId": "54556309",
+      "checkedAt": "2026-12-18T23:25:18Z",
+      "substituteNote": "Sweet Kale Chopped Salad Kit - 12oz - Good & Gather"
+    },
     "RIO-PCI-579607": {
       "match": "SUBSTITUTE_SIMILAR",
       "priceCents": 249,
@@ -18586,13 +18629,6 @@
       "offerIds": [],
       "retailerItemId": "12935526",
       "checkedAt": "2026-11-28T17:18:44Z"
-    },
-    "target-12946470": {
-      "match": "EXACT",
-      "priceCents": 339,
-      "offerIds": [],
-      "retailerItemId": "12946470",
-      "checkedAt": "2026-12-18T21:14:28Z"
     },
     "target-12954617": {
       "match": "EXACT",
@@ -19252,13 +19288,6 @@
       "retailerItemId": "51302161",
       "checkedAt": "2026-12-04T01:05:12Z"
     },
-    "target-52125035": {
-      "match": "EXACT",
-      "priceCents": 519,
-      "offerIds": [],
-      "retailerItemId": "52125035",
-      "checkedAt": "2026-12-18T22:41:29Z"
-    },
     "target-52199480": {
       "match": "EXACT",
       "priceCents": 289,
@@ -19349,13 +19378,6 @@
       "offerIds": [],
       "retailerItemId": "53063650",
       "checkedAt": "2026-11-27T11:47:04Z"
-    },
-    "target-53279419": {
-      "match": "EXACT",
-      "priceCents": 499,
-      "offerIds": [],
-      "retailerItemId": "53279419",
-      "checkedAt": "2026-12-18T21:57:57Z"
     },
     "target-53281137": {
       "match": "EXACT",
@@ -20057,13 +20079,6 @@
       "retailerItemId": "92213635",
       "checkedAt": "2026-11-27T22:29:58Z"
     },
-    "target-92269035": {
-      "match": "EXACT",
-      "priceCents": 659,
-      "offerIds": [],
-      "retailerItemId": "92269035",
-      "checkedAt": "2026-12-18T22:19:28Z"
-    },
     "target-92789130": {
       "match": "EXACT",
       "priceCents": 529,
@@ -20372,12 +20387,33 @@
       "retailerItemId": "95268780",
       "checkedAt": "2026-11-27T17:56:48Z"
     },
-    "target-87886608": {
+    "target-14039626": {
       "match": "EXACT",
-      "priceCents": 729,
+      "priceCents": 999,
       "offerIds": [],
-      "retailerItemId": "87886608",
-      "checkedAt": "2026-12-18T23:04:00Z"
+      "retailerItemId": "14039626",
+      "checkedAt": "2026-12-18T23:26:04Z"
+    },
+    "target-14039624": {
+      "match": "EXACT",
+      "priceCents": 1699,
+      "offerIds": [],
+      "retailerItemId": "14039624",
+      "checkedAt": "2026-12-18T23:26:04Z"
+    },
+    "target-16872645": {
+      "match": "EXACT",
+      "priceCents": 2599,
+      "offerIds": [],
+      "retailerItemId": "16872645",
+      "checkedAt": "2026-12-18T23:26:04Z"
+    },
+    "target-75666675": {
+      "match": "EXACT",
+      "priceCents": 3149,
+      "offerIds": [],
+      "retailerItemId": "75666675",
+      "checkedAt": "2026-12-18T23:26:04Z"
     },
     "target-95004957": {
       "match": "EXACT",
