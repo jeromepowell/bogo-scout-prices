@@ -6,7 +6,7 @@
     "number": 686,
     "timeZone": "America/Chicago"
   },
-  "generatedAt": "2026-12-18T19:47:10Z",
+  "generatedAt": "2026-12-18T20:09:14Z",
   "withheld": false,
   "offers": {
     "696680944": {
@@ -1247,6 +1247,13 @@
       "offerIds": [],
       "retailerItemId": "13217521",
       "checkedAt": "2026-12-15T07:57:23Z"
+    },
+    "RIO-PCI-102646": {
+      "match": "EXACT",
+      "priceCents": 479,
+      "offerIds": [],
+      "retailerItemId": "13573121",
+      "checkedAt": "2026-12-18T20:08:28Z"
     },
     "RIO-PCI-102651": {
       "match": "EXACT",
@@ -3544,6 +3551,15 @@
       "offerIds": [],
       "retailerItemId": "12959516",
       "checkedAt": "2026-12-15T07:40:23Z"
+    },
+    "RIO-PCI-112715": {
+      "match": "EXACT",
+      "priceCents": 499,
+      "offerIds": [
+        "696680944"
+      ],
+      "retailerItemId": "13291467",
+      "checkedAt": "2026-12-18T20:08:28Z"
     },
     "RIO-PCI-112738": {
       "match": "EXACT",
@@ -11854,6 +11870,13 @@
       "retailerItemId": "47104451",
       "checkedAt": "2026-12-15T12:24:24Z"
     },
+    "RIO-PCI-564742": {
+      "match": "EXACT",
+      "priceCents": 319,
+      "offerIds": [],
+      "retailerItemId": "53319595",
+      "checkedAt": "2026-12-18T20:08:28Z"
+    },
     "RIO-PCI-564764": {
       "match": "EXACT",
       "priceCents": 429,
@@ -16873,6 +16896,14 @@
       "retailerItemId": "52255814",
       "checkedAt": "2026-12-15T05:42:25Z",
       "substituteNote": "Rao's Homemade Marinara Sauce, NET WT 32oz (2lbs) 907g"
+    },
+    "RIO-PCI-599716": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 389,
+      "offerIds": [],
+      "retailerItemId": "54560287",
+      "checkedAt": "2026-12-18T20:08:28Z",
+      "substituteNote": "Chopped Caesar Salad Kit - 11.15oz - Good & Gather"
     },
     "RIO-PCI-603827": {
       "match": "SUBSTITUTE_SIMILAR",
