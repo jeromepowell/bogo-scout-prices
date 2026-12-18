@@ -6,7 +6,7 @@
     "number": 1299,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-18T02:57:07Z",
+  "generatedAt": "2026-12-18T03:19:04Z",
   "withheld": false,
   "offers": {
     "696680944": {
@@ -15847,6 +15847,18 @@
       "checkedAt": "2026-12-15T00:54:54Z",
       "substituteNote": "Kraft American Cheese Slices, 24 ct"
     },
+    "RIO-PCI-114148": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": null,
+      "perUnit": {
+        "cents": 199,
+        "per": "lb"
+      },
+      "offerIds": [],
+      "retailerItemId": "53659615",
+      "checkedAt": "2026-12-16T00:09:31Z",
+      "substituteNote": "Perdue Antibiotic Free Chicken Drumsticks"
+    },
     "RIO-PCI-118608": {
       "match": "SUBSTITUTE_SIMILAR",
       "priceCents": null,
@@ -16086,6 +16098,14 @@
       "retailerItemId": "14940709",
       "checkedAt": "2026-12-15T10:44:37Z",
       "substituteNote": "Haagen-Dazs Haagen Dazs Dulce de Leche Ice Cream, 14 fl oz"
+    },
+    "RIO-PCI-156348": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 529,
+      "offerIds": [],
+      "retailerItemId": "15835719",
+      "checkedAt": "2026-12-15T19:22:33Z",
+      "substituteNote": "Pop Secret Movie Theater Butter Microwave Popcorn, 12 - 3.2 oz"
     },
     "RIO-PCI-159639": {
       "match": "SUBSTITUTE_SIMILAR",
