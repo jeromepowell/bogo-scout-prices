@@ -6,7 +6,7 @@
     "number": 1299,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-18T08:05:14Z",
+  "generatedAt": "2026-12-18T08:27:05Z",
   "withheld": false,
   "offers": {
     "696680944": {
@@ -15879,6 +15879,14 @@
       "retailerItemId": "47110386",
       "checkedAt": "2026-12-15T01:11:15Z",
       "substituteNote": "Crystal Hot Sauce, Louisiana's Pure, 12 fl oz (355 ml)"
+    },
+    "RIO-PCI-102423": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 519,
+      "offerIds": [],
+      "retailerItemId": "13386254",
+      "checkedAt": "2026-12-15T07:57:33Z",
+      "substituteNote": "Lea & Perrins The Original Worcestershire Sauce, 10 fl oz"
     },
     "RIO-PCI-102472": {
       "match": "SUBSTITUTE_SIMILAR",

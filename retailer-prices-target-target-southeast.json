@@ -6,7 +6,7 @@
     "number": 815,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-18T08:05:15Z",
+  "generatedAt": "2026-12-18T08:27:06Z",
   "withheld": false,
   "offers": {
     "696680944": {
@@ -2574,6 +2574,13 @@
       "offerIds": [],
       "retailerItemId": "13015071",
       "checkedAt": "2026-12-15T05:59:15Z"
+    },
+    "RIO-PCI-104356": {
+      "match": "EXACT",
+      "priceCents": 369,
+      "offerIds": [],
+      "retailerItemId": "14770255",
+      "checkedAt": "2026-12-18T08:26:17Z"
     },
     "RIO-PCI-104357": {
       "match": "EXACT",
@@ -6053,6 +6060,13 @@
       "retailerItemId": "14871904",
       "checkedAt": "2026-12-16T12:54:15Z"
     },
+    "RIO-PCI-132415": {
+      "match": "EXACT",
+      "priceCents": 139,
+      "offerIds": [],
+      "retailerItemId": "13580398",
+      "checkedAt": "2026-12-18T08:26:17Z"
+    },
     "RIO-PCI-132436": {
       "match": "EXACT",
       "priceCents": 439,
@@ -6534,6 +6548,13 @@
       "offerIds": [],
       "retailerItemId": "14773733",
       "checkedAt": "2026-12-15T01:45:23Z"
+    },
+    "RIO-PCI-140154": {
+      "match": "EXACT",
+      "priceCents": 469,
+      "offerIds": [],
+      "retailerItemId": "14773742",
+      "checkedAt": "2026-12-18T08:26:17Z"
     },
     "RIO-PCI-140539": {
       "match": "EXACT",
@@ -7290,6 +7311,13 @@
       "offerIds": [],
       "retailerItemId": "14933681",
       "checkedAt": "2026-12-15T11:17:14Z"
+    },
+    "RIO-PCI-147277": {
+      "match": "EXACT",
+      "priceCents": 559,
+      "offerIds": [],
+      "retailerItemId": "23974823",
+      "checkedAt": "2026-12-18T08:26:17Z"
     },
     "RIO-PCI-147387": {
       "match": "EXACT",
@@ -13659,6 +13687,13 @@
       "retailerItemId": "1010891645",
       "checkedAt": "2026-12-15T18:48:14Z"
     },
+    "RIO-PCI-586910": {
+      "match": "EXACT",
+      "priceCents": 479,
+      "offerIds": [],
+      "retailerItemId": "52825286",
+      "checkedAt": "2026-12-18T08:26:17Z"
+    },
     "RIO-PCI-586913": {
       "match": "EXACT",
       "priceCents": 479,
@@ -17699,6 +17734,14 @@
       "checkedAt": "2026-12-15T01:28:25Z",
       "substituteNote": "Crystal Hot Sauce, Louisiana's Pure, 12 fl oz (355 ml)"
     },
+    "RIO-PCI-102423": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 519,
+      "offerIds": [],
+      "retailerItemId": "13386254",
+      "checkedAt": "2026-12-15T10:10:14Z",
+      "substituteNote": "Lea & Perrins The Original Worcestershire Sauce, 10 fl oz"
+    },
     "RIO-PCI-102472": {
       "match": "SUBSTITUTE_SIMILAR",
       "priceCents": 299,
@@ -18538,13 +18581,6 @@
       "retailerItemId": "13518270",
       "checkedAt": "2026-12-18T00:01:04Z"
     },
-    "target-13580398": {
-      "match": "EXACT",
-      "priceCents": 139,
-      "offerIds": [],
-      "retailerItemId": "13580398",
-      "checkedAt": "2026-12-18T07:42:25Z"
-    },
     "target-13674213": {
       "match": "EXACT",
       "priceCents": 239,
@@ -18670,20 +18706,6 @@
       "offerIds": [],
       "retailerItemId": "14769058",
       "checkedAt": "2026-11-28T17:18:44Z"
-    },
-    "target-14770255": {
-      "match": "EXACT",
-      "priceCents": 369,
-      "offerIds": [],
-      "retailerItemId": "14770255",
-      "checkedAt": "2026-12-18T07:42:56Z"
-    },
-    "target-14773742": {
-      "match": "EXACT",
-      "priceCents": 469,
-      "offerIds": [],
-      "retailerItemId": "14773742",
-      "checkedAt": "2026-12-18T06:59:05Z"
     },
     "target-14777409": {
       "match": "EXACT",
@@ -19041,13 +19063,6 @@
       "offerIds": [],
       "retailerItemId": "52636152",
       "checkedAt": "2026-12-04T00:17:11Z"
-    },
-    "target-52825286": {
-      "match": "EXACT",
-      "priceCents": 479,
-      "offerIds": [],
-      "retailerItemId": "52825286",
-      "checkedAt": "2026-12-18T07:20:49Z"
     },
     "target-52923658": {
       "match": "EXACT",
@@ -20063,13 +20078,6 @@
       "offerIds": [],
       "retailerItemId": "95268780",
       "checkedAt": "2026-11-27T17:56:48Z"
-    },
-    "target-23974823": {
-      "match": "EXACT",
-      "priceCents": 559,
-      "offerIds": [],
-      "retailerItemId": "23974823",
-      "checkedAt": "2026-12-18T08:04:41Z"
     },
     "target-14770489": {
       "match": "EXACT",
