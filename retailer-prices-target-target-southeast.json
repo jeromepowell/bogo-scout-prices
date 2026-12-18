@@ -6,7 +6,7 @@
     "number": 815,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-18T15:02:11Z",
+  "generatedAt": "2026-12-18T15:24:07Z",
   "withheld": false,
   "offers": {
     "696680944": {
@@ -19141,6 +19141,13 @@
       "retailerItemId": "52252137",
       "checkedAt": "2026-12-09T14:20:31Z"
     },
+    "target-52409883": {
+      "match": "EXACT",
+      "priceCents": 699,
+      "offerIds": [],
+      "retailerItemId": "52409883",
+      "checkedAt": "2026-12-18T15:01:39Z"
+    },
     "target-52446195": {
       "match": "EXACT",
       "priceCents": 439,
@@ -19308,6 +19315,13 @@
       "offerIds": [],
       "retailerItemId": "78100614",
       "checkedAt": "2026-12-02T11:53:18Z"
+    },
+    "target-78603885": {
+      "match": "EXACT",
+      "priceCents": 2499,
+      "offerIds": [],
+      "retailerItemId": "78603885",
+      "checkedAt": "2026-12-18T15:01:39Z"
     },
     "target-78612172": {
       "match": "EXACT",
@@ -19749,6 +19763,13 @@
       "offerIds": [],
       "retailerItemId": "89816032",
       "checkedAt": "2026-12-05T21:54:30Z"
+    },
+    "target-89981816": {
+      "match": "EXACT",
+      "priceCents": 2699,
+      "offerIds": [],
+      "retailerItemId": "89981816",
+      "checkedAt": "2026-12-18T15:01:39Z"
     },
     "target-90075388": {
       "match": "EXACT",
@@ -20198,26 +20219,12 @@
       "retailerItemId": "95268780",
       "checkedAt": "2026-11-27T17:56:48Z"
     },
-    "target-78603885": {
+    "target-81425006": {
       "match": "EXACT",
-      "priceCents": 2499,
+      "priceCents": 599,
       "offerIds": [],
-      "retailerItemId": "78603885",
-      "checkedAt": "2026-12-18T15:01:39Z"
-    },
-    "target-52409883": {
-      "match": "EXACT",
-      "priceCents": 699,
-      "offerIds": [],
-      "retailerItemId": "52409883",
-      "checkedAt": "2026-12-18T15:01:39Z"
-    },
-    "target-89981816": {
-      "match": "EXACT",
-      "priceCents": 2699,
-      "offerIds": [],
-      "retailerItemId": "89981816",
-      "checkedAt": "2026-12-18T15:01:39Z"
+      "retailerItemId": "81425006",
+      "checkedAt": "2026-12-18T15:23:34Z"
     },
     "target-95004957": {
       "match": "EXACT",
