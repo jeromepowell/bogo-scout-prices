@@ -6,7 +6,7 @@
     "number": 1299,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-19T00:54:08Z",
+  "generatedAt": "2026-12-19T01:16:14Z",
   "withheld": false,
   "offers": {
     "696680944": {
@@ -1815,6 +1815,13 @@
       "offerIds": [],
       "retailerItemId": "14056736",
       "checkedAt": "2026-12-16T01:48:32Z"
+    },
+    "RIO-PCI-103489": {
+      "match": "EXACT",
+      "priceCents": 399,
+      "offerIds": [],
+      "retailerItemId": "13145695",
+      "checkedAt": "2026-12-19T01:15:18Z"
     },
     "RIO-PCI-103505": {
       "match": "EXACT",
@@ -4079,12 +4086,26 @@
       "retailerItemId": "14721832",
       "checkedAt": "2026-12-15T20:28:36Z"
     },
+    "RIO-PCI-116393": {
+      "match": "EXACT",
+      "priceCents": 1699,
+      "offerIds": [],
+      "retailerItemId": "14039624",
+      "checkedAt": "2026-12-19T01:15:18Z"
+    },
     "RIO-PCI-116408": {
       "match": "EXACT",
       "priceCents": 1059,
       "offerIds": [],
       "retailerItemId": "50700191",
       "checkedAt": "2026-12-15T20:45:36Z"
+    },
+    "RIO-PCI-116410": {
+      "match": "EXACT",
+      "priceCents": 999,
+      "offerIds": [],
+      "retailerItemId": "14039626",
+      "checkedAt": "2026-12-19T01:15:18Z"
     },
     "RIO-PCI-116437": {
       "match": "EXACT",
@@ -6425,6 +6446,13 @@
       "retailerItemId": "12921319",
       "checkedAt": "2026-12-15T08:31:34Z"
     },
+    "RIO-PCI-146745": {
+      "match": "EXACT",
+      "priceCents": 729,
+      "offerIds": [],
+      "retailerItemId": "12992351",
+      "checkedAt": "2026-12-19T01:15:18Z"
+    },
     "RIO-PCI-146754": {
       "match": "EXACT",
       "priceCents": 379,
@@ -8220,6 +8248,13 @@
       "offerIds": [],
       "retailerItemId": "14776131",
       "checkedAt": "2026-12-15T19:39:32Z"
+    },
+    "RIO-PCI-159236": {
+      "match": "EXACT",
+      "priceCents": 339,
+      "offerIds": [],
+      "retailerItemId": "12953995",
+      "checkedAt": "2026-12-19T01:15:18Z"
     },
     "RIO-PCI-159283": {
       "match": "EXACT",
@@ -10764,6 +10799,13 @@
       "retailerItemId": "51592392",
       "checkedAt": "2026-12-15T20:45:36Z"
     },
+    "RIO-PCI-538169": {
+      "match": "EXACT",
+      "priceCents": 519,
+      "offerIds": [],
+      "retailerItemId": "52125035",
+      "checkedAt": "2026-12-19T01:15:18Z"
+    },
     "RIO-PCI-538199": {
       "match": "EXACT",
       "priceCents": 1199,
@@ -12395,6 +12437,13 @@
       "retailerItemId": "78638431",
       "checkedAt": "2026-12-15T11:34:32Z"
     },
+    "RIO-PCI-584250": {
+      "match": "EXACT",
+      "priceCents": 2599,
+      "offerIds": [],
+      "retailerItemId": "16872645",
+      "checkedAt": "2026-12-19T01:15:18Z"
+    },
     "RIO-PCI-584270": {
       "match": "EXACT",
       "priceCents": 299,
@@ -13226,6 +13275,13 @@
       "offerIds": [],
       "retailerItemId": "87689369",
       "checkedAt": "2026-12-15T20:45:36Z"
+    },
+    "RIO-PCI-606370": {
+      "match": "EXACT",
+      "priceCents": 729,
+      "offerIds": [],
+      "retailerItemId": "87886608",
+      "checkedAt": "2026-12-19T01:15:18Z"
     },
     "RIO-PCI-606567": {
       "match": "EXACT",
@@ -16578,6 +16634,14 @@
       "retailerItemId": "15033581",
       "checkedAt": "2026-12-15T06:16:38Z",
       "substituteNote": "Canada Dry Ginger Ale, 6-Pack, 6 - 16.9 fl oz"
+    },
+    "RIO-PCI-527532": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 399,
+      "offerIds": [],
+      "retailerItemId": "13145695",
+      "checkedAt": "2026-12-19T01:15:18Z",
+      "substituteNote": "Pam Olive Oil Cooking Spray, 5 oz (141 g)"
     },
     "RIO-PCI-528701": {
       "match": "SUBSTITUTE_SIMILAR",
