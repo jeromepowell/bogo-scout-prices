@@ -6,7 +6,7 @@
     "number": 815,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-19T20:12:19Z",
+  "generatedAt": "2026-12-19T20:42:51Z",
   "withheld": false,
   "offers": {
     "696680944": {
@@ -9202,6 +9202,13 @@
       "retailerItemId": "14936365",
       "checkedAt": "2026-12-15T04:17:15Z"
     },
+    "RIO-PCI-157851": {
+      "match": "EXACT",
+      "priceCents": 219,
+      "offerIds": [],
+      "retailerItemId": "13518821",
+      "checkedAt": "2026-12-19T20:42:39Z"
+    },
     "RIO-PCI-157883": {
       "match": "EXACT",
       "priceCents": 139,
@@ -13285,6 +13292,13 @@
       "offerIds": [],
       "retailerItemId": "79344003",
       "checkedAt": "2026-12-15T01:11:26Z"
+    },
+    "RIO-PCI-567221": {
+      "match": "EXACT",
+      "priceCents": 599,
+      "offerIds": [],
+      "retailerItemId": "81406357",
+      "checkedAt": "2026-12-19T20:42:39Z"
     },
     "RIO-PCI-567229": {
       "match": "EXACT",
@@ -18361,6 +18375,14 @@
       "checkedAt": "2026-12-16T01:31:14Z",
       "substituteNote": "Ragu Chunky Chunky Garden Combination Vegetable Pasta, 45 oz"
     },
+    "RIO-PCI-102372": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 419,
+      "offerIds": [],
+      "retailerItemId": "89921898",
+      "checkedAt": "2026-12-19T20:42:39Z",
+      "substituteNote": "Squeeze Mayonnaise - 20 fl oz - Market Pantry"
+    },
     "RIO-PCI-102380": {
       "match": "SUBSTITUTE_SIMILAR",
       "priceCents": 229,
@@ -19336,13 +19358,6 @@
       "retailerItemId": "13518270",
       "checkedAt": "2026-12-18T00:01:04Z"
     },
-    "target-13518821": {
-      "match": "EXACT",
-      "priceCents": 219,
-      "offerIds": [],
-      "retailerItemId": "13518821",
-      "checkedAt": "2026-12-19T18:50:49Z"
-    },
     "target-13674213": {
       "match": "EXACT",
       "priceCents": 239,
@@ -20014,13 +20029,6 @@
       "offerIds": [],
       "retailerItemId": "80859172",
       "checkedAt": "2026-11-27T16:51:55Z"
-    },
-    "target-81406357": {
-      "match": "EXACT",
-      "priceCents": 599,
-      "offerIds": [],
-      "retailerItemId": "81406357",
-      "checkedAt": "2026-12-19T18:28:19Z"
     },
     "target-81506816": {
       "match": "EXACT",

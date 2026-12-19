@@ -6,7 +6,7 @@
     "number": 686,
     "timeZone": "America/Chicago"
   },
-  "generatedAt": "2026-12-19T20:12:20Z",
+  "generatedAt": "2026-12-19T20:42:52Z",
   "withheld": false,
   "offers": {
     "696680944": {
@@ -3949,6 +3949,13 @@
       "retailerItemId": "13198309",
       "checkedAt": "2026-12-16T02:22:24Z"
     },
+    "RIO-PCI-113804": {
+      "match": "EXACT",
+      "priceCents": 319,
+      "offerIds": [],
+      "retailerItemId": "14909505",
+      "checkedAt": "2026-12-19T20:42:19Z"
+    },
     "RIO-PCI-113891": {
       "match": "EXACT",
       "priceCents": 439,
@@ -6951,6 +6958,14 @@
       "retailerItemId": "13327379",
       "checkedAt": "2026-12-15T16:50:24Z"
     },
+    "RIO-PCI-149082": {
+      "match": "EXACT",
+      "priceCents": 1599,
+      "wasCents": 1699,
+      "offerIds": [],
+      "retailerItemId": "13635705",
+      "checkedAt": "2026-12-19T20:42:19Z"
+    },
     "RIO-PCI-149092": {
       "match": "EXACT",
       "priceCents": 469,
@@ -9810,6 +9825,13 @@
       "retailerItemId": "14695729",
       "checkedAt": "2026-12-15T19:39:23Z"
     },
+    "RIO-PCI-188789": {
+      "match": "EXACT",
+      "priceCents": 349,
+      "offerIds": [],
+      "retailerItemId": "16978093",
+      "checkedAt": "2026-12-19T20:42:19Z"
+    },
     "RIO-PCI-189146": {
       "match": "EXACT",
       "priceCents": 399,
@@ -12159,6 +12181,13 @@
       "offerIds": [],
       "retailerItemId": "79344003",
       "checkedAt": "2026-12-15T01:11:35Z"
+    },
+    "RIO-PCI-567221": {
+      "match": "EXACT",
+      "priceCents": 599,
+      "offerIds": [],
+      "retailerItemId": "81406357",
+      "checkedAt": "2026-12-19T20:42:19Z"
     },
     "RIO-PCI-567229": {
       "match": "EXACT",
@@ -16692,6 +16721,14 @@
       "retailerItemId": "14896639",
       "checkedAt": "2026-12-15T21:53:23Z",
       "substituteNote": "Ragu Chunky Chunky Garden Combination Vegetable Pasta, 45 oz"
+    },
+    "RIO-PCI-102372": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 449,
+      "offerIds": [],
+      "retailerItemId": "89921898",
+      "checkedAt": "2026-12-19T20:42:19Z",
+      "substituteNote": "Squeeze Mayonnaise - 20 fl oz - Market Pantry"
     },
     "RIO-PCI-102380": {
       "match": "SUBSTITUTE_SIMILAR",
