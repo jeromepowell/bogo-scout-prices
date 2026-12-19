@@ -6,7 +6,7 @@
     "number": 815,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-19T03:27:05Z",
+  "generatedAt": "2026-12-19T03:49:08Z",
   "withheld": false,
   "offers": {
     "696680944": {
@@ -18576,6 +18576,14 @@
       "checkedAt": "2026-12-15T12:08:14Z",
       "substituteNote": "Land O Lakes Butter, 1 lb"
     },
+    "RIO-PCI-172432": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 339,
+      "offerIds": [],
+      "retailerItemId": "12953995",
+      "checkedAt": "2026-12-19T01:15:29Z",
+      "substituteNote": "Crystal Light Peach Iced Tea Artificially Flavored, 6 ct"
+    },
     "RIO-PCI-176162": {
       "match": "SUBSTITUTE_SIMILAR",
       "priceCents": 419,
@@ -20524,6 +20532,13 @@
       "offerIds": [],
       "retailerItemId": "95268780",
       "checkedAt": "2026-11-27T17:56:48Z"
+    },
+    "target-52023539": {
+      "match": "EXACT",
+      "priceCents": 589,
+      "offerIds": [],
+      "retailerItemId": "52023539",
+      "checkedAt": "2026-12-19T03:48:49Z"
     },
     "target-95004957": {
       "match": "EXACT",

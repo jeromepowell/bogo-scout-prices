@@ -6,7 +6,7 @@
     "number": 1299,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-19T03:27:04Z",
+  "generatedAt": "2026-12-19T03:49:07Z",
   "withheld": false,
   "offers": {
     "696680944": {
@@ -16597,6 +16597,14 @@
       "retailerItemId": "79359681",
       "checkedAt": "2026-12-15T20:28:36Z",
       "substituteNote": "Petite Diced Tomatoes - 14.5oz - Good & Gather"
+    },
+    "RIO-PCI-172432": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 339,
+      "offerIds": [],
+      "retailerItemId": "12953995",
+      "checkedAt": "2026-12-19T01:15:18Z",
+      "substituteNote": "Crystal Light Peach Iced Tea Artificially Flavored, 6 ct"
     },
     "RIO-PCI-176162": {
       "match": "SUBSTITUTE_SIMILAR",
