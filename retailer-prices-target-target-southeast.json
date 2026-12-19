@@ -6,7 +6,7 @@
     "number": 815,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-19T03:05:08Z",
+  "generatedAt": "2026-12-19T03:27:05Z",
   "withheld": false,
   "offers": {
     "696680944": {
@@ -1817,12 +1817,26 @@
       "retailerItemId": "13016105",
       "checkedAt": "2026-12-15T19:56:15Z"
     },
+    "RIO-PCI-103135": {
+      "match": "EXACT",
+      "priceCents": 399,
+      "offerIds": [],
+      "retailerItemId": "90268535",
+      "checkedAt": "2026-12-19T03:26:17Z"
+    },
     "RIO-PCI-103147": {
       "match": "EXACT",
       "priceCents": 179,
       "offerIds": [],
       "retailerItemId": "12984311",
       "checkedAt": "2026-12-15T01:11:26Z"
+    },
+    "RIO-PCI-103166": {
+      "match": "EXACT",
+      "priceCents": 399,
+      "offerIds": [],
+      "retailerItemId": "90268534",
+      "checkedAt": "2026-12-19T03:26:17Z"
     },
     "RIO-PCI-103168": {
       "match": "EXACT",
@@ -10453,6 +10467,13 @@
       "retailerItemId": "14729218",
       "checkedAt": "2026-12-15T16:18:14Z"
     },
+    "RIO-PCI-178082": {
+      "match": "EXACT",
+      "priceCents": 659,
+      "offerIds": [],
+      "retailerItemId": "14750319",
+      "checkedAt": "2026-12-19T03:26:17Z"
+    },
     "RIO-PCI-178097": {
       "match": "EXACT",
       "priceCents": 404,
@@ -15608,6 +15629,13 @@
       "retailerItemId": "92071160",
       "checkedAt": "2026-12-15T18:14:14Z"
     },
+    "RIO-PCI-619188": {
+      "match": "EXACT",
+      "priceCents": 299,
+      "offerIds": [],
+      "retailerItemId": "92071163",
+      "checkedAt": "2026-12-19T03:26:17Z"
+    },
     "RIO-PCI-619418": {
       "match": "EXACT",
       "priceCents": 289,
@@ -18224,6 +18252,22 @@
       "checkedAt": "2026-12-15T11:34:15Z",
       "substituteNote": "Breakstone's 4% Milkfat Min Small Curd Cottage Cheese, 24 oz"
     },
+    "RIO-PCI-113461": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 199,
+      "offerIds": [],
+      "retailerItemId": "54337105",
+      "checkedAt": "2026-12-19T03:26:17Z",
+      "substituteNote": "Shredded Sharp Cheddar Cheese - 8oz - Good & Gather"
+    },
+    "RIO-PCI-113556": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 199,
+      "offerIds": [],
+      "retailerItemId": "54337105",
+      "checkedAt": "2026-12-19T03:26:17Z",
+      "substituteNote": "Shredded Sharp Cheddar Cheese - 8oz - Good & Gather"
+    },
     "RIO-PCI-113665": {
       "match": "SUBSTITUTE_SIMILAR",
       "priceCents": 499,
@@ -18467,6 +18511,14 @@
       "retailerItemId": "12989436",
       "checkedAt": "2026-12-15T21:19:14Z",
       "substituteNote": "7-Up Zero Sugar Lime Lemon Soda, 12 - 12 fl oz"
+    },
+    "RIO-PCI-147090": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 199,
+      "offerIds": [],
+      "retailerItemId": "54337106",
+      "checkedAt": "2026-12-19T03:26:17Z",
+      "substituteNote": "Finely Shredded Parmesan Cheese - 6oz - Good & Gather"
     },
     "RIO-PCI-148029": {
       "match": "SUBSTITUTE_SIMILAR",
@@ -19051,13 +19103,6 @@
       "offerIds": [],
       "retailerItemId": "14750045",
       "checkedAt": "2026-11-26T09:31:56Z"
-    },
-    "target-14750319": {
-      "match": "EXACT",
-      "priceCents": 659,
-      "offerIds": [],
-      "retailerItemId": "14750319",
-      "checkedAt": "2026-12-19T01:58:35Z"
     },
     "target-14767766": {
       "match": "EXACT",
@@ -20081,20 +20126,6 @@
       "retailerItemId": "90267260",
       "checkedAt": "2026-11-28T05:46:08Z"
     },
-    "target-90268534": {
-      "match": "EXACT",
-      "priceCents": 399,
-      "offerIds": [],
-      "retailerItemId": "90268534",
-      "checkedAt": "2026-12-19T02:42:48Z"
-    },
-    "target-90268535": {
-      "match": "EXACT",
-      "priceCents": 399,
-      "offerIds": [],
-      "retailerItemId": "90268535",
-      "checkedAt": "2026-12-19T02:42:48Z"
-    },
     "target-90468442": {
       "match": "EXACT",
       "priceCents": 719,
@@ -20493,13 +20524,6 @@
       "offerIds": [],
       "retailerItemId": "95268780",
       "checkedAt": "2026-11-27T17:56:48Z"
-    },
-    "target-92071163": {
-      "match": "EXACT",
-      "priceCents": 299,
-      "offerIds": [],
-      "retailerItemId": "92071163",
-      "checkedAt": "2026-12-19T03:04:36Z"
     },
     "target-95004957": {
       "match": "EXACT",
