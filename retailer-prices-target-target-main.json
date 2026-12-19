@@ -6,7 +6,7 @@
     "number": 1299,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-19T15:55:11Z",
+  "generatedAt": "2026-12-19T16:17:07Z",
   "withheld": false,
   "offers": {
     "696680944": {
@@ -16849,6 +16849,14 @@
       "retailerItemId": "89668740",
       "checkedAt": "2026-12-15T03:43:35Z",
       "substituteNote": "Oreo Thins Chocolate Sandwich Cookies, 11.78 oz"
+    },
+    "RIO-PCI-519446": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 649,
+      "offerIds": [],
+      "retailerItemId": "15389494",
+      "checkedAt": "2026-12-15T15:11:36Z",
+      "substituteNote": "Litehouse Litehouse Dressings and Dips Dressing, 592 ml"
     },
     "RIO-PCI-523657": {
       "match": "SUBSTITUTE_SIMILAR",
