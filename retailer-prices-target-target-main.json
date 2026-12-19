@@ -6,7 +6,7 @@
     "number": 1299,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-19T17:01:07Z",
+  "generatedAt": "2026-12-19T17:23:09Z",
   "withheld": false,
   "offers": {
     "696680944": {
@@ -2213,6 +2213,13 @@
       "offerIds": [],
       "retailerItemId": "13052005",
       "checkedAt": "2026-12-15T05:08:54Z"
+    },
+    "RIO-PCI-104225": {
+      "match": "EXACT",
+      "priceCents": 369,
+      "offerIds": [],
+      "retailerItemId": "15041133",
+      "checkedAt": "2026-12-19T17:22:18Z"
     },
     "RIO-PCI-104254": {
       "match": "EXACT",
@@ -6336,6 +6343,13 @@
       "retailerItemId": "13005399",
       "checkedAt": "2026-12-15T18:48:33Z"
     },
+    "RIO-PCI-145891": {
+      "match": "EXACT",
+      "priceCents": 619,
+      "offerIds": [],
+      "retailerItemId": "92270383",
+      "checkedAt": "2026-12-19T17:22:18Z"
+    },
     "RIO-PCI-145898": {
       "match": "EXACT",
       "priceCents": 299,
@@ -7393,6 +7407,13 @@
       "retailerItemId": "14767743",
       "checkedAt": "2026-12-16T01:48:32Z"
     },
+    "RIO-PCI-152132": {
+      "match": "EXACT",
+      "priceCents": 269,
+      "offerIds": [],
+      "retailerItemId": "15078352",
+      "checkedAt": "2026-12-19T17:22:18Z"
+    },
     "RIO-PCI-152173": {
       "match": "EXACT",
       "priceCents": 619,
@@ -8025,6 +8046,13 @@
       "offerIds": [],
       "retailerItemId": "13325984",
       "checkedAt": "2026-12-15T07:40:33Z"
+    },
+    "RIO-PCI-156376": {
+      "match": "EXACT",
+      "priceCents": 269,
+      "offerIds": [],
+      "retailerItemId": "15078351",
+      "checkedAt": "2026-12-19T17:22:18Z"
     },
     "RIO-PCI-156387": {
       "match": "EXACT",
@@ -9801,6 +9829,13 @@
       "offerIds": [],
       "retailerItemId": "47104721",
       "checkedAt": "2026-12-15T03:09:14Z"
+    },
+    "RIO-PCI-505534": {
+      "match": "EXACT",
+      "priceCents": 189,
+      "offerIds": [],
+      "retailerItemId": "53417634",
+      "checkedAt": "2026-12-19T17:22:18Z"
     },
     "RIO-PCI-506589": {
       "match": "EXACT",
@@ -12813,6 +12848,13 @@
       "offerIds": [],
       "retailerItemId": "75668376",
       "checkedAt": "2026-12-15T20:12:35Z"
+    },
+    "RIO-PCI-591653": {
+      "match": "EXACT",
+      "priceCents": 899,
+      "offerIds": [],
+      "retailerItemId": "81885477",
+      "checkedAt": "2026-12-19T17:22:18Z"
     },
     "RIO-PCI-591786": {
       "match": "EXACT",
@@ -16489,6 +16531,14 @@
       "retailerItemId": "54337105",
       "checkedAt": "2026-12-19T02:20:18Z",
       "substituteNote": "Shredded Sharp Cheddar Cheese - 8oz - Good & Gather"
+    },
+    "RIO-PCI-113482": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 199,
+      "offerIds": [],
+      "retailerItemId": "54340519",
+      "checkedAt": "2026-12-19T17:22:18Z",
+      "substituteNote": "Sharp Cheddar Cheese - 8oz - Good & Gather"
     },
     "RIO-PCI-113556": {
       "match": "SUBSTITUTE_SIMILAR",
