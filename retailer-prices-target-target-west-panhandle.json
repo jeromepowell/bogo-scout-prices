@@ -6,7 +6,7 @@
     "number": 686,
     "timeZone": "America/Chicago"
   },
-  "generatedAt": "2026-12-19T06:45:09Z",
+  "generatedAt": "2026-12-19T07:07:13Z",
   "withheld": false,
   "offers": {
     "696680944": {
@@ -5614,6 +5614,13 @@
       "retailerItemId": "47022733",
       "checkedAt": "2026-12-15T23:52:24Z"
     },
+    "RIO-PCI-135301": {
+      "match": "EXACT",
+      "priceCents": 1129,
+      "offerIds": [],
+      "retailerItemId": "95072263",
+      "checkedAt": "2026-12-19T07:06:18Z"
+    },
     "RIO-PCI-135463": {
       "match": "EXACT",
       "priceCents": 299,
@@ -7735,6 +7742,13 @@
       "offerIds": [],
       "retailerItemId": "95116873",
       "checkedAt": "2026-12-15T10:27:24Z"
+    },
+    "RIO-PCI-154449": {
+      "match": "EXACT",
+      "priceCents": 969,
+      "offerIds": [],
+      "retailerItemId": "13404028",
+      "checkedAt": "2026-12-19T07:06:18Z"
     },
     "RIO-PCI-154495": {
       "match": "EXACT",
@@ -12841,6 +12855,15 @@
       "retailerItemId": "81451258",
       "checkedAt": "2026-12-15T15:44:25Z"
     },
+    "RIO-PCI-587645": {
+      "match": "EXACT",
+      "priceCents": 549,
+      "wasCents": 579,
+      "saleUntil": "2026-12-20T06:00:00Z",
+      "offerIds": [],
+      "retailerItemId": "82430606",
+      "checkedAt": "2026-12-19T07:06:18Z"
+    },
     "RIO-PCI-587958": {
       "match": "EXACT",
       "priceCents": 879,
@@ -15135,6 +15158,13 @@
       "retailerItemId": "51487867",
       "checkedAt": "2026-12-15T17:57:23Z"
     },
+    "RIO-PCI-629377": {
+      "match": "EXACT",
+      "priceCents": 369,
+      "offerIds": [],
+      "retailerItemId": "86696033",
+      "checkedAt": "2026-12-19T07:06:18Z"
+    },
     "RIO-PCI-629420": {
       "match": "EXACT",
       "priceCents": 469,
@@ -17057,6 +17087,14 @@
       "retailerItemId": "12935346",
       "checkedAt": "2026-12-15T21:36:24Z",
       "substituteNote": "Ragu Chunky Chunky Tomato Garlic and Onion Pasta Sauce, 45 oz"
+    },
+    "RIO-PCI-556812": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 389,
+      "offerIds": [],
+      "retailerItemId": "94279339",
+      "checkedAt": "2026-12-19T07:06:18Z",
+      "substituteNote": "Mediterranean Crunch Chopped Salad Kit - 11oz - Good & Gather"
     },
     "RIO-PCI-556813": {
       "match": "SUBSTITUTE_SIMILAR",
