@@ -1,6 +1,6 @@
 {
   "schema": "walmart-store-map/1",
-  "generatedAt": "2026-12-19T00:38:58Z",
+  "generatedAt": "2026-12-19T14:37:19Z",
   "regions": {
     "region-1349": {
       "reference": "1349",
@@ -4529,9 +4529,9 @@
       "regionSource": "nearest"
     },
     "1317": {
-      "walmart": "1224",
-      "walmartName": "Pensacola Creighton Rd",
-      "miles": 2.8,
+      "walmart": "5771",
+      "walmartName": "Pensacola E 9 Mile Rd",
+      "miles": 0.6,
       "position": "page",
       "region": "region-1349",
       "regionSource": "nearest"
@@ -8988,6 +8988,12 @@
       "name": "Tampa W Kennedy Blvd",
       "address": "1601 W Kennedy Blvd",
       "city": "Tampa",
+      "region": "region-1349"
+    },
+    "5771": {
+      "name": "Pensacola E 9 Mile Rd",
+      "address": "1525 E Nine Mile Rd",
+      "city": "Pensacola",
       "region": "region-1349"
     },
     "5772": {
@@ -49096,6 +49102,10 @@
         11.8
       ],
       [
+        "5771",
+        12.5
+      ],
+      [
         "1222",
         13.3
       ],
@@ -50452,6 +50462,10 @@
       [
         "2983",
         3.7
+      ],
+      [
+        "5771",
+        8.0
       ],
       [
         "1224",
@@ -52644,6 +52658,10 @@
       [
         "1224",
         18.6
+      ],
+      [
+        "5771",
+        18.7
       ]
     ],
     "1297": [
@@ -53566,6 +53584,10 @@
         2.2
       ],
       [
+        "5771",
+        4.2
+      ],
+      [
         "1222",
         5.1
       ],
@@ -53607,6 +53629,10 @@
       ]
     ],
     "1317": [
+      [
+        "5771",
+        0.6
+      ],
       [
         "1224",
         2.8
@@ -53660,6 +53686,10 @@
       [
         "1222",
         4.9
+      ],
+      [
+        "5771",
+        6.3
       ],
       [
         "1224",
@@ -54918,6 +54948,10 @@
       [
         "4357",
         4.0
+      ],
+      [
+        "5771",
+        4.8
       ],
       [
         "1224",
@@ -62130,6 +62164,10 @@
         7.2
       ],
       [
+        "5771",
+        7.6
+      ],
+      [
         "1222",
         8.2
       ],
@@ -62884,6 +62922,10 @@
       [
         "3439",
         13.9
+      ],
+      [
+        "5771",
+        14.2
       ],
       [
         "2983",
@@ -64336,6 +64378,10 @@
       [
         "2983",
         7.4
+      ],
+      [
+        "5771",
+        8.1
       ],
       [
         "1222",
@@ -69828,6 +69874,10 @@
         6.4
       ],
       [
+        "5771",
+        8.7
+      ],
+      [
         "3785",
         11.2
       ],
@@ -72139,6 +72189,10 @@
       ],
       [
         "1224",
+        13.2
+      ],
+      [
+        "5771",
         13.2
       ],
       [
@@ -74727,6 +74781,10 @@
       [
         "5623",
         10.9
+      ],
+      [
+        "5771",
+        11.0
       ],
       [
         "1224",
@@ -77434,11 +77492,6 @@
       "nearestMember": "1081",
       "milesToMember": 122.3
     },
-    "1224": {
-      "publixStores": 2,
-      "nearestMember": "1081",
-      "milesToMember": 293.5
-    },
     "1362": {
       "publixStores": 2,
       "nearestMember": "1081",
@@ -77559,6 +77612,11 @@
       "nearestMember": "1081",
       "milesToMember": 298.5
     },
+    "1224": {
+      "publixStores": 1,
+      "nearestMember": "1081",
+      "milesToMember": 293.5
+    },
     "1408": {
       "publixStores": 1,
       "nearestMember": "1081",
@@ -77623,6 +77681,11 @@
       "publixStores": 1,
       "nearestMember": "1081",
       "milesToMember": 276.0
+    },
+    "5771": {
+      "publixStores": 1,
+      "nearestMember": "1081",
+      "milesToMember": 296.2
     },
     "5820": {
       "publixStores": 1,
