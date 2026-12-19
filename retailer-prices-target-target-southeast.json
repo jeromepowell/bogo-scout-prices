@@ -6,7 +6,7 @@
     "number": 815,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-19T07:29:11Z",
+  "generatedAt": "2026-12-19T07:51:12Z",
   "withheld": false,
   "offers": {
     "696680944": {
@@ -6371,6 +6371,13 @@
       "retailerItemId": "47022733",
       "checkedAt": "2026-12-15T09:54:15Z"
     },
+    "RIO-PCI-135301": {
+      "match": "EXACT",
+      "priceCents": 1129,
+      "offerIds": [],
+      "retailerItemId": "95072263",
+      "checkedAt": "2026-12-19T07:50:18Z"
+    },
     "RIO-PCI-135463": {
       "match": "EXACT",
       "priceCents": 299,
@@ -8555,6 +8562,13 @@
       "offerIds": [],
       "retailerItemId": "95116873",
       "checkedAt": "2026-12-15T11:17:14Z"
+    },
+    "RIO-PCI-154449": {
+      "match": "EXACT",
+      "priceCents": 969,
+      "offerIds": [],
+      "retailerItemId": "13404028",
+      "checkedAt": "2026-12-19T07:50:18Z"
     },
     "RIO-PCI-154495": {
       "match": "EXACT",
@@ -13394,6 +13408,13 @@
       "retailerItemId": "54612563",
       "checkedAt": "2026-12-15T01:11:26Z"
     },
+    "RIO-PCI-575960": {
+      "match": "EXACT",
+      "priceCents": 649,
+      "offerIds": [],
+      "retailerItemId": "15389495",
+      "checkedAt": "2026-12-19T07:50:18Z"
+    },
     "RIO-PCI-575977": {
       "match": "EXACT",
       "priceCents": 889,
@@ -13993,6 +14014,15 @@
       "offerIds": [],
       "retailerItemId": "81451258",
       "checkedAt": "2026-12-15T16:50:14Z"
+    },
+    "RIO-PCI-587645": {
+      "match": "EXACT",
+      "priceCents": 549,
+      "wasCents": 579,
+      "saleUntil": "2026-12-20T05:00:00Z",
+      "offerIds": [],
+      "retailerItemId": "82430606",
+      "checkedAt": "2026-12-19T07:50:18Z"
     },
     "RIO-PCI-587958": {
       "match": "EXACT",
@@ -18723,6 +18753,14 @@
       "checkedAt": "2026-12-15T10:10:14Z",
       "substituteNote": "Harmless Harvest Organic Coconut Water, 16 fl oz (473 ml)"
     },
+    "RIO-PCI-556812": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 389,
+      "offerIds": [],
+      "retailerItemId": "94279339",
+      "checkedAt": "2026-12-19T07:50:18Z",
+      "substituteNote": "Mediterranean Crunch Chopped Salad Kit - 11oz - Good & Gather"
+    },
     "RIO-PCI-556813": {
       "match": "SUBSTITUTE_SIMILAR",
       "priceCents": 389,
@@ -19026,13 +19064,6 @@
       "retailerItemId": "13398113",
       "checkedAt": "2026-11-27T12:35:35Z"
     },
-    "target-13404028": {
-      "match": "EXACT",
-      "priceCents": 969,
-      "offerIds": [],
-      "retailerItemId": "13404028",
-      "checkedAt": "2026-12-19T05:39:08Z"
-    },
     "target-13404206": {
       "match": "EXACT",
       "priceCents": 499,
@@ -19291,13 +19322,6 @@
       "offerIds": [],
       "retailerItemId": "15145138",
       "checkedAt": "2026-11-27T17:40:17Z"
-    },
-    "target-15389495": {
-      "match": "EXACT",
-      "priceCents": 649,
-      "offerIds": [],
-      "retailerItemId": "15389495",
-      "checkedAt": "2026-12-19T07:28:58Z"
     },
     "target-15409173": {
       "match": "EXACT",
@@ -19886,13 +19910,6 @@
       "offerIds": [],
       "retailerItemId": "82427680",
       "checkedAt": "2026-11-24T22:04:15Z"
-    },
-    "target-82430606": {
-      "match": "EXACT",
-      "priceCents": 579,
-      "offerIds": [],
-      "retailerItemId": "82430606",
-      "checkedAt": "2026-12-19T06:00:53Z"
     },
     "target-82696295": {
       "match": "EXACT",
@@ -20586,13 +20603,6 @@
       "offerIds": [],
       "retailerItemId": "94998505",
       "checkedAt": "2026-11-25T04:32:34Z"
-    },
-    "target-95072263": {
-      "match": "EXACT",
-      "priceCents": 1129,
-      "offerIds": [],
-      "retailerItemId": "95072263",
-      "checkedAt": "2026-12-19T06:44:57Z"
     },
     "target-95268355": {
       "match": "EXACT",
