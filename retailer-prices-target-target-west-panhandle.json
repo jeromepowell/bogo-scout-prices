@@ -17383,6 +17383,13 @@
       "retailerItemId": "79359666",
       "checkedAt": "2026-12-10T21:24:51Z",
       "substituteNote": "Tomato Paste - 6oz - Good & Gather"
+    },
+    "RIO-PCI-552721": {
+      "match": "EXACT",
+      "priceCents": 389,
+      "offerIds": [],
+      "retailerItemId": "13651996",
+      "checkedAt": "2026-12-19T06:59:24Z"
     }
   }
 }
