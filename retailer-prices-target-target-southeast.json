@@ -6,7 +6,7 @@
     "number": 815,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-19T17:45:08Z",
+  "generatedAt": "2026-12-19T18:07:07Z",
   "withheld": false,
   "offers": {
     "696680944": {
@@ -4456,6 +4456,13 @@
       "retailerItemId": "13198309",
       "checkedAt": "2026-12-16T04:37:15Z"
     },
+    "RIO-PCI-113804": {
+      "match": "EXACT",
+      "priceCents": 319,
+      "offerIds": [],
+      "retailerItemId": "14909505",
+      "checkedAt": "2026-12-19T18:06:18Z"
+    },
     "RIO-PCI-113942": {
       "match": "EXACT",
       "priceCents": 379,
@@ -7265,6 +7272,13 @@
       "retailerItemId": "13005399",
       "checkedAt": "2026-12-15T22:44:14Z"
     },
+    "RIO-PCI-145891": {
+      "match": "EXACT",
+      "priceCents": 619,
+      "offerIds": [],
+      "retailerItemId": "92270383",
+      "checkedAt": "2026-12-19T18:06:18Z"
+    },
     "RIO-PCI-145898": {
       "match": "EXACT",
       "priceCents": 299,
@@ -7749,6 +7763,14 @@
       "offerIds": [],
       "retailerItemId": "13327379",
       "checkedAt": "2026-12-15T18:14:14Z"
+    },
+    "RIO-PCI-149082": {
+      "match": "EXACT",
+      "priceCents": 1599,
+      "wasCents": 1699,
+      "offerIds": [],
+      "retailerItemId": "13635705",
+      "checkedAt": "2026-12-19T18:06:18Z"
     },
     "RIO-PCI-149092": {
       "match": "EXACT",
@@ -10758,6 +10780,13 @@
       "offerIds": [],
       "retailerItemId": "14695729",
       "checkedAt": "2026-12-15T21:36:15Z"
+    },
+    "RIO-PCI-188789": {
+      "match": "EXACT",
+      "priceCents": 369,
+      "offerIds": [],
+      "retailerItemId": "16978093",
+      "checkedAt": "2026-12-19T18:06:18Z"
     },
     "RIO-PCI-189146": {
       "match": "EXACT",
@@ -14310,6 +14339,13 @@
       "offerIds": [],
       "retailerItemId": "75668376",
       "checkedAt": "2026-12-16T00:26:15Z"
+    },
+    "RIO-PCI-591653": {
+      "match": "EXACT",
+      "priceCents": 859,
+      "offerIds": [],
+      "retailerItemId": "81885477",
+      "checkedAt": "2026-12-19T18:06:18Z"
     },
     "RIO-PCI-591690": {
       "match": "EXACT",
@@ -18521,6 +18557,14 @@
       "checkedAt": "2026-12-19T03:26:17Z",
       "substituteNote": "Shredded Sharp Cheddar Cheese - 8oz - Good & Gather"
     },
+    "RIO-PCI-113482": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 199,
+      "offerIds": [],
+      "retailerItemId": "54340519",
+      "checkedAt": "2026-12-19T18:06:18Z",
+      "substituteNote": "Sharp Cheddar Cheese - 8oz - Good & Gather"
+    },
     "RIO-PCI-113556": {
       "match": "SUBSTITUTE_SIMILAR",
       "priceCents": 199,
@@ -19292,13 +19336,6 @@
       "retailerItemId": "13518270",
       "checkedAt": "2026-12-18T00:01:04Z"
     },
-    "target-13635705": {
-      "match": "EXACT",
-      "priceCents": 1699,
-      "offerIds": [],
-      "retailerItemId": "13635705",
-      "checkedAt": "2026-12-19T17:44:19Z"
-    },
     "target-13674213": {
       "match": "EXACT",
       "priceCents": 239,
@@ -19473,13 +19510,6 @@
       "offerIds": [],
       "retailerItemId": "14896131",
       "checkedAt": "2026-12-03T01:03:53Z"
-    },
-    "target-14909505": {
-      "match": "EXACT",
-      "priceCents": 319,
-      "offerIds": [],
-      "retailerItemId": "14909505",
-      "checkedAt": "2026-12-19T17:22:28Z"
     },
     "target-14936346": {
       "match": "EXACT",
@@ -20090,13 +20120,6 @@
       "retailerItemId": "81880222",
       "checkedAt": "2026-11-24T22:04:15Z"
     },
-    "target-81885477": {
-      "match": "EXACT",
-      "priceCents": 859,
-      "offerIds": [],
-      "retailerItemId": "81885477",
-      "checkedAt": "2026-12-19T15:54:28Z"
-    },
     "target-81969528": {
       "match": "EXACT",
       "priceCents": 599,
@@ -20545,13 +20568,6 @@
       "retailerItemId": "92213635",
       "checkedAt": "2026-11-27T22:29:58Z"
     },
-    "target-92270383": {
-      "match": "EXACT",
-      "priceCents": 619,
-      "offerIds": [],
-      "retailerItemId": "92270383",
-      "checkedAt": "2026-12-19T16:16:40Z"
-    },
     "target-92789130": {
       "match": "EXACT",
       "priceCents": 529,
@@ -20859,13 +20875,6 @@
       "offerIds": [],
       "retailerItemId": "95268780",
       "checkedAt": "2026-11-27T17:56:48Z"
-    },
-    "target-16978093": {
-      "match": "EXACT",
-      "priceCents": 369,
-      "offerIds": [],
-      "retailerItemId": "16978093",
-      "checkedAt": "2026-12-19T17:44:56Z"
     },
     "target-95004957": {
       "match": "EXACT",
