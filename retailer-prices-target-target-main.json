@@ -6,7 +6,7 @@
     "number": 1299,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-19T04:33:12Z",
+  "generatedAt": "2026-12-19T04:55:09Z",
   "withheld": false,
   "offers": {
     "696680944": {
@@ -1533,6 +1533,13 @@
       "offerIds": [],
       "retailerItemId": "13016105",
       "checkedAt": "2026-12-15T19:39:53Z"
+    },
+    "RIO-PCI-103166": {
+      "match": "EXACT",
+      "priceCents": 429,
+      "offerIds": [],
+      "retailerItemId": "90268534",
+      "checkedAt": "2026-12-19T04:54:17Z"
     },
     "RIO-PCI-103168": {
       "match": "EXACT",
@@ -4650,6 +4657,15 @@
       "offerIds": [],
       "retailerItemId": "12935306",
       "checkedAt": "2026-12-15T21:36:34Z"
+    },
+    "RIO-PCI-123915": {
+      "match": "EXACT",
+      "priceCents": 199,
+      "offerIds": [
+        "867416281"
+      ],
+      "retailerItemId": "50538730",
+      "checkedAt": "2026-12-19T04:54:17Z"
     },
     "RIO-PCI-123926": {
       "match": "EXACT",
@@ -13942,6 +13958,13 @@
       "retailerItemId": "92071160",
       "checkedAt": "2026-12-15T13:48:31Z"
     },
+    "RIO-PCI-619188": {
+      "match": "EXACT",
+      "priceCents": 299,
+      "offerIds": [],
+      "retailerItemId": "92071163",
+      "checkedAt": "2026-12-19T04:54:17Z"
+    },
     "RIO-PCI-619564": {
       "match": "EXACT",
       "priceCents": 519,
@@ -16549,6 +16572,14 @@
       "retailerItemId": "12989436",
       "checkedAt": "2026-12-15T17:40:35Z",
       "substituteNote": "7-Up Zero Sugar Lime Lemon Soda, 12 - 12 fl oz"
+    },
+    "RIO-PCI-147090": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 199,
+      "offerIds": [],
+      "retailerItemId": "54337106",
+      "checkedAt": "2026-12-19T04:54:17Z",
+      "substituteNote": "Finely Shredded Parmesan Cheese - 6oz - Good & Gather"
     },
     "RIO-PCI-148029": {
       "match": "SUBSTITUTE_SIMILAR",
