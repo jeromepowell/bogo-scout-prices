@@ -6,7 +6,7 @@
     "number": 815,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-19T00:10:14Z",
+  "generatedAt": "2026-12-19T00:32:10Z",
   "withheld": false,
   "offers": {
     "696680944": {
@@ -18585,6 +18585,14 @@
       "checkedAt": "2026-12-15T11:34:15Z",
       "substituteNote": "Senor Rico Rice Pudding, 15 oz (425 g)"
     },
+    "RIO-PCI-605208": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 329,
+      "offerIds": [],
+      "retailerItemId": "12935624",
+      "checkedAt": "2026-12-15T02:35:26Z",
+      "substituteNote": "Reese's Puffs Corn Puffs, 11.5 oz (326 g)"
+    },
     "RIO-PCI-633793": {
       "match": "SUBSTITUTE_SIMILAR",
       "priceCents": 899,
@@ -19554,6 +19562,13 @@
       "retailerItemId": "78635613",
       "checkedAt": "2026-12-03T17:49:41Z"
     },
+    "target-78653256": {
+      "match": "EXACT",
+      "priceCents": 249,
+      "offerIds": [],
+      "retailerItemId": "78653256",
+      "checkedAt": "2026-12-19T00:10:12Z"
+    },
     "target-79555588": {
       "match": "EXACT",
       "priceCents": 499,
@@ -20436,12 +20451,12 @@
       "retailerItemId": "95268780",
       "checkedAt": "2026-11-27T17:56:48Z"
     },
-    "target-78653256": {
+    "target-94606584": {
       "match": "EXACT",
-      "priceCents": 249,
+      "priceCents": 389,
       "offerIds": [],
-      "retailerItemId": "78653256",
-      "checkedAt": "2026-12-19T00:10:12Z"
+      "retailerItemId": "94606584",
+      "checkedAt": "2026-12-19T00:31:48Z"
     },
     "target-95004957": {
       "match": "EXACT",
@@ -20579,14 +20594,6 @@
       "retailerItemId": "79359666",
       "checkedAt": "2026-12-10T21:09:43Z",
       "substituteNote": "Tomato Paste - 6oz - Good & Gather"
-    },
-    "RIO-PCI-605208": {
-      "match": "SUBSTITUTE_SIMILAR",
-      "priceCents": 329,
-      "offerIds": [],
-      "retailerItemId": "12935624",
-      "checkedAt": "2026-12-06T07:52:49Z",
-      "substituteNote": "Reese's Puffs Corn Puffs, 11.5 oz (326 g)"
     },
     "RIO-PCI-127466": {
       "match": "EXACT",

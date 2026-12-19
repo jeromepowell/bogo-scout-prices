@@ -6,7 +6,7 @@
     "number": 1299,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-19T00:10:13Z",
+  "generatedAt": "2026-12-19T00:32:09Z",
   "withheld": false,
   "offers": {
     "696680944": {
@@ -16627,6 +16627,14 @@
       "checkedAt": "2026-12-18T20:08:17Z",
       "substituteNote": "Chopped Caesar Salad Kit - 11.15oz - Good & Gather"
     },
+    "RIO-PCI-605208": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 329,
+      "offerIds": [],
+      "retailerItemId": "12935624",
+      "checkedAt": "2026-12-15T02:18:15Z",
+      "substituteNote": "Reese's Puffs Corn Puffs, 11.5 oz (326 g)"
+    },
     "RIO-PCI-633793": {
       "match": "SUBSTITUTE_SIMILAR",
       "priceCents": 899,
@@ -17509,14 +17517,6 @@
       "retailerItemId": "79359666",
       "checkedAt": "2026-12-10T21:09:46Z",
       "substituteNote": "Tomato Paste - 6oz - Good & Gather"
-    },
-    "RIO-PCI-605208": {
-      "match": "SUBSTITUTE_SIMILAR",
-      "priceCents": 329,
-      "offerIds": [],
-      "retailerItemId": "12935624",
-      "checkedAt": "2026-12-06T07:36:23Z",
-      "substituteNote": "Reese's Puffs Corn Puffs, 11.5 oz (326 g)"
     }
   }
 }
