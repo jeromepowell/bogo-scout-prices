@@ -6,7 +6,7 @@
     "number": 1299,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-19T04:55:09Z",
+  "generatedAt": "2026-12-19T05:17:31Z",
   "withheld": false,
   "offers": {
     "696680944": {
@@ -16228,6 +16228,22 @@
       "retailerItemId": "13013932",
       "checkedAt": "2026-12-15T05:59:36Z",
       "substituteNote": "Peter Pan Peanut Butter, Creamy, 16.3 oz (1.02 lb) 462 g"
+    },
+    "RIO-PCI-103773": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 299,
+      "offerIds": [],
+      "retailerItemId": "13292010",
+      "checkedAt": "2026-12-15T05:59:36Z",
+      "substituteNote": "Jif Creamy Peanut Butter, 16 oz"
+    },
+    "RIO-PCI-104368": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 439,
+      "offerIds": [],
+      "retailerItemId": "14774515",
+      "checkedAt": "2026-12-15T08:14:38Z",
+      "substituteNote": "Kikkoman All-Purpose Soy Sauce, 15 fl oz (444 ml)"
     },
     "RIO-PCI-106172": {
       "match": "SUBSTITUTE_SIMILAR",
