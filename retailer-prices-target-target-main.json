@@ -6,7 +6,7 @@
     "number": 1299,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-19T01:59:08Z",
+  "generatedAt": "2026-12-19T02:21:08Z",
   "withheld": false,
   "offers": {
     "696680944": {
@@ -9347,6 +9347,13 @@
       "retailerItemId": "14729218",
       "checkedAt": "2026-12-15T04:17:36Z"
     },
+    "RIO-PCI-178082": {
+      "match": "EXACT",
+      "priceCents": 659,
+      "offerIds": [],
+      "retailerItemId": "14750319",
+      "checkedAt": "2026-12-19T02:20:18Z"
+    },
     "RIO-PCI-178097": {
       "match": "EXACT",
       "priceCents": 449,
@@ -16290,6 +16297,22 @@
       "retailerItemId": "39597505",
       "checkedAt": "2026-12-15T09:04:35Z",
       "substituteNote": "Breakstone's 4% Milkfat Min Small Curd Cottage Cheese, 24 oz"
+    },
+    "RIO-PCI-113461": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 199,
+      "offerIds": [],
+      "retailerItemId": "54337105",
+      "checkedAt": "2026-12-19T02:20:18Z",
+      "substituteNote": "Shredded Sharp Cheddar Cheese - 8oz - Good & Gather"
+    },
+    "RIO-PCI-113556": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 199,
+      "offerIds": [],
+      "retailerItemId": "54337105",
+      "checkedAt": "2026-12-19T02:20:18Z",
+      "substituteNote": "Shredded Sharp Cheddar Cheese - 8oz - Good & Gather"
     },
     "RIO-PCI-113665": {
       "match": "SUBSTITUTE_SIMILAR",

@@ -6,7 +6,7 @@
     "number": 686,
     "timeZone": "America/Chicago"
   },
-  "generatedAt": "2026-12-19T01:59:10Z",
+  "generatedAt": "2026-12-19T02:21:10Z",
   "withheld": false,
   "offers": {
     "696680944": {
@@ -9533,6 +9533,13 @@
       "retailerItemId": "14729218",
       "checkedAt": "2026-12-16T02:56:24Z"
     },
+    "RIO-PCI-178082": {
+      "match": "EXACT",
+      "priceCents": 659,
+      "offerIds": [],
+      "retailerItemId": "14750319",
+      "checkedAt": "2026-12-19T02:20:27Z"
+    },
     "RIO-PCI-178097": {
       "match": "EXACT",
       "priceCents": 399,
@@ -16603,6 +16610,22 @@
       "retailerItemId": "14729623",
       "checkedAt": "2026-12-15T15:44:25Z",
       "substituteNote": "Reddi Wip Extra Creamy Whipped Topping, 13 oz (368 g)"
+    },
+    "RIO-PCI-113461": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 199,
+      "offerIds": [],
+      "retailerItemId": "54337105",
+      "checkedAt": "2026-12-19T02:20:27Z",
+      "substituteNote": "Shredded Sharp Cheddar Cheese - 8oz - Good & Gather"
+    },
+    "RIO-PCI-113556": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 199,
+      "offerIds": [],
+      "retailerItemId": "54337105",
+      "checkedAt": "2026-12-19T02:20:27Z",
+      "substituteNote": "Shredded Sharp Cheddar Cheese - 8oz - Good & Gather"
     },
     "RIO-PCI-113665": {
       "match": "SUBSTITUTE_SIMILAR",
