@@ -6,7 +6,7 @@
     "number": 686,
     "timeZone": "America/Chicago"
   },
-  "generatedAt": "2026-12-19T04:11:10Z",
+  "generatedAt": "2026-12-19T04:33:14Z",
   "withheld": false,
   "offers": {
     "696680944": {
@@ -33,18 +33,18 @@
       "endsBefore": "2026-12-20T06:00:00Z",
       "finePrint": ""
     },
-    "587065322": {
-      "kind": "N_FOR_X",
-      "n": 2,
-      "xCents": 600,
-      "startsAt": "2026-12-13T06:00:00Z",
-      "endsBefore": "2026-12-20T06:00:00Z",
-      "finePrint": ""
-    },
     "867416281": {
       "kind": "N_FOR_X",
       "n": 3,
       "xCents": 500,
+      "startsAt": "2026-12-13T06:00:00Z",
+      "endsBefore": "2026-12-20T06:00:00Z",
+      "finePrint": ""
+    },
+    "587065322": {
+      "kind": "N_FOR_X",
+      "n": 2,
+      "xCents": 600,
       "startsAt": "2026-12-13T06:00:00Z",
       "endsBefore": "2026-12-20T06:00:00Z",
       "finePrint": ""
@@ -4672,6 +4672,15 @@
       "offerIds": [],
       "retailerItemId": "12935306",
       "checkedAt": "2026-12-15T23:18:25Z"
+    },
+    "RIO-PCI-123915": {
+      "match": "EXACT",
+      "priceCents": 199,
+      "offerIds": [
+        "867416281"
+      ],
+      "retailerItemId": "50538730",
+      "checkedAt": "2026-12-19T04:32:17Z"
     },
     "RIO-PCI-123926": {
       "match": "EXACT",
@@ -9484,6 +9493,13 @@
       "retailerItemId": "95027169",
       "checkedAt": "2026-12-15T20:45:25Z"
     },
+    "RIO-PCI-175688": {
+      "match": "EXACT",
+      "priceCents": 589,
+      "offerIds": [],
+      "retailerItemId": "52023539",
+      "checkedAt": "2026-12-19T04:32:17Z"
+    },
     "RIO-PCI-175882": {
       "match": "EXACT",
       "priceCents": 429,
@@ -14265,6 +14281,13 @@
       "retailerItemId": "92071160",
       "checkedAt": "2026-12-15T16:50:24Z"
     },
+    "RIO-PCI-619188": {
+      "match": "EXACT",
+      "priceCents": 299,
+      "offerIds": [],
+      "retailerItemId": "92071163",
+      "checkedAt": "2026-12-19T04:32:17Z"
+    },
     "RIO-PCI-619418": {
       "match": "EXACT",
       "priceCents": 289,
@@ -16862,6 +16885,14 @@
       "retailerItemId": "12989436",
       "checkedAt": "2026-12-15T19:56:25Z",
       "substituteNote": "7-Up Zero Sugar Lime Lemon Soda, 12 - 12 fl oz"
+    },
+    "RIO-PCI-147090": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 199,
+      "offerIds": [],
+      "retailerItemId": "54337106",
+      "checkedAt": "2026-12-19T04:32:17Z",
+      "substituteNote": "Finely Shredded Parmesan Cheese - 6oz - Good & Gather"
     },
     "RIO-PCI-148029": {
       "match": "SUBSTITUTE_SIMILAR",
