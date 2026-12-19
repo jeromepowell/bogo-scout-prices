@@ -6,7 +6,7 @@
     "number": 686,
     "timeZone": "America/Chicago"
   },
-  "generatedAt": "2026-12-19T00:32:12Z",
+  "generatedAt": "2026-12-19T00:54:10Z",
   "withheld": false,
   "offers": {
     "696680944": {
@@ -1814,6 +1814,13 @@
       "offerIds": [],
       "retailerItemId": "14056736",
       "checkedAt": "2026-12-15T16:01:23Z"
+    },
+    "RIO-PCI-103489": {
+      "match": "EXACT",
+      "priceCents": 399,
+      "offerIds": [],
+      "retailerItemId": "13145695",
+      "checkedAt": "2026-12-19T00:53:18Z"
     },
     "RIO-PCI-103505": {
       "match": "EXACT",
@@ -4095,12 +4102,26 @@
       "retailerItemId": "14721832",
       "checkedAt": "2026-12-15T23:01:26Z"
     },
+    "RIO-PCI-116393": {
+      "match": "EXACT",
+      "priceCents": 1699,
+      "offerIds": [],
+      "retailerItemId": "14039624",
+      "checkedAt": "2026-12-19T00:53:18Z"
+    },
     "RIO-PCI-116408": {
       "match": "EXACT",
       "priceCents": 1029,
       "offerIds": [],
       "retailerItemId": "50700191",
       "checkedAt": "2026-12-15T23:01:26Z"
+    },
+    "RIO-PCI-116410": {
+      "match": "EXACT",
+      "priceCents": 999,
+      "offerIds": [],
+      "retailerItemId": "14039626",
+      "checkedAt": "2026-12-19T00:53:18Z"
     },
     "RIO-PCI-116437": {
       "match": "EXACT",
@@ -6541,6 +6562,13 @@
       "retailerItemId": "12921319",
       "checkedAt": "2026-12-15T09:37:26Z"
     },
+    "RIO-PCI-146745": {
+      "match": "EXACT",
+      "priceCents": 729,
+      "offerIds": [],
+      "retailerItemId": "12992351",
+      "checkedAt": "2026-12-19T00:53:18Z"
+    },
     "RIO-PCI-146754": {
       "match": "EXACT",
       "priceCents": 399,
@@ -8364,6 +8392,13 @@
       "offerIds": [],
       "retailerItemId": "14776131",
       "checkedAt": "2026-12-15T22:10:26Z"
+    },
+    "RIO-PCI-159236": {
+      "match": "EXACT",
+      "priceCents": 339,
+      "offerIds": [],
+      "retailerItemId": "12953995",
+      "checkedAt": "2026-12-19T00:53:18Z"
     },
     "RIO-PCI-159283": {
       "match": "EXACT",
@@ -11001,6 +11036,13 @@
       "retailerItemId": "51592392",
       "checkedAt": "2026-12-15T23:18:25Z"
     },
+    "RIO-PCI-538169": {
+      "match": "EXACT",
+      "priceCents": 519,
+      "offerIds": [],
+      "retailerItemId": "52125035",
+      "checkedAt": "2026-12-19T00:53:18Z"
+    },
     "RIO-PCI-538199": {
       "match": "EXACT",
       "priceCents": 1199,
@@ -12648,6 +12690,13 @@
       "retailerItemId": "78638431",
       "checkedAt": "2026-12-15T14:54:25Z"
     },
+    "RIO-PCI-584250": {
+      "match": "EXACT",
+      "priceCents": 2599,
+      "offerIds": [],
+      "retailerItemId": "16872645",
+      "checkedAt": "2026-12-19T00:53:18Z"
+    },
     "RIO-PCI-584270": {
       "match": "EXACT",
       "priceCents": 299,
@@ -13525,6 +13574,20 @@
       "offerIds": [],
       "retailerItemId": "87689369",
       "checkedAt": "2026-12-15T23:01:26Z"
+    },
+    "RIO-PCI-606370": {
+      "match": "EXACT",
+      "priceCents": 729,
+      "offerIds": [],
+      "retailerItemId": "87886608",
+      "checkedAt": "2026-12-19T00:53:18Z"
+    },
+    "RIO-PCI-606567": {
+      "match": "EXACT",
+      "priceCents": 659,
+      "offerIds": [],
+      "retailerItemId": "92269035",
+      "checkedAt": "2026-12-19T00:53:18Z"
     },
     "RIO-PCI-606838": {
       "match": "EXACT",
@@ -16885,6 +16948,14 @@
       "checkedAt": "2026-12-15T07:24:23Z",
       "substituteNote": "Canada Dry Ginger Ale, 6-Pack, 6 - 16.9 fl oz"
     },
+    "RIO-PCI-527532": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 399,
+      "offerIds": [],
+      "retailerItemId": "13145695",
+      "checkedAt": "2026-12-19T00:53:18Z",
+      "substituteNote": "Pam Olive Oil Cooking Spray, 5 oz (141 g)"
+    },
     "RIO-PCI-528701": {
       "match": "SUBSTITUTE_SIMILAR",
       "priceCents": 219,
@@ -16908,6 +16979,14 @@
       "retailerItemId": "12935346",
       "checkedAt": "2026-12-15T21:36:24Z",
       "substituteNote": "Ragu Chunky Chunky Tomato Garlic and Onion Pasta Sauce, 45 oz"
+    },
+    "RIO-PCI-556813": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 389,
+      "offerIds": [],
+      "retailerItemId": "54556309",
+      "checkedAt": "2026-12-19T00:53:18Z",
+      "substituteNote": "Sweet Kale Chopped Salad Kit - 12oz - Good & Gather"
     },
     "RIO-PCI-579607": {
       "match": "SUBSTITUTE_SIMILAR",
