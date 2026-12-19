@@ -6,7 +6,7 @@
     "number": 1299,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-19T07:07:11Z",
+  "generatedAt": "2026-12-19T07:29:10Z",
   "withheld": false,
   "offers": {
     "696680944": {
@@ -5533,6 +5533,13 @@
       "retailerItemId": "47022733",
       "checkedAt": "2026-12-15T07:57:33Z"
     },
+    "RIO-PCI-135301": {
+      "match": "EXACT",
+      "priceCents": 1129,
+      "offerIds": [],
+      "retailerItemId": "95072263",
+      "checkedAt": "2026-12-19T07:29:09Z"
+    },
     "RIO-PCI-135463": {
       "match": "EXACT",
       "priceCents": 299,
@@ -7654,6 +7661,13 @@
       "offerIds": [],
       "retailerItemId": "95116873",
       "checkedAt": "2026-12-15T08:48:34Z"
+    },
+    "RIO-PCI-154449": {
+      "match": "EXACT",
+      "priceCents": 969,
+      "offerIds": [],
+      "retailerItemId": "13404028",
+      "checkedAt": "2026-12-19T07:29:09Z"
     },
     "RIO-PCI-154495": {
       "match": "EXACT",
@@ -12023,6 +12037,13 @@
       "retailerItemId": "54612563",
       "checkedAt": "2026-12-15T01:11:15Z"
     },
+    "RIO-PCI-575960": {
+      "match": "EXACT",
+      "priceCents": 649,
+      "offerIds": [],
+      "retailerItemId": "15389495",
+      "checkedAt": "2026-12-19T07:29:09Z"
+    },
     "RIO-PCI-575974": {
       "match": "EXACT",
       "priceCents": 299,
@@ -12573,6 +12594,15 @@
       "offerIds": [],
       "retailerItemId": "81451258",
       "checkedAt": "2026-12-15T10:27:36Z"
+    },
+    "RIO-PCI-587645": {
+      "match": "EXACT",
+      "priceCents": 549,
+      "wasCents": 579,
+      "saleUntil": "2026-12-20T05:00:00Z",
+      "offerIds": [],
+      "retailerItemId": "82430606",
+      "checkedAt": "2026-12-19T07:29:09Z"
     },
     "RIO-PCI-587958": {
       "match": "EXACT",
@@ -14825,6 +14855,13 @@
       "retailerItemId": "51487867",
       "checkedAt": "2026-12-15T21:36:34Z"
     },
+    "RIO-PCI-629377": {
+      "match": "EXACT",
+      "priceCents": 349,
+      "offerIds": [],
+      "retailerItemId": "86696033",
+      "checkedAt": "2026-12-19T07:29:09Z"
+    },
     "RIO-PCI-629420": {
       "match": "EXACT",
       "priceCents": 469,
@@ -16736,6 +16773,14 @@
       "retailerItemId": "12935468",
       "checkedAt": "2026-12-15T21:19:57Z",
       "substituteNote": "Ragu Alfredo Classic Alfredo Sauce, 16 oz"
+    },
+    "RIO-PCI-541363": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 599,
+      "offerIds": [],
+      "retailerItemId": "49161534",
+      "checkedAt": "2026-12-15T08:14:38Z",
+      "substituteNote": "Harmless Harvest Organic Coconut Water, 16 fl oz (473 ml)"
     },
     "RIO-PCI-556813": {
       "match": "SUBSTITUTE_SIMILAR",

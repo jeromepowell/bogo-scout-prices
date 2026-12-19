@@ -6,7 +6,7 @@
     "number": 686,
     "timeZone": "America/Chicago"
   },
-  "generatedAt": "2026-12-19T07:07:13Z",
+  "generatedAt": "2026-12-19T07:29:12Z",
   "withheld": false,
   "offers": {
     "696680944": {
@@ -17087,6 +17087,14 @@
       "retailerItemId": "12935346",
       "checkedAt": "2026-12-15T21:36:24Z",
       "substituteNote": "Ragu Chunky Chunky Tomato Garlic and Onion Pasta Sauce, 45 oz"
+    },
+    "RIO-PCI-541363": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 599,
+      "offerIds": [],
+      "retailerItemId": "49161534",
+      "checkedAt": "2026-12-15T09:54:26Z",
+      "substituteNote": "Harmless Harvest Organic Coconut Water, 16 fl oz (473 ml)"
     },
     "RIO-PCI-556812": {
       "match": "SUBSTITUTE_SIMILAR",
