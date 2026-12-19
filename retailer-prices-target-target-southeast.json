@@ -6,7 +6,7 @@
     "number": 815,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-19T03:49:08Z",
+  "generatedAt": "2026-12-19T04:11:09Z",
   "withheld": false,
   "offers": {
     "696680944": {
@@ -19427,6 +19427,13 @@
       "retailerItemId": "51302161",
       "checkedAt": "2026-12-04T01:05:12Z"
     },
+    "target-52023539": {
+      "match": "EXACT",
+      "priceCents": 589,
+      "offerIds": [],
+      "retailerItemId": "52023539",
+      "checkedAt": "2026-12-19T03:48:49Z"
+    },
     "target-52199480": {
       "match": "EXACT",
       "priceCents": 289,
@@ -20533,12 +20540,12 @@
       "retailerItemId": "95268780",
       "checkedAt": "2026-11-27T17:56:48Z"
     },
-    "target-52023539": {
+    "target-50538730": {
       "match": "EXACT",
-      "priceCents": 589,
+      "priceCents": 199,
       "offerIds": [],
-      "retailerItemId": "52023539",
-      "checkedAt": "2026-12-19T03:48:49Z"
+      "retailerItemId": "50538730",
+      "checkedAt": "2026-12-19T04:11:06Z"
     },
     "target-95004957": {
       "match": "EXACT",
