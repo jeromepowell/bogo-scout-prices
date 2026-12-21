@@ -21072,6 +21072,13 @@
       "offerIds": [],
       "retailerItemId": "15269754",
       "checkedAt": "2026-12-20T19:39:24Z"
+    },
+    "RIO-PCI-547880": {
+      "match": "EXACT",
+      "priceCents": 359,
+      "offerIds": [],
+      "retailerItemId": "50407889",
+      "checkedAt": "2026-12-21T11:33:26Z"
     }
   }
 }
