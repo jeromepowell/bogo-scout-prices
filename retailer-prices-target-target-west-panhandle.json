@@ -6,13 +6,21 @@
     "number": 686,
     "timeZone": "America/Chicago"
   },
-  "generatedAt": "2026-12-21T12:02:11Z",
+  "generatedAt": "2026-12-21T12:49:11Z",
   "withheld": false,
   "offers": {
     "217418780": {
       "kind": "N_FOR_X",
       "n": 4,
       "xCents": 400,
+      "startsAt": "2026-12-20T06:00:00Z",
+      "endsBefore": "2026-12-27T06:00:00Z",
+      "finePrint": ""
+    },
+    "360987992": {
+      "kind": "N_FOR_X",
+      "n": 2,
+      "xCents": 900,
       "startsAt": "2026-12-20T06:00:00Z",
       "endsBefore": "2026-12-27T06:00:00Z",
       "finePrint": ""
@@ -1734,7 +1742,9 @@
     "RIO-PCI-103421": {
       "match": "EXACT",
       "priceCents": 529,
-      "offerIds": [],
+      "offerIds": [
+        "360987992"
+      ],
       "retailerItemId": "12935201",
       "checkedAt": "2026-12-21T00:16:36Z"
     },
@@ -2102,7 +2112,9 @@
     "RIO-PCI-104039": {
       "match": "EXACT",
       "priceCents": 529,
-      "offerIds": [],
+      "offerIds": [
+        "360987992"
+      ],
       "retailerItemId": "12918878",
       "checkedAt": "2026-12-21T00:16:36Z"
     },
@@ -5460,7 +5472,9 @@
     "RIO-PCI-133944": {
       "match": "EXACT",
       "priceCents": 529,
-      "offerIds": [],
+      "offerIds": [
+        "360987992"
+      ],
       "retailerItemId": "54201607",
       "checkedAt": "2026-12-21T01:03:40Z"
     },
@@ -9179,14 +9193,18 @@
     "RIO-PCI-169421": {
       "match": "EXACT",
       "priceCents": 529,
-      "offerIds": [],
+      "offerIds": [
+        "360987992"
+      ],
       "retailerItemId": "16753396",
       "checkedAt": "2026-12-21T01:03:40Z"
     },
     "RIO-PCI-169564": {
       "match": "EXACT",
       "priceCents": 529,
-      "offerIds": [],
+      "offerIds": [
+        "360987992"
+      ],
       "retailerItemId": "13373752",
       "checkedAt": "2026-12-21T01:03:40Z"
     },
@@ -16638,6 +16656,14 @@
       "retailerItemId": "13292010",
       "checkedAt": "2026-12-21T10:27:36Z",
       "substituteNote": "Jif Creamy Peanut Butter, 16 oz"
+    },
+    "RIO-PCI-104111": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 429,
+      "offerIds": [],
+      "retailerItemId": "13420446",
+      "checkedAt": "2026-12-15T14:20:24Z",
+      "substituteNote": "V8 Original Vegetable Juice, 64 FL. OZ. (2 QT.) (1.89 L)"
     },
     "RIO-PCI-104368": {
       "match": "SUBSTITUTE_SIMILAR",
