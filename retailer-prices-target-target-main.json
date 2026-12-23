@@ -6,7 +6,7 @@
     "number": 1299,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-23T13:34:22Z",
+  "generatedAt": "2026-12-23T14:34:22Z",
   "withheld": false,
   "offers": {
     "217418780": {
@@ -17886,6 +17886,13 @@
       "retailerItemId": "83863106",
       "checkedAt": "2026-12-21T12:34:42Z",
       "substituteNote": "Balsamic Vinegar of Modena - 16.9 fl oz - Good & Gather"
+    },
+    "target-1012737564": {
+      "match": "EXACT",
+      "priceCents": 399,
+      "offerIds": [],
+      "retailerItemId": "1012737564",
+      "checkedAt": "2026-12-23T14:36:31Z"
     }
   }
 }
