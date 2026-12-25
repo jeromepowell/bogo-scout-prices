@@ -6,7 +6,7 @@
     "number": 1299,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-25T14:46:08Z",
+  "generatedAt": "2026-12-25T15:48:14Z",
   "withheld": false,
   "offers": {
     "217418780": {
@@ -697,6 +697,13 @@
       "retailerItemId": "14769016",
       "checkedAt": "2026-12-21T11:14:18Z"
     },
+    "RIO-PCI-101805": {
+      "match": "EXACT",
+      "priceCents": 349,
+      "offerIds": [],
+      "retailerItemId": "12946471",
+      "checkedAt": "2026-12-25T15:47:45Z"
+    },
     "RIO-PCI-101813": {
       "match": "EXACT",
       "priceCents": 529,
@@ -905,7 +912,7 @@
       "priceCents": 299,
       "offerIds": [],
       "retailerItemId": "13386273",
-      "checkedAt": "2026-12-21T23:46:31Z"
+      "checkedAt": "2026-12-25T15:48:02Z"
     },
     "RIO-PCI-102016": {
       "match": "EXACT",
@@ -1951,7 +1958,7 @@
       "priceCents": 249,
       "offerIds": [],
       "retailerItemId": "13013932",
-      "checkedAt": "2026-12-21T10:27:18Z"
+      "checkedAt": "2026-12-25T15:47:54Z"
     },
     "RIO-PCI-103768": {
       "match": "EXACT",
@@ -15632,6 +15639,13 @@
       "retailerItemId": "94493005",
       "checkedAt": "2026-12-22T06:02:32Z"
     },
+    "RIO-PCI-636313": {
+      "match": "EXACT",
+      "priceCents": 429,
+      "offerIds": [],
+      "retailerItemId": "1009745375",
+      "checkedAt": "2026-12-25T15:47:45Z"
+    },
     "RIO-PCI-636315": {
       "match": "EXACT",
       "priceCents": 489,
@@ -16497,7 +16511,7 @@
       "priceCents": 249,
       "offerIds": [],
       "retailerItemId": "13013932",
-      "checkedAt": "2026-12-21T10:27:18Z",
+      "checkedAt": "2026-12-25T15:47:54Z",
       "substituteNote": "Peter Pan Peanut Butter, Creamy, 16.3 oz (1.02 lb) 462 g"
     },
     "RIO-PCI-103773": {
