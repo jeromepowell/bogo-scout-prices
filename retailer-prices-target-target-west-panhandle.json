@@ -6,7 +6,7 @@
     "number": 686,
     "timeZone": "America/Chicago"
   },
-  "generatedAt": "2026-12-25T12:42:11Z",
+  "generatedAt": "2026-12-25T13:44:13Z",
   "withheld": false,
   "offers": {
     "217418780": {
@@ -830,6 +830,13 @@
       "offerIds": [],
       "retailerItemId": "13519049",
       "checkedAt": "2026-12-21T04:11:38Z"
+    },
+    "RIO-PCI-101911": {
+      "match": "EXACT",
+      "priceCents": 119,
+      "offerIds": [],
+      "retailerItemId": "14770107",
+      "checkedAt": "2026-12-25T13:43:30Z"
     },
     "RIO-PCI-101912": {
       "match": "EXACT",
@@ -9320,6 +9327,13 @@
       "retailerItemId": "13426753",
       "checkedAt": "2026-12-23T23:30:07Z"
     },
+    "RIO-PCI-170473": {
+      "match": "EXACT",
+      "priceCents": 379,
+      "offerIds": [],
+      "retailerItemId": "15389443",
+      "checkedAt": "2026-12-25T13:43:30Z"
+    },
     "RIO-PCI-170584": {
       "match": "EXACT",
       "priceCents": 379,
@@ -9497,6 +9511,13 @@
       "offerIds": [],
       "retailerItemId": "15557795",
       "checkedAt": "2026-12-21T08:06:41Z"
+    },
+    "RIO-PCI-172960": {
+      "match": "EXACT",
+      "priceCents": 389,
+      "offerIds": [],
+      "retailerItemId": "13397599",
+      "checkedAt": "2026-12-25T13:43:30Z"
     },
     "RIO-PCI-172971": {
       "match": "EXACT",
@@ -10950,6 +10971,13 @@
       "offerIds": [],
       "retailerItemId": "15346584",
       "checkedAt": "2026-12-21T01:03:40Z"
+    },
+    "RIO-PCI-528567": {
+      "match": "EXACT",
+      "priceCents": 1329,
+      "offerIds": [],
+      "retailerItemId": "52164684",
+      "checkedAt": "2026-12-25T13:43:30Z"
     },
     "RIO-PCI-528838": {
       "match": "EXACT",
@@ -16586,6 +16614,18 @@
       "checkedAt": "2026-12-25T03:23:28Z",
       "substituteNote": "Perdue Chicken Wings Antibiotic Free"
     },
+    "RIO-PCI-101313": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": null,
+      "perUnit": {
+        "cents": 199,
+        "per": "lb"
+      },
+      "offerIds": [],
+      "retailerItemId": "54571039",
+      "checkedAt": "2026-12-25T13:43:30Z",
+      "substituteNote": "Perdue Bone-In Chicken Thighs"
+    },
     "RIO-PCI-101350": {
       "match": "SUBSTITUTE_SIMILAR",
       "priceCents": 329,
@@ -17700,52 +17740,12 @@
       "retailerItemId": "54243624",
       "checkedAt": "2026-12-15T00:55:12Z"
     },
-    "RIO-PCI-101313": {
-      "match": "SUBSTITUTE_SIMILAR",
-      "priceCents": null,
-      "perUnit": {
-        "cents": 199,
-        "per": "lb"
-      },
-      "offerIds": [],
-      "retailerItemId": "54571039",
-      "checkedAt": "2026-12-10T14:41:16Z",
-      "substituteNote": "Perdue Bone-In Chicken Thighs"
-    },
-    "RIO-PCI-172960": {
-      "match": "EXACT",
-      "priceCents": 389,
-      "offerIds": [],
-      "retailerItemId": "13397599",
-      "checkedAt": "2026-12-07T00:05:02Z"
-    },
     "RIO-PCI-102932": {
       "match": "EXACT",
       "priceCents": 299,
       "offerIds": [],
       "retailerItemId": "13016247",
       "checkedAt": "2026-12-06T22:44:29Z"
-    },
-    "RIO-PCI-170473": {
-      "match": "EXACT",
-      "priceCents": 379,
-      "offerIds": [],
-      "retailerItemId": "15389443",
-      "checkedAt": "2026-12-06T15:26:32Z"
-    },
-    "RIO-PCI-101911": {
-      "match": "EXACT",
-      "priceCents": 119,
-      "offerIds": [],
-      "retailerItemId": "14770107",
-      "checkedAt": "2026-12-06T14:53:58Z"
-    },
-    "RIO-PCI-528567": {
-      "match": "EXACT",
-      "priceCents": 1329,
-      "offerIds": [],
-      "retailerItemId": "52164684",
-      "checkedAt": "2026-12-06T14:05:25Z"
     },
     "RIO-PCI-101576": {
       "match": "SUBSTITUTE_SIMILAR",
