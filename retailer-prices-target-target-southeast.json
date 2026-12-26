@@ -6,7 +6,7 @@
     "number": 815,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-26T16:36:21Z",
+  "generatedAt": "2026-12-26T17:38:20Z",
   "withheld": false,
   "offers": {
     "217418780": {
@@ -324,7 +324,7 @@
       "priceCents": 189,
       "offerIds": [],
       "retailerItemId": "13156090",
-      "checkedAt": "2026-12-21T08:06:33Z"
+      "checkedAt": "2026-12-26T17:37:47Z"
     },
     "RIO-PCI-100850": {
       "match": "EXACT",
@@ -19194,6 +19194,14 @@
       "checkedAt": "2026-12-25T17:51:23Z",
       "substituteNote": "Sweet Kale Chopped Salad Kit - 12oz - Good & Gather"
     },
+    "RIO-PCI-560417": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 479,
+      "offerIds": [],
+      "retailerItemId": "14899903",
+      "checkedAt": "2026-12-22T06:49:40Z",
+      "substituteNote": "Ritz RITZ Toasted Chips Sour Cream and Onion Crackers, 8.1 oz"
+    },
     "RIO-PCI-579607": {
       "match": "SUBSTITUTE_SIMILAR",
       "priceCents": 249,
@@ -19657,6 +19665,13 @@
       "offerIds": [],
       "retailerItemId": "14769058",
       "checkedAt": "2026-11-28T17:18:44Z"
+    },
+    "target-14771990": {
+      "match": "EXACT",
+      "priceCents": 399,
+      "offerIds": [],
+      "retailerItemId": "14771990",
+      "checkedAt": "2026-12-26T17:37:56Z"
     },
     "target-14777409": {
       "match": "EXACT",
@@ -21791,6 +21806,15 @@
       "offerIds": [],
       "retailerItemId": "12921317",
       "checkedAt": "2026-12-23T14:44:17Z"
+    },
+    "RIO-PCI-560665": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 539,
+      "wasCents": 599,
+      "offerIds": [],
+      "retailerItemId": "95106235",
+      "checkedAt": "2026-12-26T17:42:34Z",
+      "substituteNote": "Kerrygold Extra Sharp White Block Cheddar Cheese - 7oz"
     }
   }
 }

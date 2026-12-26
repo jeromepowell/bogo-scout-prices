@@ -6,7 +6,7 @@
     "number": 1299,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-26T16:36:19Z",
+  "generatedAt": "2026-12-26T17:38:19Z",
   "withheld": false,
   "offers": {
     "217418780": {
@@ -12660,7 +12660,7 @@
       "priceCents": 359,
       "offerIds": [],
       "retailerItemId": "54511915",
-      "checkedAt": "2026-12-21T07:19:18Z"
+      "checkedAt": "2026-12-26T17:37:37Z"
     },
     "RIO-PCI-583367": {
       "match": "EXACT",
@@ -14317,6 +14317,13 @@
       "offerIds": [],
       "retailerItemId": "90979171",
       "checkedAt": "2026-12-22T11:31:30Z"
+    },
+    "RIO-PCI-620458": {
+      "match": "EXACT",
+      "priceCents": 899,
+      "offerIds": [],
+      "retailerItemId": "91859622",
+      "checkedAt": "2026-12-26T17:37:26Z"
     },
     "RIO-PCI-620459": {
       "match": "EXACT",
@@ -17088,6 +17095,14 @@
       "retailerItemId": "54556309",
       "checkedAt": "2026-12-25T00:17:38Z",
       "substituteNote": "Sweet Kale Chopped Salad Kit - 12oz - Good & Gather"
+    },
+    "RIO-PCI-560417": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 479,
+      "offerIds": [],
+      "retailerItemId": "14899903",
+      "checkedAt": "2026-12-22T06:49:28Z",
+      "substituteNote": "Ritz RITZ Toasted Chips Sour Cream and Onion Crackers, 8.1 oz"
     },
     "RIO-PCI-579607": {
       "match": "SUBSTITUTE_SIMILAR",
