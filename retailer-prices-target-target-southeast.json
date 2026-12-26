@@ -6,7 +6,7 @@
     "number": 815,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-26T11:26:22Z",
+  "generatedAt": "2026-12-26T12:28:21Z",
   "withheld": false,
   "offers": {
     "217418780": {
@@ -9196,6 +9196,14 @@
       "retailerItemId": "14695657",
       "checkedAt": "2026-12-21T10:27:27Z"
     },
+    "RIO-PCI-157287": {
+      "match": "EXACT",
+      "priceCents": 549,
+      "wasCents": 629,
+      "offerIds": [],
+      "retailerItemId": "47562227",
+      "checkedAt": "2026-12-26T12:27:36Z"
+    },
     "RIO-PCI-157457": {
       "match": "EXACT",
       "priceCents": 519,
@@ -11894,6 +11902,13 @@
       "offerIds": [],
       "retailerItemId": "50262508",
       "checkedAt": "2026-12-24T22:13:19Z"
+    },
+    "RIO-PCI-523803": {
+      "match": "EXACT",
+      "priceCents": 449,
+      "offerIds": [],
+      "retailerItemId": "50247045",
+      "checkedAt": "2026-12-26T12:27:36Z"
     },
     "RIO-PCI-523882": {
       "match": "EXACT",
@@ -19909,13 +19924,6 @@
       "retailerItemId": "49151739",
       "checkedAt": "2026-12-01T10:18:34Z"
     },
-    "target-50247045": {
-      "match": "EXACT",
-      "priceCents": 449,
-      "offerIds": [],
-      "retailerItemId": "50247045",
-      "checkedAt": "2026-12-26T10:24:08Z"
-    },
     "target-51180322": {
       "match": "EXACT",
       "priceCents": 849,
@@ -21064,13 +21072,6 @@
       "retailerItemId": "95268780",
       "checkedAt": "2026-11-27T17:56:48Z"
     },
-    "target-47562227": {
-      "match": "EXACT",
-      "priceCents": 629,
-      "offerIds": [],
-      "retailerItemId": "47562227",
-      "checkedAt": "2026-12-26T11:26:20Z"
-    },
     "target-12946471": {
       "match": "EXACT",
       "priceCents": 339,
@@ -21246,6 +21247,21 @@
       "offerIds": [],
       "retailerItemId": "47100268",
       "checkedAt": "2026-12-25T23:01:28Z"
+    },
+    "target-47562227": {
+      "match": "EXACT",
+      "priceCents": 549,
+      "wasCents": 629,
+      "offerIds": [],
+      "retailerItemId": "47562227",
+      "checkedAt": "2026-12-26T12:27:36Z"
+    },
+    "target-50247045": {
+      "match": "EXACT",
+      "priceCents": 449,
+      "offerIds": [],
+      "retailerItemId": "50247045",
+      "checkedAt": "2026-12-26T12:27:36Z"
     },
     "target-50522367": {
       "match": "EXACT",
