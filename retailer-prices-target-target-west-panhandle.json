@@ -6,7 +6,7 @@
     "number": 686,
     "timeZone": "America/Chicago"
   },
-  "generatedAt": "2026-12-26T03:10:19Z",
+  "generatedAt": "2026-12-26T04:12:18Z",
   "withheld": false,
   "offers": {
     "217418780": {
@@ -14188,6 +14188,13 @@
       "retailerItemId": "86256603",
       "checkedAt": "2026-12-22T01:20:22Z"
     },
+    "RIO-PCI-611774": {
+      "match": "EXACT",
+      "priceCents": 579,
+      "offerIds": [],
+      "retailerItemId": "89293008",
+      "checkedAt": "2026-12-26T04:11:36Z"
+    },
     "RIO-PCI-611942": {
       "match": "EXACT",
       "priceCents": 569,
@@ -17044,6 +17051,14 @@
       "retailerItemId": "86676070",
       "checkedAt": "2026-12-25T03:23:28Z",
       "substituteNote": "Fresh All Natural Boneless & Skinless Chicken Breast Value Pack"
+    },
+    "RIO-PCI-119501": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 739,
+      "offerIds": [],
+      "retailerItemId": "13287606",
+      "checkedAt": "2026-12-26T04:11:36Z",
+      "substituteNote": "Fresh All Natural 80/20 Ground Beef - 1lb - Good & Gather"
     },
     "RIO-PCI-119913": {
       "match": "SUBSTITUTE_SIMILAR",
