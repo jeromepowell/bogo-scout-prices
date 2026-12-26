@@ -6,7 +6,7 @@
     "number": 815,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-26T10:24:22Z",
+  "generatedAt": "2026-12-26T11:26:22Z",
   "withheld": false,
   "offers": {
     "217418780": {
@@ -21063,6 +21063,13 @@
       "offerIds": [],
       "retailerItemId": "95268780",
       "checkedAt": "2026-11-27T17:56:48Z"
+    },
+    "target-47562227": {
+      "match": "EXACT",
+      "priceCents": 629,
+      "offerIds": [],
+      "retailerItemId": "47562227",
+      "checkedAt": "2026-12-26T11:26:20Z"
     },
     "target-12946471": {
       "match": "EXACT",
