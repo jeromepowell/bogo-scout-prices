@@ -17921,6 +17921,15 @@
       "offerIds": [],
       "retailerItemId": "12921317",
       "checkedAt": "2026-12-23T14:59:21Z"
+    },
+    "RIO-PCI-560665": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 539,
+      "wasCents": 599,
+      "offerIds": [],
+      "retailerItemId": "95106235",
+      "checkedAt": "2026-12-26T18:13:20Z",
+      "substituteNote": "Kerrygold Extra Sharp White Block Cheddar Cheese - 7oz"
     }
   }
 }
