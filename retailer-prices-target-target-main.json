@@ -6,7 +6,7 @@
     "number": 1299,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2026-12-28T12:49:23Z",
+  "generatedAt": "2026-12-28T13:48:24Z",
   "withheld": false,
   "offers": {
     "879630966": {
@@ -18225,6 +18225,14 @@
       "retailerItemId": "92800046",
       "checkedAt": "2026-12-27T16:05:41Z",
       "substituteNote": "Purely Elizabeth Chocolate Chip Cookie Granola - 9oz"
+    },
+    "RIO-PCI-629423": {
+      "match": "SUBSTITUTE_SIZE",
+      "priceCents": 599,
+      "offerIds": [],
+      "retailerItemId": "92800045",
+      "checkedAt": "2026-12-28T13:44:36Z",
+      "substituteNote": "Purely Elizabeth Peanut Butter Cookie Granola - 9oz"
     }
   }
 }
