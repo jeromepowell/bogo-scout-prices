@@ -18300,6 +18300,22 @@
       "offerIds": [],
       "retailerItemId": "17295441",
       "checkedAt": "2026-12-29T17:04:13Z"
+    },
+    "RIO-PCI-144644": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 169,
+      "offerIds": [],
+      "retailerItemId": "13331340",
+      "checkedAt": "2026-12-29T19:28:23Z",
+      "substituteNote": "Hot Dog Buns - 11oz/8ct - Market Pantry"
+    },
+    "walmart-35791411": {
+      "match": "EXACT",
+      "priceCents": 500,
+      "offerIds": [],
+      "retailerItemId": "13244913",
+      "checkedAt": "2026-12-29T09:39:52Z",
+      "wasCents": 639
     }
   }
 }
