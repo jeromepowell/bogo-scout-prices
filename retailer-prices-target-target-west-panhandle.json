@@ -17887,6 +17887,22 @@
       "retailerItemId": "93169091",
       "checkedAt": "2026-12-29T13:04:58Z",
       "substituteNote": "Organic Whole Milk - 1gal - Good & Gather"
+    },
+    "RIO-PCI-186559": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 579,
+      "offerIds": [],
+      "retailerItemId": "54555557",
+      "checkedAt": "2026-12-29T13:20:41Z",
+      "substituteNote": "Fresh Organic Baby Spinach - 16oz - Good & Gather"
+    },
+    "RIO-PCI-555084": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 499,
+      "offerIds": [],
+      "retailerItemId": "1012280519",
+      "checkedAt": "2026-12-29T13:20:41Z",
+      "substituteNote": "Vital Farms Free-Range Large Eggs - 1dz 12ct"
     }
   }
 }
