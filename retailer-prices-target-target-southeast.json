@@ -21895,6 +21895,38 @@
       "retailerItemId": "92800045",
       "checkedAt": "2026-12-28T13:44:33Z",
       "substituteNote": "Purely Elizabeth Peanut Butter Cookie Granola - 9oz"
+    },
+    "RIO-BBR-641172": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 399,
+      "offerIds": [],
+      "retailerItemId": "1012737564",
+      "checkedAt": "2026-12-23T14:36:28Z",
+      "substituteNote": "The Rustik Oven Sourdough Bread - 16oz"
+    },
+    "RIO-PCI-186559": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 589,
+      "offerIds": [],
+      "retailerItemId": "54555557",
+      "checkedAt": "2026-12-29T13:05:23Z",
+      "substituteNote": "Fresh Organic Baby Spinach - 16oz - Good & Gather"
+    },
+    "RIO-PCI-555084": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 499,
+      "offerIds": [],
+      "retailerItemId": "1012280519",
+      "checkedAt": "2026-12-29T13:05:17Z",
+      "substituteNote": "Vital Farms Free-Range Large Eggs - 1dz 12ct"
+    },
+    "RIO-PCI-124034": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 819,
+      "offerIds": [],
+      "retailerItemId": "93169091",
+      "checkedAt": "2026-12-29T13:04:52Z",
+      "substituteNote": "Organic Whole Milk - 1gal - Good & Gather"
     }
   }
 }
