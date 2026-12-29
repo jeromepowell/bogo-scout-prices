@@ -21934,6 +21934,30 @@
       "retailerItemId": "93169091",
       "checkedAt": "2026-12-29T13:04:52Z",
       "substituteNote": "Organic Whole Milk - 1gal - Good & Gather"
+    },
+    "RIO-PCI-149417": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 499,
+      "offerIds": [],
+      "retailerItemId": "14662560",
+      "checkedAt": "2026-12-29T14:05:35Z",
+      "substituteNote": "Organic Cage-Free Fresh Grade A Large Brown Eggs, 1dz, 12ct"
+    },
+    "RIO-PCI-508701": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 499,
+      "offerIds": [],
+      "retailerItemId": "14662560",
+      "checkedAt": "2026-12-29T14:05:35Z",
+      "substituteNote": "Organic Cage-Free Fresh Grade A Large Brown Eggs, 1dz, 12ct"
+    },
+    "RIO-PCI-175235": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 239,
+      "offerIds": [],
+      "retailerItemId": "90792097",
+      "checkedAt": "2026-12-29T14:05:35Z",
+      "substituteNote": "Essentia Bottled Purified Alkaline Water - 1.5L\u200b"
     }
   }
 }
