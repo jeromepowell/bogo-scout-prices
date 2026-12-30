@@ -22035,6 +22035,30 @@
       "retailerItemId": "13244913",
       "checkedAt": "2026-12-27T15:19:35Z",
       "wasCents": 639
+    },
+    "RIO-PCI-102914": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 419,
+      "offerIds": [],
+      "retailerItemId": "14775008",
+      "checkedAt": "2026-12-27T11:11:36Z",
+      "substituteNote": "Ken&#39, s Steak House Creamy Caesar Salad Dressing, 16 fl oz"
+    },
+    "RIO-PCI-618298": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 299,
+      "offerIds": [],
+      "retailerItemId": "13385854",
+      "checkedAt": "2026-12-27T00:51:36Z",
+      "substituteNote": "Classico Four Cheese Alfredo Pasta Sauce - 15oz"
+    },
+    "RIO-PCI-579446": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 329,
+      "offerIds": [],
+      "retailerItemId": "94860193",
+      "checkedAt": "2026-12-30T08:57:30Z",
+      "substituteNote": "Organic Balsamic Vinaigrette - 11.8 fl oz - Good & Gather"
     }
   }
 }
