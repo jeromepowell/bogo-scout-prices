@@ -18418,6 +18418,28 @@
       "retailerItemId": "94860193",
       "checkedAt": "2026-12-30T08:57:33Z",
       "substituteNote": "Organic Balsamic Vinaigrette - 11.8 fl oz - Good & Gather"
+    },
+    "walmart-3716446909": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 229,
+      "offerIds": [],
+      "retailerItemId": "84067786",
+      "checkedAt": "2026-12-30T09:14:37Z",
+      "substituteNote": "Creamy Peanut Butter - 16oz - Good & Gather"
+    },
+    "target-84067786": {
+      "match": "EXACT",
+      "priceCents": 229,
+      "offerIds": [],
+      "retailerItemId": "84067786",
+      "checkedAt": "2026-12-30T09:14:37Z"
+    },
+    "RIO-PCI-151448": {
+      "match": "EXACT",
+      "priceCents": 449,
+      "offerIds": [],
+      "retailerItemId": "12945832",
+      "checkedAt": "2026-12-30T09:14:37Z"
     }
   }
 }
