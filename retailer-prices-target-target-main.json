@@ -18501,6 +18501,14 @@
       "retailerItemId": "15013944",
       "checkedAt": "2026-12-31T19:48:03Z",
       "substituteNote": "Fresh Banana - each - Good & Gather"
+    },
+    "RIO-PCI-565802": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 499,
+      "offerIds": [],
+      "retailerItemId": "88042911",
+      "checkedAt": "2026-12-31T21:24:52Z",
+      "substituteNote": "Organic Hass Avocados - 4ct - Good & Gather"
     }
   }
 }
