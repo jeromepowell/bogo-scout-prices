@@ -6,7 +6,7 @@
     "number": 686,
     "timeZone": "America/Chicago"
   },
-  "generatedAt": "2026-12-31T12:49:26Z",
+  "generatedAt": "2026-12-31T13:49:26Z",
   "withheld": false,
   "offers": {
     "155192597": {
@@ -18045,6 +18045,14 @@
       "offerIds": [],
       "retailerItemId": "12945832",
       "checkedAt": "2026-12-30T09:14:40Z"
+    },
+    "RIO-PCI-556036": {
+      "match": "SUBSTITUTE_SIZE",
+      "priceCents": 529,
+      "offerIds": [],
+      "retailerItemId": "82496141",
+      "checkedAt": "2026-12-31T13:45:05Z",
+      "substituteNote": "Simple Mills Crunchy Chocolate Chip Cookies - 5.5oz"
     }
   }
 }
