@@ -6,7 +6,7 @@
     "number": 1299,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2027-01-01T01:40:42Z",
+  "generatedAt": "2027-01-01T02:42:21Z",
   "withheld": false,
   "offers": {
     "155192597": {
@@ -189,7 +189,7 @@
       "priceCents": 139,
       "offerIds": [],
       "retailerItemId": "12954218",
-      "checkedAt": "2026-12-24T17:03:40Z"
+      "checkedAt": "2027-01-01T02:41:36Z"
     },
     "RIO-PCI-100694": {
       "match": "EXACT",
@@ -469,7 +469,7 @@
       "priceCents": 99,
       "offerIds": [],
       "retailerItemId": "12935747",
-      "checkedAt": "2026-12-24T17:03:40Z"
+      "checkedAt": "2027-01-01T02:41:36Z"
     },
     "RIO-PCI-101595": {
       "match": "EXACT",
@@ -1708,14 +1708,14 @@
       "priceCents": 299,
       "offerIds": [],
       "retailerItemId": "14767085",
-      "checkedAt": "2026-12-24T17:03:40Z"
+      "checkedAt": "2027-01-01T02:41:36Z"
     },
     "RIO-PCI-103382": {
       "match": "EXACT",
       "priceCents": 299,
       "offerIds": [],
       "retailerItemId": "14767098",
-      "checkedAt": "2026-12-24T17:03:40Z"
+      "checkedAt": "2027-01-01T02:41:36Z"
     },
     "RIO-PCI-103397": {
       "match": "EXACT",
@@ -1840,11 +1840,10 @@
     },
     "RIO-PCI-103644": {
       "match": "EXACT",
-      "priceCents": 359,
-      "wasCents": 459,
+      "priceCents": 459,
       "offerIds": [],
       "retailerItemId": "94980024",
-      "checkedAt": "2026-12-25T02:21:56Z"
+      "checkedAt": "2027-01-01T02:41:58Z"
     },
     "RIO-PCI-103656": {
       "match": "EXACT",
@@ -4037,7 +4036,7 @@
       "priceCents": 429,
       "offerIds": [],
       "retailerItemId": "14871894",
-      "checkedAt": "2026-12-24T16:01:43Z"
+      "checkedAt": "2027-01-01T02:41:36Z"
     },
     "RIO-PCI-116356": {
       "match": "EXACT",
@@ -4768,7 +4767,7 @@
       "priceCents": 619,
       "offerIds": [],
       "retailerItemId": "14734263",
-      "checkedAt": "2026-12-24T16:01:43Z"
+      "checkedAt": "2027-01-01T02:41:36Z"
     },
     "RIO-PCI-125223": {
       "match": "EXACT",
@@ -5584,7 +5583,7 @@
       "priceCents": 689,
       "offerIds": [],
       "retailerItemId": "93578859",
-      "checkedAt": "2026-12-24T16:01:43Z"
+      "checkedAt": "2027-01-01T02:41:36Z"
     },
     "RIO-PCI-136169": {
       "match": "EXACT",
@@ -5619,7 +5618,7 @@
       "priceCents": 299,
       "offerIds": [],
       "retailerItemId": "12935339",
-      "checkedAt": "2026-12-24T17:03:40Z"
+      "checkedAt": "2027-01-01T02:41:36Z"
     },
     "RIO-PCI-136890": {
       "match": "EXACT",
@@ -6152,7 +6151,7 @@
       "priceCents": 639,
       "offerIds": [],
       "retailerItemId": "13740971",
-      "checkedAt": "2026-12-24T17:03:40Z"
+      "checkedAt": "2027-01-01T02:41:36Z"
     },
     "RIO-PCI-145339": {
       "match": "EXACT",
@@ -8162,7 +8161,7 @@
       "priceCents": 139,
       "offerIds": [],
       "retailerItemId": "13173302",
-      "checkedAt": "2026-12-24T17:03:40Z"
+      "checkedAt": "2027-01-01T02:41:36Z"
     },
     "RIO-PCI-157831": {
       "match": "EXACT",
@@ -8222,10 +8221,10 @@
     },
     "RIO-PCI-158445": {
       "match": "EXACT",
-      "retailerItemId": "13173299",
       "priceCents": 599,
       "offerIds": [],
-      "checkedAt": "2026-12-31T17:11:06Z"
+      "retailerItemId": "13173299",
+      "checkedAt": "2027-01-01T02:41:36Z"
     },
     "RIO-PCI-158581": {
       "match": "EXACT",
@@ -8239,7 +8238,7 @@
       "priceCents": 599,
       "offerIds": [],
       "retailerItemId": "13173297",
-      "checkedAt": "2026-12-24T17:03:40Z"
+      "checkedAt": "2027-01-01T02:41:36Z"
     },
     "RIO-PCI-158656": {
       "match": "EXACT",
@@ -8690,7 +8689,7 @@
       "priceCents": 599,
       "offerIds": [],
       "retailerItemId": "13173293",
-      "checkedAt": "2026-12-24T17:03:40Z"
+      "checkedAt": "2027-01-01T02:41:36Z"
     },
     "RIO-PCI-163577": {
       "match": "EXACT",
@@ -13593,7 +13592,7 @@
       "priceCents": 389,
       "offerIds": [],
       "retailerItemId": "94596268",
-      "checkedAt": "2026-12-24T16:01:43Z"
+      "checkedAt": "2027-01-01T02:41:36Z"
     },
     "RIO-PCI-609177": {
       "match": "EXACT",
@@ -13618,11 +13617,10 @@
     },
     "RIO-PCI-609675": {
       "match": "EXACT",
-      "priceCents": 549,
-      "wasCents": 629,
+      "priceCents": 629,
       "offerIds": [],
       "retailerItemId": "87115206",
-      "checkedAt": "2026-12-25T09:35:40Z"
+      "checkedAt": "2027-01-01T02:42:09Z"
     },
     "RIO-PCI-609736": {
       "match": "EXACT",
@@ -13920,7 +13918,7 @@
       "priceCents": 1049,
       "offerIds": [],
       "retailerItemId": "95231313",
-      "checkedAt": "2026-12-24T16:01:43Z"
+      "checkedAt": "2027-01-01T02:41:36Z"
     },
     "RIO-PCI-615859": {
       "match": "EXACT",
@@ -13948,7 +13946,7 @@
       "priceCents": 2249,
       "offerIds": [],
       "retailerItemId": "94891999",
-      "checkedAt": "2026-12-24T16:01:43Z"
+      "checkedAt": "2027-01-01T02:41:36Z"
     },
     "RIO-PCI-616781": {
       "match": "EXACT",
@@ -14024,10 +14022,11 @@
     },
     "RIO-PCI-617432": {
       "match": "EXACT",
-      "priceCents": 999,
+      "priceCents": 899,
+      "wasCents": 999,
       "offerIds": [],
       "retailerItemId": "89878753",
-      "checkedAt": "2026-12-24T16:01:43Z"
+      "checkedAt": "2027-01-01T02:41:36Z"
     },
     "RIO-PCI-617435": {
       "match": "EXACT",
@@ -14038,10 +14037,11 @@
     },
     "RIO-PCI-617436": {
       "match": "EXACT",
-      "priceCents": 999,
+      "priceCents": 899,
+      "wasCents": 999,
       "offerIds": [],
       "retailerItemId": "89878758",
-      "checkedAt": "2026-12-24T16:01:43Z"
+      "checkedAt": "2027-01-01T02:41:36Z"
     },
     "RIO-PCI-617571": {
       "match": "EXACT",
@@ -14385,14 +14385,14 @@
       "priceCents": 1499,
       "offerIds": [],
       "retailerItemId": "94629906",
-      "checkedAt": "2026-12-24T16:01:43Z"
+      "checkedAt": "2027-01-01T02:41:36Z"
     },
     "RIO-PCI-623704": {
       "match": "EXACT",
       "priceCents": 999,
       "offerIds": [],
       "retailerItemId": "94457652",
-      "checkedAt": "2026-12-24T16:01:43Z"
+      "checkedAt": "2027-01-01T02:41:36Z"
     },
     "RIO-PCI-623955": {
       "match": "EXACT",
@@ -14490,7 +14490,7 @@
       "priceCents": 1499,
       "offerIds": [],
       "retailerItemId": "89115725",
-      "checkedAt": "2026-12-24T16:01:43Z"
+      "checkedAt": "2027-01-01T02:41:36Z"
     },
     "RIO-PCI-625311": {
       "match": "EXACT",
@@ -14504,7 +14504,7 @@
       "priceCents": 899,
       "offerIds": [],
       "retailerItemId": "93266527",
-      "checkedAt": "2026-12-24T16:01:43Z"
+      "checkedAt": "2027-01-01T02:41:36Z"
     },
     "RIO-PCI-625313": {
       "match": "EXACT",
@@ -15909,7 +15909,7 @@
       "priceCents": 599,
       "offerIds": [],
       "retailerItemId": "85646146",
-      "checkedAt": "2026-12-24T16:01:43Z"
+      "checkedAt": "2027-01-01T02:41:36Z"
     },
     "RIO-PCI-641066": {
       "match": "EXACT",
@@ -16316,7 +16316,7 @@
       },
       "offerIds": [],
       "retailerItemId": "86676070",
-      "checkedAt": "2026-12-24T16:01:43Z",
+      "checkedAt": "2027-01-01T02:41:36Z",
       "substituteNote": "Fresh All Natural Boneless & Skinless Chicken Breast Value Pack"
     },
     "RIO-PCI-101455": {
@@ -16541,7 +16541,7 @@
       "priceCents": 619,
       "offerIds": [],
       "retailerItemId": "14734263",
-      "checkedAt": "2026-12-24T16:01:43Z",
+      "checkedAt": "2027-01-01T02:41:36Z",
       "substituteNote": "Philadelphia Reduced Fat Cream Cheese Spread with a Third, 16 oz"
     },
     "RIO-PCI-112962": {
@@ -16641,7 +16641,7 @@
       },
       "offerIds": [],
       "retailerItemId": "86676070",
-      "checkedAt": "2026-12-24T16:01:43Z",
+      "checkedAt": "2027-01-01T02:41:36Z",
       "substituteNote": "Fresh All Natural Boneless & Skinless Chicken Breast Value Pack"
     },
     "RIO-PCI-119501": {
@@ -16661,7 +16661,7 @@
       },
       "offerIds": [],
       "retailerItemId": "86676070",
-      "checkedAt": "2026-12-24T16:01:43Z",
+      "checkedAt": "2027-01-01T02:41:36Z",
       "substituteNote": "Fresh All Natural Boneless & Skinless Chicken Breast Value Pack"
     },
     "RIO-PCI-119979": {
@@ -16737,7 +16737,7 @@
       },
       "offerIds": [],
       "retailerItemId": "86676070",
-      "checkedAt": "2026-12-24T16:01:43Z",
+      "checkedAt": "2027-01-01T02:41:36Z",
       "substituteNote": "Fresh All Natural Boneless & Skinless Chicken Breast Value Pack"
     },
     "RIO-PCI-122370": {
@@ -16885,7 +16885,7 @@
       },
       "offerIds": [],
       "retailerItemId": "86676070",
-      "checkedAt": "2026-12-24T16:01:43Z",
+      "checkedAt": "2027-01-01T02:41:36Z",
       "substituteNote": "Fresh All Natural Boneless & Skinless Chicken Breast Value Pack"
     },
     "RIO-PCI-513026": {
@@ -17029,7 +17029,7 @@
       "priceCents": 899,
       "offerIds": [],
       "retailerItemId": "93266527",
-      "checkedAt": "2026-12-24T16:01:43Z",
+      "checkedAt": "2027-01-01T02:41:36Z",
       "substituteNote": "Finish Finish Ultimate Dishwasher Detergent- 21 Count, 21 ct"
     },
     "RIO-PCI-636264": {
