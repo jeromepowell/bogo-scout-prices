@@ -18139,6 +18139,14 @@
       "offerIds": [],
       "retailerItemId": "53519961",
       "checkedAt": "2027-01-01T11:09:16Z"
+    },
+    "RIO-PCI-148902": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 259,
+      "offerIds": [],
+      "retailerItemId": "54632191",
+      "checkedAt": "2027-01-01T15:15:18Z",
+      "substituteNote": "Non-Pareil Capers - 3.5oz - Good & Gather"
     }
   }
 }
