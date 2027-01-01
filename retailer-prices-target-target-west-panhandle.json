@@ -18095,6 +18095,46 @@
       "offerIds": [],
       "retailerItemId": "12965325",
       "checkedAt": "2027-01-01T10:10:56Z"
+    },
+    "RIO-PCI-107085": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 149,
+      "offerIds": [],
+      "retailerItemId": "14919665",
+      "checkedAt": "2027-01-01T10:45:12Z",
+      "substituteNote": "Yellow Bell Pepper - each"
+    },
+    "RIO-PCI-107517": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 179,
+      "offerIds": [],
+      "retailerItemId": "15026728",
+      "checkedAt": "2027-01-01T10:45:12Z",
+      "substituteNote": "Mango Fruit - each"
+    },
+    "RIO-PCI-107578": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 119,
+      "offerIds": [],
+      "retailerItemId": "94769016",
+      "checkedAt": "2027-01-01T10:45:12Z",
+      "substituteNote": "Large Hass Avocado - each"
+    },
+    "RIO-PCI-107534": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 79,
+      "offerIds": [],
+      "retailerItemId": "15014055",
+      "checkedAt": "2027-01-01T10:45:12Z",
+      "substituteNote": "Fresh Gala Apple - each"
+    },
+    "RIO-PCI-107591": {
+      "match": "SUBSTITUTE_SIMILAR",
+      "priceCents": 89,
+      "offerIds": [],
+      "retailerItemId": "15013629",
+      "checkedAt": "2027-01-01T10:45:12Z",
+      "substituteNote": "Fresh Lemon - each"
     }
   }
 }
