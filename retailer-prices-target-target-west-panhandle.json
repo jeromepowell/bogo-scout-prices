@@ -18134,6 +18134,13 @@
       "retailerItemId": "15013629",
       "checkedAt": "2027-01-01T10:45:12Z",
       "substituteNote": "Fresh Lemon - each"
+    },
+    "target-53519961": {
+      "match": "EXACT",
+      "priceCents": 529,
+      "offerIds": [],
+      "retailerItemId": "53519961",
+      "checkedAt": "2027-01-01T11:09:16Z"
     }
   }
 }
