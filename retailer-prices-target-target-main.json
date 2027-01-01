@@ -6,7 +6,7 @@
     "number": 1299,
     "timeZone": "America/New_York"
   },
-  "generatedAt": "2027-01-01T05:48:33Z",
+  "generatedAt": "2027-01-01T06:50:22Z",
   "withheld": false,
   "offers": {
     "155192597": {
@@ -140,7 +140,7 @@
       "priceCents": 389,
       "offerIds": [],
       "retailerItemId": "13388795",
-      "checkedAt": "2026-12-24T22:13:42Z"
+      "checkedAt": "2027-01-01T06:49:39Z"
     },
     "RIO-CBV-547246": {
       "match": "EXACT",
@@ -1253,7 +1253,7 @@
       "priceCents": 499,
       "offerIds": [],
       "retailerItemId": "14847255",
-      "checkedAt": "2026-12-24T22:13:42Z"
+      "checkedAt": "2027-01-01T06:49:39Z"
     },
     "RIO-PCI-102768": {
       "match": "EXACT",
@@ -1484,7 +1484,7 @@
       "priceCents": 229,
       "offerIds": [],
       "retailerItemId": "47111326",
-      "checkedAt": "2026-12-24T22:13:42Z"
+      "checkedAt": "2027-01-01T06:49:39Z"
     },
     "RIO-PCI-103173": {
       "match": "EXACT",
@@ -1505,7 +1505,7 @@
       "priceCents": 229,
       "offerIds": [],
       "retailerItemId": "14770997",
-      "checkedAt": "2026-12-24T22:13:42Z"
+      "checkedAt": "2027-01-01T06:49:39Z"
     },
     "RIO-PCI-103194": {
       "match": "EXACT",
@@ -1572,10 +1572,11 @@
     },
     "RIO-PCI-103264": {
       "match": "EXACT",
-      "priceCents": 299,
+      "priceCents": 239,
+      "wasCents": 299,
       "offerIds": [],
       "retailerItemId": "14775578",
-      "checkedAt": "2026-12-24T22:13:42Z"
+      "checkedAt": "2027-01-01T06:49:59Z"
     },
     "RIO-PCI-103267": {
       "match": "EXACT",
@@ -3407,7 +3408,7 @@
       "priceCents": 179,
       "offerIds": [],
       "retailerItemId": "50450234",
-      "checkedAt": "2026-12-24T21:11:39Z"
+      "checkedAt": "2027-01-01T06:49:39Z"
     },
     "RIO-PCI-111383": {
       "match": "EXACT",
@@ -4985,7 +4986,7 @@
       "priceCents": 419,
       "offerIds": [],
       "retailerItemId": "12856530",
-      "checkedAt": "2026-12-24T22:13:42Z"
+      "checkedAt": "2027-01-01T06:49:39Z"
     },
     "RIO-PCI-127791": {
       "match": "EXACT",
@@ -5217,7 +5218,7 @@
       "priceCents": 399,
       "offerIds": [],
       "retailerItemId": "12856592",
-      "checkedAt": "2026-12-24T22:13:42Z"
+      "checkedAt": "2027-01-01T06:49:39Z"
     },
     "RIO-PCI-131014": {
       "match": "EXACT",
@@ -5434,7 +5435,7 @@
       "priceCents": 499,
       "offerIds": [],
       "retailerItemId": "15024425",
-      "checkedAt": "2026-12-24T22:13:42Z"
+      "checkedAt": "2027-01-01T06:49:39Z"
     },
     "RIO-PCI-133944": {
       "match": "EXACT",
@@ -8251,14 +8252,7 @@
       "priceCents": 169,
       "offerIds": [],
       "retailerItemId": "14990475",
-      "checkedAt": "2026-12-24T22:13:42Z"
-    },
-    "RIO-PCI-158821": {
-      "match": "EXACT",
-      "priceCents": 169,
-      "offerIds": [],
-      "retailerItemId": "14990487",
-      "checkedAt": "2026-12-24T22:13:42Z"
+      "checkedAt": "2027-01-01T06:49:39Z"
     },
     "RIO-PCI-158954": {
       "match": "EXACT",
@@ -10830,14 +10824,14 @@
       "priceCents": 519,
       "offerIds": [],
       "retailerItemId": "24013463",
-      "checkedAt": "2026-12-24T22:13:42Z"
+      "checkedAt": "2027-01-01T06:49:39Z"
     },
     "RIO-PCI-530461": {
       "match": "EXACT",
       "priceCents": 579,
       "offerIds": [],
       "retailerItemId": "17184275",
-      "checkedAt": "2026-12-24T22:13:42Z"
+      "checkedAt": "2027-01-01T06:49:39Z"
     },
     "RIO-PCI-530614": {
       "match": "EXACT",
@@ -10873,7 +10867,7 @@
       "priceCents": 169,
       "offerIds": [],
       "retailerItemId": "51393466",
-      "checkedAt": "2026-12-24T22:13:42Z"
+      "checkedAt": "2027-01-01T06:49:39Z"
     },
     "RIO-PCI-535171": {
       "match": "EXACT",
@@ -10887,7 +10881,7 @@
       "priceCents": 569,
       "offerIds": [],
       "retailerItemId": "47991029",
-      "checkedAt": "2026-12-24T21:11:39Z"
+      "checkedAt": "2027-01-01T06:49:39Z"
     },
     "RIO-PCI-536119": {
       "match": "EXACT",
@@ -11107,7 +11101,7 @@
       "priceCents": 649,
       "offerIds": [],
       "retailerItemId": "89188354",
-      "checkedAt": "2026-12-24T21:11:39Z"
+      "checkedAt": "2027-01-01T06:49:39Z"
     },
     "RIO-PCI-544681": {
       "match": "EXACT",
@@ -13533,7 +13527,7 @@
       "priceCents": 599,
       "offerIds": [],
       "retailerItemId": "87673891",
-      "checkedAt": "2026-12-24T21:11:49Z"
+      "checkedAt": "2027-01-01T06:49:39Z"
     },
     "RIO-PCI-608420": {
       "match": "EXACT",
@@ -14119,7 +14113,7 @@
       "priceCents": 779,
       "offerIds": [],
       "retailerItemId": "94438082",
-      "checkedAt": "2026-12-24T21:11:39Z"
+      "checkedAt": "2027-01-01T06:49:39Z"
     },
     "RIO-PCI-619183": {
       "match": "EXACT",
@@ -15840,7 +15834,7 @@
       "priceCents": 299,
       "offerIds": [],
       "retailerItemId": "94759210",
-      "checkedAt": "2026-12-24T21:11:39Z"
+      "checkedAt": "2027-01-01T06:49:39Z"
     },
     "RIO-PCI-638637": {
       "match": "EXACT",
@@ -15904,7 +15898,7 @@
       "priceCents": 1899,
       "offerIds": [],
       "retailerItemId": "94989309",
-      "checkedAt": "2026-12-24T21:11:39Z"
+      "checkedAt": "2027-01-01T06:49:39Z"
     },
     "RIO-PCI-640446": {
       "match": "EXACT",
@@ -15981,14 +15975,14 @@
       "priceCents": 559,
       "offerIds": [],
       "retailerItemId": "47995327",
-      "checkedAt": "2026-12-24T21:11:39Z"
+      "checkedAt": "2027-01-01T06:49:39Z"
     },
     "RIO-PCI-641411": {
       "match": "EXACT",
       "priceCents": 559,
       "offerIds": [],
       "retailerItemId": "52805268",
-      "checkedAt": "2026-12-24T21:11:39Z"
+      "checkedAt": "2027-01-01T06:49:39Z"
     },
     "RIO-PCI-641500": {
       "match": "EXACT",
@@ -16253,7 +16247,7 @@
       },
       "offerIds": [],
       "retailerItemId": "53659622",
-      "checkedAt": "2026-12-24T21:11:39Z",
+      "checkedAt": "2027-01-01T06:49:39Z",
       "substituteNote": "Perdue Chicken Breast Tenderloins Antibiotic Free"
     },
     "RIO-PCI-101305": {
@@ -16265,7 +16259,7 @@
       },
       "offerIds": [],
       "retailerItemId": "53659628",
-      "checkedAt": "2026-12-24T21:11:39Z",
+      "checkedAt": "2027-01-01T06:49:39Z",
       "substituteNote": "Perdue Chicken Wings Antibiotic Free"
     },
     "RIO-PCI-101313": {
@@ -16478,7 +16472,7 @@
       },
       "offerIds": [],
       "retailerItemId": "53659622",
-      "checkedAt": "2026-12-24T21:11:39Z",
+      "checkedAt": "2027-01-01T06:49:39Z",
       "substituteNote": "Perdue Chicken Breast Tenderloins Antibiotic Free"
     },
     "RIO-PCI-108008": {
@@ -16674,7 +16668,7 @@
       },
       "offerIds": [],
       "retailerItemId": "53659628",
-      "checkedAt": "2026-12-24T21:11:39Z",
+      "checkedAt": "2027-01-01T06:49:39Z",
       "substituteNote": "Perdue Chicken Wings Antibiotic Free"
     },
     "RIO-PCI-120220": {
@@ -16686,7 +16680,7 @@
       },
       "offerIds": [],
       "retailerItemId": "53659628",
-      "checkedAt": "2026-12-24T21:11:39Z",
+      "checkedAt": "2027-01-01T06:49:39Z",
       "substituteNote": "Perdue Chicken Wings Antibiotic Free"
     },
     "RIO-PCI-120640": {
@@ -17972,6 +17966,13 @@
       "offerIds": [],
       "retailerItemId": "95268780",
       "checkedAt": "2026-12-02T08:21:29Z"
+    },
+    "RIO-PCI-158821": {
+      "match": "EXACT",
+      "priceCents": 169,
+      "offerIds": [],
+      "retailerItemId": "14990487",
+      "checkedAt": "2026-12-24T22:13:42Z"
     },
     "RIO-PCI-582204": {
       "match": "EXACT",
