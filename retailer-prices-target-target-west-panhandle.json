@@ -18081,6 +18081,20 @@
       "retailerItemId": "88042911",
       "checkedAt": "2026-12-31T21:24:55Z",
       "substituteNote": "Organic Hass Avocados - 4ct - Good & Gather"
+    },
+    "RIO-PCI-104344": {
+      "match": "EXACT",
+      "priceCents": 299,
+      "offerIds": [],
+      "retailerItemId": "12935714",
+      "checkedAt": "2027-01-01T10:10:56Z"
+    },
+    "RIO-PCI-145551": {
+      "match": "EXACT",
+      "priceCents": 259,
+      "offerIds": [],
+      "retailerItemId": "12965325",
+      "checkedAt": "2027-01-01T10:10:56Z"
     }
   }
 }
