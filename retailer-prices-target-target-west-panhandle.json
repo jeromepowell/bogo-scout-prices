@@ -6,7 +6,7 @@
     "number": 686,
     "timeZone": "America/Chicago"
   },
-  "generatedAt": "2027-01-02T00:24:17Z",
+  "generatedAt": "2027-01-02T01:26:15Z",
   "withheld": false,
   "offers": {
     "155192597": {
@@ -1750,7 +1750,7 @@
       "priceCents": 399,
       "offerIds": [],
       "retailerItemId": "14895484",
-      "checkedAt": "2026-12-25T10:37:30Z"
+      "checkedAt": "2027-01-02T01:25:24Z"
     },
     "RIO-PCI-103432": {
       "match": "EXACT",
@@ -2142,7 +2142,7 @@
       "priceCents": 299,
       "offerIds": [],
       "retailerItemId": "13403799",
-      "checkedAt": "2026-12-25T10:37:30Z"
+      "checkedAt": "2027-01-02T01:25:24Z"
     },
     "RIO-PCI-104135": {
       "match": "EXACT",
@@ -2703,7 +2703,7 @@
       "priceCents": 319,
       "offerIds": [],
       "retailerItemId": "12935652",
-      "checkedAt": "2026-12-25T10:37:30Z"
+      "checkedAt": "2027-01-02T01:25:24Z"
     },
     "RIO-PCI-106506": {
       "match": "EXACT",
@@ -7718,7 +7718,7 @@
       "priceCents": 969,
       "offerIds": [],
       "retailerItemId": "13404028",
-      "checkedAt": "2026-12-25T10:37:30Z"
+      "checkedAt": "2027-01-02T01:25:24Z"
     },
     "RIO-PCI-154495": {
       "match": "EXACT",
@@ -7958,7 +7958,7 @@
       "priceCents": 249,
       "offerIds": [],
       "retailerItemId": "26390108",
-      "checkedAt": "2026-12-25T10:37:30Z"
+      "checkedAt": "2027-01-02T01:25:24Z"
     },
     "RIO-PCI-155822": {
       "match": "EXACT",
@@ -10360,7 +10360,7 @@
       "priceCents": 299,
       "offerIds": [],
       "retailerItemId": "26390110",
-      "checkedAt": "2026-12-25T10:37:30Z"
+      "checkedAt": "2027-01-02T01:25:24Z"
     },
     "RIO-PCI-512999": {
       "match": "EXACT",
@@ -11105,7 +11105,7 @@
       "priceCents": 519,
       "offerIds": [],
       "retailerItemId": "52125035",
-      "checkedAt": "2026-12-25T09:35:29Z"
+      "checkedAt": "2027-01-02T01:25:24Z"
     },
     "RIO-PCI-538199": {
       "match": "EXACT",
@@ -11345,14 +11345,14 @@
       "priceCents": 749,
       "offerIds": [],
       "retailerItemId": "51848255",
-      "checkedAt": "2026-12-25T10:37:30Z"
+      "checkedAt": "2027-01-02T01:25:24Z"
     },
     "RIO-PCI-545631": {
       "match": "EXACT",
       "priceCents": 1299,
       "offerIds": [],
       "retailerItemId": "51848302",
-      "checkedAt": "2026-12-25T10:37:30Z"
+      "checkedAt": "2027-01-02T01:25:24Z"
     },
     "RIO-PCI-545849": {
       "match": "EXACT",
@@ -11662,14 +11662,14 @@
       "priceCents": 499,
       "offerIds": [],
       "retailerItemId": "53279424",
-      "checkedAt": "2026-12-25T10:37:30Z"
+      "checkedAt": "2027-01-02T01:25:24Z"
     },
     "RIO-PCI-553759": {
       "match": "EXACT",
       "priceCents": 499,
       "offerIds": [],
       "retailerItemId": "53279419",
-      "checkedAt": "2026-12-25T09:35:29Z"
+      "checkedAt": "2027-01-02T01:25:24Z"
     },
     "RIO-PCI-553837": {
       "match": "EXACT",
@@ -11924,7 +11924,7 @@
       "priceCents": 279,
       "offerIds": [],
       "retailerItemId": "51633181",
-      "checkedAt": "2026-12-25T10:37:30Z"
+      "checkedAt": "2027-01-02T01:25:24Z"
     },
     "RIO-PCI-563329": {
       "match": "EXACT",
@@ -11994,7 +11994,7 @@
       "priceCents": 319,
       "offerIds": [],
       "retailerItemId": "53319595",
-      "checkedAt": "2026-12-25T09:35:29Z"
+      "checkedAt": "2027-01-02T01:25:24Z"
     },
     "RIO-PCI-564764": {
       "match": "EXACT",
@@ -12271,7 +12271,7 @@
       "priceCents": 159,
       "offerIds": [],
       "retailerItemId": "26396466",
-      "checkedAt": "2026-12-25T10:37:30Z"
+      "checkedAt": "2027-01-02T01:25:24Z"
     },
     "RIO-PCI-572613": {
       "match": "EXACT",
@@ -12296,10 +12296,11 @@
     },
     "RIO-PCI-573514": {
       "match": "EXACT",
-      "priceCents": 319,
+      "priceCents": 271,
+      "wasCents": 319,
       "offerIds": [],
       "retailerItemId": "79761030",
-      "checkedAt": "2026-12-25T09:35:29Z"
+      "checkedAt": "2027-01-02T01:25:24Z"
     },
     "RIO-PCI-574039": {
       "match": "EXACT",
@@ -12363,7 +12364,7 @@
       "priceCents": 649,
       "offerIds": [],
       "retailerItemId": "15389495",
-      "checkedAt": "2026-12-25T10:37:30Z"
+      "checkedAt": "2027-01-02T01:25:24Z"
     },
     "RIO-PCI-575977": {
       "match": "EXACT",
@@ -13361,7 +13362,7 @@
       "priceCents": 729,
       "offerIds": [],
       "retailerItemId": "80146927",
-      "checkedAt": "2026-12-25T10:37:30Z"
+      "checkedAt": "2027-01-02T01:25:24Z"
     },
     "RIO-PCI-598426": {
       "match": "EXACT",
@@ -13697,14 +13698,14 @@
       "priceCents": 729,
       "offerIds": [],
       "retailerItemId": "87886608",
-      "checkedAt": "2026-12-25T09:35:29Z"
+      "checkedAt": "2027-01-02T01:25:24Z"
     },
     "RIO-PCI-606567": {
       "match": "EXACT",
       "priceCents": 659,
       "offerIds": [],
       "retailerItemId": "92269035",
-      "checkedAt": "2026-12-25T09:35:29Z"
+      "checkedAt": "2027-01-02T01:25:24Z"
     },
     "RIO-PCI-606838": {
       "match": "EXACT",
@@ -14396,7 +14397,7 @@
       "priceCents": 299,
       "offerIds": [],
       "retailerItemId": "92071163",
-      "checkedAt": "2026-12-25T09:35:29Z"
+      "checkedAt": "2027-01-02T01:25:24Z"
     },
     "RIO-PCI-619418": {
       "match": "EXACT",
@@ -16832,7 +16833,7 @@
       "priceCents": 199,
       "offerIds": [],
       "retailerItemId": "54337105",
-      "checkedAt": "2026-12-25T09:35:29Z",
+      "checkedAt": "2027-01-02T01:25:24Z",
       "substituteNote": "Shredded Sharp Cheddar Cheese - 8oz - Good & Gather"
     },
     "RIO-PCI-113482": {
@@ -16848,7 +16849,7 @@
       "priceCents": 199,
       "offerIds": [],
       "retailerItemId": "54337105",
-      "checkedAt": "2026-12-25T09:35:29Z",
+      "checkedAt": "2027-01-02T01:25:24Z",
       "substituteNote": "Shredded Sharp Cheddar Cheese - 8oz - Good & Gather"
     },
     "RIO-PCI-113665": {
@@ -17092,7 +17093,7 @@
       "priceCents": 199,
       "offerIds": [],
       "retailerItemId": "54337106",
-      "checkedAt": "2026-12-25T09:35:29Z",
+      "checkedAt": "2027-01-02T01:25:24Z",
       "substituteNote": "Finely Shredded Parmesan Cheese - 6oz - Good & Gather"
     },
     "RIO-PCI-149878": {
@@ -17216,7 +17217,7 @@
       "priceCents": 299,
       "offerIds": [],
       "retailerItemId": "92071163",
-      "checkedAt": "2026-12-25T09:35:29Z",
+      "checkedAt": "2027-01-02T01:25:24Z",
       "substituteNote": "Tic Tac Mints, Fruit Adventure, 100 mints [1.7 oz (49 g)]"
     },
     "RIO-PCI-527532": {
@@ -17280,7 +17281,7 @@
       "priceCents": 389,
       "offerIds": [],
       "retailerItemId": "54556309",
-      "checkedAt": "2026-12-25T09:35:29Z",
+      "checkedAt": "2027-01-02T01:25:24Z",
       "substituteNote": "Sweet Kale Chopped Salad Kit - 12oz - Good & Gather"
     },
     "RIO-PCI-560417": {
@@ -17312,7 +17313,7 @@
       "priceCents": 389,
       "offerIds": [],
       "retailerItemId": "54560287",
-      "checkedAt": "2026-12-25T09:35:29Z",
+      "checkedAt": "2027-01-02T01:25:24Z",
       "substituteNote": "Chopped Caesar Salad Kit - 11.15oz - Good & Gather"
     },
     "RIO-PCI-603827": {
